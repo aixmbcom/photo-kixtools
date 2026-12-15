@@ -1,0 +1,78 @@
+---
+import { CONFIG, LANGUAGES_CODE } from '@lib/config';
+import { SITE_IDENTITY, serializeJsonLd } from '@lib/siteIdentity';
+import { ratingFor } from '@lib/ratingStore';
+import { ratingMarkup } from '@lib/ratings';
+import ToolRating from './ToolRating.astro';
+
+interface Props {
+    name: string;
+    description: string;
+    keywords?: string;
+    locale?: string;
+    featureList?: string[];
+    applicationCategory?: string;
+    browserRequirements?: string;
+    parent?: { name: string; href: string };
+}
+
+const {
+    name,
+    description,
+    keywords,
+    locale = 'en',
+    parent,
+    featureList = [],
+    applicationCategory = 'MultimediaApplication',
+    browserRequirements = 'Requires a modern browser with HTML5 support'
+} = Astro.props as Props;
+
+const url = new URL(Astro.url.pathname, CONFIG.website).toString();
+const rating = await ratingFor(Astro.url.pathname);
+const languageMap = LANGUAGES_CODE as Record<string, string>;
+const languageCode = languageMap[locale] || locale;
+const homeUrl = new URL(locale === 'en' ? '/' : `/${locale}/`, CONFIG.website).toString();
+const graph = [
+    {
+        '@type': ['WebApplication', 'SoftwareApplication'],
+        '@id': `${url}#app`,
+        name,
+        description,
+        url,
+        inLanguage: languageCode,
+        applicationCategory,
+        operatingSystem: 'Any',
+        browserRequirements,
+        isAccessibleForFree: true,
+        ...ratingMarkup(rating?.stats),
+        keywords,
+        featureList,
+        provider: {
+            '@id': SITE_IDENTITY.projectId
+        },
+        isPartOf: { '@id': SITE_IDENTITY.websiteId },
+        offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD'
+        }
+    },
+    {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+            { name: 'ShotEasy', item: homeUrl },
+            ...(parent ? [{ name: parent.name, item: new URL(parent.href, CONFIG.website).toString() }] : []),
+            { name, item: url }
+        ].map((link, index) => ({ '@type': 'ListItem', position: index + 1, ...link }))
+    }
+];
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@graph': graph
+};
+---
+
+{rating && <ToolRating locale={locale} {...rating} />}
+<script type="application/ld+json" set:html={serializeJsonLd(schema)} />

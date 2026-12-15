@@ -1,0 +1,88 @@
+---
+import { getCatalog, libraryCopy } from '@lib/toolCatalog';
+import { getRelativeLocaleUrl } from '@lib/localePaths';
+import { serializeJsonLd } from '@lib/siteIdentity';
+import PdfSplit from '@components/PdfSplit';
+import ToolStructuredData from '@components/ToolStructuredData.astro';
+import { getLocale } from '@i18n/index';
+import { getPdfSplitCopy } from '@i18n/pdfSplit';
+
+const lang = getLocale(Astro.params.locale);
+const t = getPdfSplitCopy(lang);
+const parent = {
+    name: libraryCopy(lang).categories.pdf,
+    href: getRelativeLocaleUrl(lang, 'pdf-tools'),
+};
+const { t: translate, entries } = getCatalog(lang);
+const ui = {
+    pagesPerFile: translate('ws.everyPages'),
+    rangesLabel: translate('ws.pagesExtract'),
+    rangesPlaceholder: '1-3, 5, 8-10',
+    extractButton: entries.find(item => item.slug === 'split-pdf')!.action,
+    extracting: t.ui.extractTab + '…',
+    splitting: t.ui.splitEveryButton + '…',
+    downloadSplit: translate('app.downloadExt', { ext: 'PDF' }),
+    downloadZip: translate('app.downloadExt', { ext: 'ZIP' }),
+    clearFile: translate('app.remove'),
+    pages: translate('sum.pages'),
+    errorNotPdf: translate('app.wrongType'),
+    errorEncrypted: translate('error.PDF_PASSWORD'),
+    errorLoad: translate('error.INVALID_PDF'),
+    errorNoFile: translate('ws.choosePdf'),
+    errorEmptyRanges: translate('error.BAD_RANGE'),
+    errorInvalidRanges: translate('error.BAD_RANGE'),
+    errorOutOfRange: translate('error.BAD_RANGE'),
+    errorSplit: translate('error.PROCESSING_FAILED'),
+    ...t.ui,
+};
+---
+
+<div class="container py-6 relative z-10 flex-1">
+    <a class="inline-flex gap-2 items-center min-h-11 text-sm font-medium text-blue-700 hover:underline"
+        href={parent.href} data-google-vignette="false">
+        <span aria-hidden="true">←</span>{parent.name}
+    </a>
+    <h1 class="text-3xl sm:text-4xl text-center font-bold tracking-tight text-slate-900 text-balance">{t.h1}</h1>
+    <p class="mx-auto mt-2 mb-6 max-w-3xl text-slate-600 text-center text-balance">{t.tip}</p>
+    <div class="min-h-[300px]">
+        <PdfSplit client:only="react" ui={ui} />
+    </div>
+    <ToolStructuredData
+        name={t.h1}
+        description={t.description}
+        keywords={t.keywords}
+        locale={lang}
+        parent={parent}
+        applicationCategory="BusinessApplication"
+        browserRequirements="Requires a modern browser with file APIs and PDF support"
+        featureList={[t.extractHeading, t.splitHeading, ui.downloadZip]}
+    />
+    <div class="mt-8 grid gap-4 md:grid-cols-2">
+        {[[t.extractHeading, t.extractGuide], [t.splitHeading, t.splitGuide]].map(([heading, guide]) => (
+            <section class="rounded-2xl border border-slate-200 bg-white p-5">
+                <h2 class="text-lg font-semibold mb-2 text-slate-900">{heading}</h2>
+                <p class="text-slate-600 leading-relaxed">{guide}</p>
+            </section>
+        ))}
+    </div>
+    <section class="my-8">
+        <h2 class="text-xl font-bold mb-3 text-slate-900">{t.faqTitle}</h2>
+        <div class="divide-y divide-slate-200 border-y border-slate-200">
+            {t.faq.map((item: { question: string; answer: string }) => (
+                <details>
+                    <summary class="cursor-pointer py-4 font-semibold text-slate-800 hover:text-blue-700">{item.question}</summary>
+                    <p class="pb-4 text-slate-600 leading-relaxed">{item.answer}</p>
+                </details>
+            ))}
+        </div>
+    </section>
+</div>
+<script type="application/ld+json" is:inline set:html={serializeJsonLd({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: t.faq.map(({ question, answer }: { question: string; answer: string }) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer }
+    }))
+})} />

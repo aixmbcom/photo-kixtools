@@ -1,0 +1,220 @@
+---
+import BrowserExtensions from './BrowserExtensions.astro';
+import EditBox from '@components/EditBox.jsx';
+import Privacy from '@components/Privacy.astro';
+import fakeact from '@static/fakeact.svg';
+import fakemail from '@static/fakemail.svg';
+import noflake from '@static/apps/noflake.png';
+import sipday from '@static/apps/sipday.png';
+import myCorner from '@static/apps/my-corner.png';
+import oralo from '@static/apps/oralo.png';
+import { getLang, getLocale } from '@i18n/index';
+import { getRelativeLocaleUrl } from '@lib/localePaths';
+import { CONFIG, LANGUAGES_CODE } from '@lib/config';
+import { homepageCopy } from '@lib/homepageCopy';
+import { SITE_IDENTITY, serializeJsonLd } from '@lib/siteIdentity';
+import { ratingFor } from '@lib/ratingStore';
+import { ratingMarkup } from '@lib/ratings';
+import ToolRating from './ToolRating.astro';
+import EmailFeedback from './EmailFeedback.astro';
+import { libraryCopy, getCatalog } from '@lib/toolCatalog';
+const { locale } = Astro.params;
+const l = getLang(locale);
+const lang = getLocale(locale);
+const t = l.editor;
+const copy = homepageCopy[lang as keyof typeof homepageCopy];
+const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
+const rating = await ratingFor(Astro.url.pathname);
+const apps = [
+    { name: 'Fakeact', href: 'https://fakeact.fun/', icon: fakeact },
+    { name: 'FakeMail', href: 'https://mail.fakeact.fun/', icon: fakemail },
+    { name: 'NoFlake', href: 'https://noflake.fun/', icon: noflake },
+    { name: 'Sipday', href: 'https://sipday.chenlw.com/', icon: sipday },
+    { name: 'My Corner', href: 'https://my-corner.chenlw.com/', icon: myCorner },
+    { name: 'Oralo', href: 'https://oralo.fun/', icon: oralo }
+];
+const library = libraryCopy(lang);
+const popularSlugs = ['pdf-to-word', 'edit-pdf', 'word-to-pdf', 'excel-to-pdf', 'audio-to-text', 'passport-photo-maker', 'document-scanner', 'compress-word'];
+const popularTools = getCatalog(lang).entries.filter(entry => popularSlugs.includes(entry.slug));
+const related = [
+    { href: '/take-a-screenshot', label: l.nav.screenshot.title },
+    { href: '/screenshot-beautifier', label: l.nav.beautifier.title },
+    { href: '/image-compressor', label: l.nav.compressor.title },
+    { href: '/convert', label: l.nav.convert.title },
+    { href: '/long-image', label: l.nav.longImage.title }
+];
+---
+
+<div class="home-glow" aria-hidden="true"></div>
+<div class="container home-content py-8 relative z-10 flex-1">
+    <h1 class="home-title">{t.feature}</h1>
+    <p class="home-intro">{copy.intro}</p>
+    <div class="photo-workspace">
+        <EditBox client:only="react" selectPhoto={copy.selectPhoto} pasteImage={copy.pasteImage} locale={lang} />
+    </div>
+    {rating && <ToolRating locale={lang} {...rating} />}
+    <nav class="related-tools" aria-label={l.footerToolsTitle || 'ShotEasy'}>
+        {related.map(item => (
+            <a href={getRelativeLocaleUrl(lang, item.href)} data-google-vignette="false">{item.label}</a>
+        ))}
+        <a href={getRelativeLocaleUrl(lang, '/tools')} data-google-vignette="false">{library.title} →</a>
+    </nav>
+    <section class="popular-tools" aria-labelledby="popular-tools-title">
+        <h2 id="popular-tools-title">{library.title}</h2>
+        <ul>
+            {popularTools.map(tool => (
+                <li><a href={tool.href} data-google-vignette="false"><strong>{tool.name}</strong><span>{tool.summary}</span></a></li>
+            ))}
+        </ul>
+        <a class="popular-tools-all" href={getRelativeLocaleUrl(lang, '/tools')} data-google-vignette="false">{library.all} →</a>
+    </section>
+    <section id="how-to-take-a-screenshot">
+        <h2 class="text-xl font-extrabold text-center">{t.how}</h2>
+        <BrowserExtensions locale={lang} heading={t.extension} description={t.capture} />
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-2 mb-3">
+            <div class="rounded-md bg-green-50/50 p-3">
+                <div class="mb-1 text-center">📸</div>
+                <h3 class="text-sm mb-1 text-center">{t.take}</h3>
+                <p class="text-xs text-slate-400 mt-1">{t.use}</p>
+            </div>
+            <div class="rounded-md bg-indigo-50/50 p-3">
+                <div class="mb-1 text-center">🪄</div>
+                <h3 class="text-sm mb-1 text-center">{t.more}</h3>
+                <p class="text-xs text-slate-400 mt-1">{t.moreUse}</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-3 mb-3">
+            <div class="rounded-md bg-blue-50/50 p-3">
+                <div class="mb-1 text-center">🖼️</div>
+                <h3 class="text-sm mb-1 text-center">{t.corp}</h3>
+                <p class="text-xs text-slate-400 mt-1">{t.corpCont}</p>
+            </div>
+            <div class="rounded-md bg-purple-50/50 p-3">
+                <div class="mb-1 text-center">🌊</div>
+                <h3 class="text-sm mb-1 text-center">{t.add}</h3>
+                <p class="text-xs text-slate-400 mt-1">{t.addCont}</p>
+            </div>
+            <div class="rounded-md bg-orange-50/50 p-3">
+                <div class="mb-1 text-center">🎯</div>
+                <h3 class="text-sm mb-1 text-center">{t.annotate}</h3>
+                <p class="text-xs text-slate-400 mt-1">{t.annotateCont}</p>
+            </div>
+        </div>
+    </section>
+    <Privacy />
+    <EmailFeedback locale={lang} />
+    <section class="mx-auto max-w-3xl py-8" aria-labelledby="shoteasy-questions">
+        <h2 id="shoteasy-questions" class="mb-5 text-center text-xl font-extrabold">{copy.faqTitle}</h2>
+        <div class="space-y-5">
+            {copy.questions.map(([question, answer]) => (
+                <div>
+                    <h3 class="mb-1 text-base font-semibold text-slate-800">{question}</h3>
+                    <p class="text-sm leading-6 text-slate-600">{answer}</p>
+                </div>
+            ))}
+        </div>
+    </section>
+    <section class="text-center text-xs text-slate-400 [&_a]:underline">
+        Image Editor by <a href="https://github.com/scaleflex/filerobot-image-editor" target="_blank" rel="noopener noreferrer">Filerobot Image Editor</a>
+    </section>
+    <section class="other-apps" aria-labelledby="other-apps-title">
+        <h2 id="other-apps-title">{copy.otherApps}</h2>
+        <ul>
+            {apps.map(app => (
+                <li>
+                    <a href={app.href} target="_blank" rel="noopener">
+                        <img src={app.icon.src} alt="" loading="lazy" width="56" height="56" />
+                        {app.name}
+                    </a>
+                </li>
+            ))}
+        </ul>
+    </section>
+</div>
+<script type="application/ld+json" set:html={serializeJsonLd({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": `${pageUrl}#app`,
+    "name": 'ShotEasy',
+    "description": copy.intro,
+    "url": pageUrl,
+    "inLanguage": LANGUAGES_CODE[lang as keyof typeof LANGUAGES_CODE],
+    "isAccessibleForFree": true,
+    ...ratingMarkup(rating?.stats),
+    "isPartOf": { "@id": SITE_IDENTITY.websiteId },
+    "provider": { "@id": SITE_IDENTITY.projectId },
+    "maintainer": { "@id": SITE_IDENTITY.maintainerId },
+    "operatingSystem": "ALL",
+    "applicationCategory": "BrowserApplication",
+    "browserRequirements": "requires HTML5 support",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    }
+})}/>
+
+<style>
+    /* Reserve room before React mounts so the links below the canvas stay in place. */
+    .photo-workspace {
+        --editor-height: 600px;
+        min-height: calc(var(--editor-height) + 72px);
+    }
+    @supports (height: 100svh) {
+        .photo-workspace { --editor-height: clamp(480px, 100svh - 310px, 600px); }
+        @media (max-width: 719px) {
+            .photo-workspace { --editor-height: clamp(440px, 100svh - 336px, 600px); }
+        }
+    }
+    .other-apps { margin: 44px auto 4px; text-align: center; color: #19243b; }
+    .other-apps h2 { font-size: 18px; font-weight: 650; letter-spacing: -.4px; }
+    .other-apps ul { display: grid; grid-template-columns: repeat(6, 1fr); max-width: 576px; margin: 14px auto 0; }
+    .other-apps a {
+        display: grid; justify-items: center; gap: 8px; width: 82px; max-width: 100%; margin: auto;
+        border-radius: 12px; padding: 10px 0; font-size: 12px; font-weight: 500; color: #39455b;
+    }
+    .other-apps a:is(:hover, :focus-visible) { background: #edf1f8; color: #164bcc; }
+    .other-apps img { border-radius: 12px; box-shadow: 0 0 0 1px #1820390d, 0 3px 6px #18203918; }
+    @media (max-width: 580px) {
+        .other-apps ul { grid-template-columns: repeat(3, 1fr); max-width: 312px; row-gap: 4px; }
+    }
+    .home-glow {
+        position: absolute;
+        inset: 0 0 auto;
+        height: 800px;
+        pointer-events: none;
+        background:
+            linear-gradient(transparent 55%, var(--c-bg)),
+            radial-gradient(ellipse 57% 72% at 4% 38%, #dcecff, transparent),
+            radial-gradient(ellipse 52% 74% at 84% 72%, #ece3ff, transparent),
+            radial-gradient(ellipse 46% 83% at 87% 0, #dee7ff, transparent),
+            #fafbff;
+    }
+    .home-title {
+        text-align: center; margin: 4px auto 12px; max-width: 900px; text-wrap: balance;
+        font-size: clamp(32px, 3.4vw, 46px); line-height: 1.14; letter-spacing: -.035em; font-weight: 770;
+        color: #3246c9; background-image: linear-gradient(100deg, #7438db, #2859dc);
+        background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .home-intro { margin: 0 auto 24px; font-size: 15px; text-align: center; color: #485873; line-height: 1.65; max-width: 740px; text-wrap: balance; }
+    .related-tools { margin: 26px auto 48px; display: flex; gap: 8px 24px; align-items: center; justify-content: center; flex-wrap: wrap; }
+    .related-tools a { color: #2958c7; padding: 6px 0; font-size: 14px; }
+    .related-tools a:hover { text-decoration: underline; }
+    .popular-tools { margin: 8px auto 44px; max-width: 960px; text-align: center; }
+    .popular-tools h2 { font-size: 20px; font-weight: 800; margin-bottom: 14px; }
+    .popular-tools ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 0 0 14px; text-align: left; }
+    .popular-tools li a { display: block; height: 100%; padding: 12px 14px; border: 1px solid #e5ebf5; border-radius: 10px; background: #fbfcfe; }
+    .popular-tools li a:hover { border-color: #b9cdf3; }
+    .popular-tools strong { display: block; color: #1d2b45; font-size: 14px; margin-bottom: 3px; }
+    .popular-tools span { color: #64748b; font-size: 12.5px; line-height: 1.45; }
+    .popular-tools-all { color: #2958c7; font-size: 14px; font-weight: 600; }
+    #how-to-take-a-screenshot h3 { font-size: 16px; font-weight: 600; color: #19243b; }
+    #how-to-take-a-screenshot .grid p { color: #536078; line-height: 1.65; font-size: 14px; }
+    @media (max-width: 719px) {
+        .home-content { padding: 20px 16px 32px; }
+        .home-title { font-size: 28px; margin: 0 auto 8px; }
+        .home-intro { font-size: 14px; margin-bottom: 16px; line-height: 1.5; }
+        .photo-workspace { min-height: calc(var(--editor-height) + 100px); }
+        .related-tools { gap: 6px 14px; }
+    }
+</style>

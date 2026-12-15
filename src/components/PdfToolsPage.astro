@@ -1,0 +1,88 @@
+---
+import Library from './tools/Library.astro';
+import ToolExample from './tools/ToolExample.astro';
+import { getCatalog, libraryCopy } from '@lib/toolCatalog';
+import PdfTools from '@components/PdfTools';
+import Privacy from '@components/Privacy.astro';
+import LocalProcessingBlock from '@components/LocalProcessingBlock.astro';
+import { serializeJsonLd } from '@lib/siteIdentity';
+import ToolStructuredData from '@components/ToolStructuredData.astro';
+import { getLocale } from '@i18n/index';
+import { getPdfToolsCopy } from '@i18n/pdfTools';
+const { locale } = Astro.params;
+const lang = getLocale(locale);
+const t = getPdfToolsCopy(lang);
+const copy = libraryCopy(lang);
+const navTitle = copy.categories.pdf;
+const { entries, t: translate } = getCatalog(lang);
+const levels = {
+    label: translate('ws.compression'),
+    original: t.ui.keepOriginal,
+    low: translate('ws.levelLow'), medium: translate('ws.levelMedium'),
+    high: translate('ws.levelHigh'), extreme: translate('ws.levelExtreme')
+};
+interface FaqItem {
+    question: string;
+    answer: string;
+}
+const faqItems: FaqItem[] = t.faq || [];
+const featureList = entries.filter(tool => ['pdf', 'convert'].includes(tool.category)).map(tool => tool.name);
+---
+
+<div class="container py-8 relative z-10 flex-1">
+    <h1 class="text-4xl text-center leading-[42px] font-bold mb-0.5 bg-gradient-to-r from-gray-600 to-gray-800 bg-clip-text text-transparent">{t.h1}</h1>
+    <p class="text-slate-600 text-center mb-2">{t.tip}</p>
+    <div class="text-center mb-4">
+        <a class="inline-flex items-center gap-2 px-3 py-2 text-sm font-semibold text-blue-700 hover:underline" href="#pdf-catalog">
+            {copy.all} · {navTitle} <span aria-hidden="true">↓</span>
+        </a>
+    </div>
+    <div class="min-h-[300px]">
+        <PdfTools client:only="react" ui={t.ui} levels={levels} />
+    </div>
+    <ToolStructuredData
+        name={t.h1}
+        applicationCategory="BusinessApplication"
+        description={t.description}
+        keywords={t.keywords}
+        locale={lang}
+        browserRequirements="Requires a modern browser with file APIs and PDF support"
+        featureList={featureList}
+    />
+    <Library pdfOnly />
+    <ToolExample kind="merge-pdf" lang={lang} heading={t.online} paragraphs={[t.onlineCont1, t.onlineCont2]} />
+    <section class="mb-3 rounded-md p-4 bg-pink-100/40 text-xs [&>p]:mb-1">
+        <div class="mb-1 text-sm">🤩</div>
+        <h2 class="text-lg font-bold mb-2">{t.why}</h2>
+        <p>{t.whyCont1}</p>
+        <p>{t.whyCont2}</p>
+    </section>
+    <LocalProcessingBlock />
+    {faqItems.length > 0 && (
+        <section class="mb-3 rounded-md p-4 bg-indigo-100/40 text-xs [&>p]:mb-1">
+            <div class="mb-1 text-sm">❔</div>
+            <h2 class="text-lg font-bold mb-2">{t.faqTitle}</h2>
+            {faqItems.map(item => (
+                <div class="mb-3 last:mb-0">
+                    <h3 class="font-semibold mb-1 text-sm">{item.question}</h3>
+                    <p>{item.answer}</p>
+                </div>
+            ))}
+        </section>
+    )}
+    <Privacy />
+</div>
+{faqItems.length > 0 && (
+    <script type="application/ld+json" set:html={serializeJsonLd({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faqItems.map(item => ({
+            "@type": "Question",
+            "name": item.question,
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": item.answer
+            }
+        }))
+    })}/>
+)}

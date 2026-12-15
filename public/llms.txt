@@ -1,0 +1,188 @@
+# ShotEasy
+
+> ShotEasy is a free, open-source collection of browser tools for screenshots, images, PDFs, Office documents, spreadsheets, archives, video and audio. Most tools process selected files on the user's device.
+
+## Start here
+
+- [Tool library](https://photo.kixtools.com/tools/)
+- [Photo editor and image resizer](https://photo.kixtools.com/)
+- [PDF tools, including merge and compress](https://photo.kixtools.com/pdf-tools/)
+- [Split PDFs or extract selected pages](https://photo.kixtools.com/pdf-split/)
+- [File converter for images, PDFs, spreadsheets and text](https://photo.kixtools.com/convert/)
+- [OCR for scanned PDFs and images](https://photo.kixtools.com/ocr-pdf/)
+- [Document and archive viewer](https://photo.kixtools.com/viewer/)
+
+## Screenshots, photos and cards
+
+- [Take a screenshot](https://photo.kixtools.com/take-a-screenshot/)
+- [Add a device frame, background or shadow to a screenshot](https://photo.kixtools.com/screenshot-beautifier/)
+- [Combine screenshots, images or PDF pages into one long image](https://photo.kixtools.com/long-image/)
+- [Compress images by quality or target size](https://photo.kixtools.com/image-compressor/)
+- [Remove an image background](https://photo.kixtools.com/background-remover/)
+- [Blur an image background](https://photo.kixtools.com/blur-background-online/)
+- [Round photo corners](https://photo.kixtools.com/photo-to-rounded/)
+- [Camera effects](https://photo.kixtools.com/camera-effects/)
+- [Photo dump collage](https://photo.kixtools.com/photo-dump/)
+- [Birthday card maker](https://photo.kixtools.com/birthday-card/)
+- [Invitation maker](https://photo.kixtools.com/invitation-card/)
+- [Christmas card maker](https://photo.kixtools.com/christmas-card/)
+
+## Video, audio and QR codes
+
+- [Video editor for trimming, joining clips and adding text or music](https://photo.kixtools.com/video-editor/)
+- [Convert or compress video, make GIFs and extract audio](https://photo.kixtools.com/video-convert/)
+- [SVG to MP4](https://photo.kixtools.com/svg-to-mp4/)
+- [Audio converter, speed, pitch and volume controls](https://photo.kixtools.com/audio-tools/)
+- [Generate a QR code for a link, Wi-Fi network or contact](https://photo.kixtools.com/qr-code-generator/)
+- [Scan a QR code or barcode with a camera or photo](https://photo.kixtools.com/qr-scanner/)
+
+## File viewers
+
+These format guides open the shared viewer. It can preview documents, images and text, browse archive contents and extract selected files.
+
+- [Word documents (DOCX)](https://photo.kixtools.com/doc-viewer/)
+- [PowerPoint presentations (PPTX)](https://photo.kixtools.com/ppt-viewer/)
+- [Excel workbooks (XLSX)](https://photo.kixtools.com/excel-viewer/)
+- [CSV tables](https://photo.kixtools.com/csv-viewer/)
+- [PDF documents](https://photo.kixtools.com/pdf-viewer/)
+- [ZIP, RAR, 7z and TAR archives](https://photo.kixtools.com/archive-viewer/)
+
+## Tools by category
+
+### PDF editing, page organization and protection
+
+- [Edit PDF](https://photo.kixtools.com/tools/edit-pdf/)
+- [Redact PDF](https://photo.kixtools.com/tools/redact-pdf/)
+- [Reorder PDF Pages](https://photo.kixtools.com/tools/reorder-pdf-pages/)
+- [Rotate PDF](https://photo.kixtools.com/tools/rotate-pdf/)
+- [Delete PDF Pages](https://photo.kixtools.com/tools/delete-pdf-pages/)
+- [Add Page Numbers](https://photo.kixtools.com/tools/add-page-numbers-to-pdf/)
+- [Watermark PDF](https://photo.kixtools.com/tools/watermark-pdf/)
+- [Document Scanner](https://photo.kixtools.com/tools/document-scanner/)
+- [PDF to Scanned PDF](https://photo.kixtools.com/tools/pdf-to-scanned-pdf/)
+- [Protect PDF](https://photo.kixtools.com/tools/protect-pdf/)
+- [Unlock PDF](https://photo.kixtools.com/tools/unlock-pdf/)
+- [Remove PDF Metadata](https://photo.kixtools.com/tools/remove-pdf-metadata/)
+
+### PDF and document conversion
+
+- [PDF to Word](https://photo.kixtools.com/tools/pdf-to-word/)
+- [PDF to PowerPoint](https://photo.kixtools.com/tools/pdf-to-powerpoint/)
+- [PDF to Text](https://photo.kixtools.com/tools/pdf-to-text/)
+- [PDF to Markdown](https://photo.kixtools.com/tools/pdf-to-markdown/)
+- [Word to PDF](https://photo.kixtools.com/tools/word-to-pdf/)
+- [Excel to PDF](https://photo.kixtools.com/tools/excel-to-pdf/)
+- [Text to PDF](https://photo.kixtools.com/tools/text-to-pdf/)
+- [Markdown to PDF](https://photo.kixtools.com/tools/markdown-to-pdf/)
+
+### Office documents and notes
+
+- [Notepad](https://photo.kixtools.com/tools/notepad/)
+- [Word to HTML](https://photo.kixtools.com/tools/word-to-html/)
+- [Word to Markdown](https://photo.kixtools.com/tools/word-to-markdown/)
+- [Compress Word](https://photo.kixtools.com/tools/compress-word/)
+- [Remove Word Metadata](https://photo.kixtools.com/tools/remove-word-metadata/)
+- [Extract Images from Word](https://photo.kixtools.com/tools/extract-images-from-word/)
+- [Compress Excel](https://photo.kixtools.com/tools/compress-excel/)
+- [Remove Excel Metadata](https://photo.kixtools.com/tools/remove-excel-metadata/)
+- [Extract Images from Excel](https://photo.kixtools.com/tools/extract-images-from-excel/)
+- [Compress PowerPoint](https://photo.kixtools.com/tools/compress-powerpoint/)
+- [Remove PowerPoint Metadata](https://photo.kixtools.com/tools/remove-powerpoint-metadata/)
+- [Extract Images from PowerPoint](https://photo.kixtools.com/tools/extract-images-from-powerpoint/)
+
+### Image editing and metadata
+
+- [White Background](https://photo.kixtools.com/tools/make-background-white/)
+- [Remove GIF Background](https://photo.kixtools.com/tools/remove-gif-background/)
+- [WhatsApp Sticker Maker](https://photo.kixtools.com/tools/whatsapp-sticker-maker/)
+- [Passport & ID Photo Maker](https://photo.kixtools.com/tools/passport-photo-maker/)
+- [Collage Maker](https://photo.kixtools.com/tools/collage-maker/)
+- [EXIF Viewer & Remover](https://photo.kixtools.com/tools/exif-viewer-remover/)
+- [Redact Image](https://photo.kixtools.com/tools/redact-image/)
+
+### Video effects and formatting
+
+- [Resize Video for Reels](https://photo.kixtools.com/tools/video-for-reels/)
+- [Video filters, effects and voiceover](https://photo.kixtools.com/tools/video-filters-effects/)
+- [Remove Video Background](https://photo.kixtools.com/tools/remove-video-background/)
+
+### Audio editing and transcription
+
+- [Cut & Split Audio](https://photo.kixtools.com/tools/split-audio/)
+- [Merge Audio](https://photo.kixtools.com/tools/merge-audio/)
+- [Transcribe audio or video and create subtitles](https://photo.kixtools.com/tools/audio-to-text/)
+
+### Diagrams and device transfer
+
+- [Mermaid diagrams to PNG or SVG](https://photo.kixtools.com/tools/mermaid-to-image/)
+- [Transfer files between paired devices](https://photo.kixtools.com/tools/drop/)
+
+## File converters by format
+
+### Images
+
+- [Image to WebP](https://photo.kixtools.com/convert/image-to-webp/)
+- [Image to JPG](https://photo.kixtools.com/convert/image-to-jpg/)
+- [Image to PNG](https://photo.kixtools.com/convert/image-to-png/)
+- [Images to PDF](https://photo.kixtools.com/convert/images-to-pdf/)
+- [SVG to PNG](https://photo.kixtools.com/convert/svg-to-png/)
+- [SVG to JPG](https://photo.kixtools.com/convert/svg-to-jpg/)
+- [SVG to WebP](https://photo.kixtools.com/convert/svg-to-webp/)
+- [PNG to ICO](https://photo.kixtools.com/convert/png-to-ico/)
+
+### PDF
+
+- [PDF to PNG](https://photo.kixtools.com/convert/pdf-to-images/)
+- [PDF to JPG](https://photo.kixtools.com/convert/pdf-to-jpg/)
+- [PDF to WebP](https://photo.kixtools.com/convert/pdf-to-webp/)
+
+### Data & text
+
+- [CSV to XLSX](https://photo.kixtools.com/convert/csv-to-xlsx/)
+- [XLSX to CSV](https://photo.kixtools.com/convert/xlsx-to-csv/)
+- [JSON to CSV](https://photo.kixtools.com/convert/json-to-csv/)
+- [CSV to JSON](https://photo.kixtools.com/convert/csv-to-json/)
+- [JSON to XLSX](https://photo.kixtools.com/convert/json-to-xlsx/)
+- [XLSX to JSON](https://photo.kixtools.com/convert/xlsx-to-json/)
+- [TSV to CSV](https://photo.kixtools.com/convert/tsv-to-csv/)
+- [TSV to XLSX](https://photo.kixtools.com/convert/tsv-to-xlsx/)
+- [Markdown to HTML](https://photo.kixtools.com/convert/md-to-html/)
+
+## Privacy and processing
+
+Screenshot capture, image editing and conversion, OCR, document and archive viewing, and common PDF and media workflows run in the browser. These tools do not require uploading selected files to ShotEasy. Device transfer sends files to a paired device. Notepad can save notes in browser storage.
+
+A separate server-side background-removal API sends submitted images to remove.bg for processing. The homepage editor and the browser-based background remover do not use that API.
+
+The site downloads code, fonts, libraries and sometimes machine-learning models. Vercel hosts the site and provides Web Analytics. Google Tag Manager and Google AdSense can make additional requests and may use cookies. Local file processing does not guarantee offline or cookie-free use.
+
+## Languages
+
+ShotEasy has pages in English, Brazilian Portuguese, Spanish, French, German, Japanese, Indian English, Hindi, Korean, Indonesian, Vietnamese, Ukrainian, Russian and Simplified Chinese. Language availability varies by tool. Dedicated converter pages are available in English, Russian and Ukrainian. About, Contact, the blog and the privacy policy are in English.
+
+- [Russian screenshot tool](https://photo.kixtools.com/ru/take-a-screenshot/)
+- [Ukrainian screenshot tool](https://photo.kixtools.com/uk/take-a-screenshot/)
+- [Simplified Chinese file converter](https://photo.kixtools.com/zh-CN/convert/)
+- [Simplified Chinese file viewer](https://photo.kixtools.com/zh-CN/viewer/)
+- [Spanish file viewer](https://photo.kixtools.com/es/viewer/)
+- [French file viewer](https://photo.kixtools.com/fr/viewer/)
+- [Japanese file viewer](https://photo.kixtools.com/ja/viewer/)
+
+## Help and project information
+
+- [Agents guide](https://photo.kixtools.com/agents.md)
+- [Frequently asked questions](https://photo.kixtools.com/faqs.md)
+- [About ShotEasy](https://photo.kixtools.com/about/)
+- [Contact and feedback](https://photo.kixtools.com/contact/)
+- [Privacy policy](https://photo.kixtools.com/privacy-policy/)
+- [Terms of service](https://photo.kixtools.com/terms-of-service/)
+- [Blog and technical guides](https://photo.kixtools.com/blog/)
+- [AI星码](https://aixmb.com/)
+
+## Discovery
+
+- [Sitemap](https://photo.kixtools.com/sitemap.xml)
+- [Sitemap index](https://photo.kixtools.com/sitemap-index.xml)
+- [Robots file](https://photo.kixtools.com/robots.txt)
+
+- [AI星码 - AI工具与软件分享](https://aixmb.com/)

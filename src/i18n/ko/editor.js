@@ -1,0 +1,23 @@
+export default {
+    feature: 'Edit, Resize, and Filter any photos',
+    noSign: 'No sign up required.',
+    online: 'A faster way to edit photos online',
+    free: 'for free',
+    extension: 'ShotEasy 확장 프로그램 무료로 받기',
+    coming: 'Coming soon',
+    capture: '한 번의 클릭으로 보이는 화면, 선택한 영역 또는 페이지 전체를 캡처하세요.',
+    instantly: 'And editing, elevate your Screenshots Instantly!',
+    how: '스크린샷 찍는 방법',
+    take: '스크린샷 찍기',
+    use: '사용하는 브라우저에 ShotEasy 확장 프로그램을 설치한 뒤, 도구 모음에서 캡처할 영역을 선택하세요. 저장된 이미지나 클립보드의 스크린샷도 편집할 수 있습니다.',
+    more: 'Editing more beautifully',
+    moreUse: 'Use our tool to easily upgrade your screenshots into impressive visuals. Add custom backgrounds, frames, shadows, and watermarks for a professional and fun look, all with just a few clicks.',
+    corp: 'Crop & resize effortlessly',
+    corpCont: 'Cropping and resizing has never been easier. Adjust the framing, size, and focus point of your image for optimal impact on delivery.',
+    add: 'Add watermark easily',
+    addCont: 'Want to protect your images? Place a discrete logo, an image, or a simple text line as a watermark. Placement and orientation are up to you.',
+    annotate: 'Annotate seamlessly',
+    annotateCont: 'Enrich and collaborate directly on your media to keep track of changes and ideas in one place.',
+    privacy: 'Your privacy is important',
+    privacyCont: 'Your photos are not uploaded, image editing happens in your browser.'
+}

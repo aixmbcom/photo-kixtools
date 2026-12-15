@@ -1,0 +1,142 @@
+---
+import { libraryCopy } from '@lib/toolCatalog';
+import { getRelativeLocaleUrl } from '@lib/localePaths';
+import { getLocale, getLang } from '@i18n/index';
+import { navigationCopy } from '@i18n/toolNavigation';
+import Logo from '@components/Logo.astro';
+import GitHubIcon from '@components/GitHubIcon.astro';
+import { SITE_IDENTITY } from '@lib/siteIdentity';
+import './navigation/header.css';
+
+const { locale } = Astro.params;
+const lang = getLocale(locale);
+const l = getLang(locale);
+const nav = { ...getLang('en').nav, ...l.nav };
+const copy = navigationCopy[lang] ?? navigationCopy.en;
+const library = libraryCopy(lang);
+const current = Astro.url.pathname.toLowerCase();
+const item = (path: string, key: string) => {
+    const href = getRelativeLocaleUrl(lang, path);
+    const label = nav[key] ?? { name: 'OCR', title: 'OCR & Editable PDF' };
+    return {
+        key, href, active: href.toLowerCase() === current,
+        name: key === 'pdfTools' ? library.categories.pdf : copy.names?.[key] ?? label.name,
+        description: copy.descriptions?.[key] ?? label.title,
+        keywords: [label.name, label.title, navigationCopy.en.names?.[key], path].join(' ')
+    };
+};
+const optItem = (available: unknown, path: string, key: string) => available ? [item(path, key)] : [];
+const editor = item('/', 'editor');
+const screenshot = item('/take-a-screenshot', 'screenshot');
+const compressor = item('/image-compressor', 'compressor');
+const convert = item('/convert', 'convert');
+const shortcuts = { editor, screenshot, compressor, convert };
+const navGroups = [
+    { id: 'images', items: [
+        editor, compressor, item('/background-remover', 'remover'),
+        item('/blur-background-online', 'blurBackground'), item('/photo-to-rounded', 'rounded')
+    ] },
+    { id: 'screenshots', items: [
+        screenshot, item('/screenshot-beautifier', 'beautifier'), item('/long-image', 'longImage'),
+        ...optItem(nav.cameraEffects, '/camera-effects', 'cameraEffects')
+    ] },
+    { id: 'files', items: [
+        convert, item('/viewer', 'viewer'), item('/pdf-tools', 'pdfTools'),
+        item('/pdf-split', 'pdfSplit'), item('/ocr-pdf', 'ocr'),
+        { key: 'toolLibrary', href: getRelativeLocaleUrl(lang, '/tools'),
+          active: current.endsWith('/tools/') || current.includes('/tools/'),
+          name: library.title, description: library.title, keywords: 'tools library all tools' }
+    ] },
+    { id: 'media', items: [
+        item('/video-editor', 'videoEditor'), item('/video-convert', 'videoConvert'),
+        item('/svg-to-mp4', 'svgToMp4'), item('/audio-tools', 'audioTools')
+    ] },
+    { id: 'cards', items: [
+        item('/photo-dump', 'photoDump'), item('/birthday-card', 'birthdayCard'),
+        item('/invitation-card', 'invitationCard'), item('/christmas-card', 'christmasCard')
+    ] },
+    { id: 'qr', items: [item('/qr-code-generator', 'qrCode'), item('/qr-scanner', 'qrScanner')] }
+] as const;
+const activeGroup = navGroups.find(group => group.items.some(tool => tool.active))?.id ?? 'images';
+---
+
+<header class="tool-nav" data-lang={lang}>
+    <nav aria-label="ShotEasy">
+        <a class="brand" href={editor.href} data-google-vignette="false"><Logo height={36} width={36} />ShotEasy</a>
+        <button class="search-trigger mobile" aria-label={copy.search} type="button">
+            <span class="lens" aria-hidden="true"></span>
+        </button>
+        <details class="directory">
+            <summary>
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x=".8" y=".8" width="6.1" height="6.1" rx="1.6" /><rect x="11" y=".8" width="6.1" height="6.1" rx="1.6" />
+                    <rect x=".8" y="11" width="6.1" height="6.1" rx="1.6" /><rect x="11" y="11" width="6.1" height="6.1" rx="1.6" />
+                </svg>
+                <span class="directory-label">{copy.all}</span><span class="chevron"></span>
+            </summary>
+            <div class="nav-panel tool-menu">
+                <button class="search-trigger mobile" type="button">
+                    <span class="lens" aria-hidden="true"></span>{copy.search}
+                </button>
+                <a class="library-link" href={getRelativeLocaleUrl(lang, '/tools')} data-google-vignette="false">
+                    {library.title}<span aria-hidden="true">→</span>
+                </a>
+                {navGroups.map(group => (
+                    <section aria-labelledby={'heading-' + group.id}>
+                        <h2>
+                            <img src={'/navigation/' + group.id + '.svg'} alt="" width="34" height="34" />
+                            <span id={'heading-' + group.id}>{copy.groups[group.id]}</span>
+                            <button type="button" class="group-toggle mobile" aria-labelledby={'heading-' + group.id}
+                                aria-controls={'tools-' + group.id} aria-expanded={group.id === activeGroup}>
+                                <span class="chevron"></span>
+                            </button>
+                        </h2>
+                        <div id={'tools-' + group.id} class="group-links">
+                            {group.items.map(tool => (
+                                <a href={tool.href} aria-current={tool.active ? 'page' : undefined} data-google-vignette="false"
+                                    data-tool={tool.key} data-keywords={tool.keywords} data-description={tool.description}>
+                                    {tool.name}
+                                </a>
+                            ))}
+                        </div>
+                    </section>
+                ))}
+            </div>
+        </details>
+        <div class="shortcuts">
+            {Object.entries(shortcuts).map(([key, tool]) => (
+                <a href={tool.href} aria-current={tool.active ? 'page' : undefined} data-google-vignette="false">
+                    {copy.quick[key as keyof typeof shortcuts]}
+                </a>
+            ))}
+        </div>
+        <div class="tool-search">
+            <label class="search-field">
+                <span class="lens" aria-hidden="true"></span>
+                <input type="search" placeholder={copy.search} aria-label={copy.search} autocomplete="off" spellcheck="false"
+                    role="combobox" aria-controls="tool-results" aria-expanded="false" aria-autocomplete="list" enterkeyhint="search" />
+                <kbd class="search-key" aria-hidden="true">/</kbd>
+            </label>
+            <button type="button" class="clear mobile" aria-label={copy.clear} hidden>×</button>
+            <button type="button" class="cancel mobile">{copy.cancel}</button>
+            <div class="nav-panel results-panel" hidden>
+                <div id="tool-results" role="listbox" aria-label={copy.search}></div>
+                <p class="no-results" role="status" hidden>{copy.empty}</p>
+                <div class="key-help" aria-hidden="true">
+                    <span><kbd>↑</kbd><kbd>↓</kbd>{copy.navigate}</span>
+                    <span><kbd>↵</kbd>{copy.open}</span>
+                    <span><kbd>Esc</kbd>{copy.close}</span>
+                </div>
+            </div>
+        </div>
+        <a class="github-stars" href="https://aixmb.com/" target="_blank" rel="noopener noreferrer"
+            aria-label="AI星码" title="AI星码" data-google-vignette="false">
+            <span aria-hidden="true">AI星码</span>
+        </a>
+        <div class="nav-shade" aria-hidden="true"></div>
+    </nav>
+</header>
+
+<script>
+    import './navigation/header';
+</script>

@@ -1,0 +1,23 @@
+export default {
+    feature: 'Free Online Photo Editor',
+    noSign: 'No sign up required.',
+    online: 'A faster way to edit photos online',
+    free: 'for free',
+    extension: 'Get the free ShotEasy extension',
+    coming: 'Coming soon',
+    capture: 'Capture the visible screen, a selected area, or a full page in one click.',
+    instantly: 'And editing, elevate your Screenshots Instantly!',
+    how: 'How to take a screenshot',
+    take: 'Take a screenshot',
+    use: 'Use the ShotEasy browser extension to capture the visible page, a selected area, or a full page. You can also open a photo from your device or clipboard, or create an image from Markdown.',
+    more: 'Editing more beautifully',
+    moreUse: 'Use our tool to easily upgrade your screenshots into impressive visuals. Add custom backgrounds, frames, shadows, and watermarks for a professional and fun look, all with just a few clicks.',
+    corp: 'Crop & resize effortlessly',
+    corpCont: 'Cropping and resizing has never been easier. Adjust the framing, size, and focus point of your image for optimal impact on delivery.',
+    add: 'Add watermark easily',
+    addCont: 'Want to protect your images? Place a discrete logo, an image, or a simple text line as a watermark. Placement and orientation are up to you.',
+    annotate: 'Annotate seamlessly',
+    annotateCont: 'Enrich and collaborate directly on your media to keep track of changes and ideas in one place.',
+    privacy: 'Your privacy is important',
+    privacyCont: 'Your photos are not uploaded, image editing happens in your browser.'
+}
