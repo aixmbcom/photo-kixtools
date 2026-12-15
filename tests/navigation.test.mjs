@@ -106,12 +106,12 @@ test('the built Node runtime trusts the production host but rejects arbitrary fo
         headers: { host: 'internal.invalid', 'x-forwarded-host': forwardedHost, 'x-forwarded-proto': 'https' },
         socket: { encrypted: true }
     }, { allowedDomains: manifest.allowedDomains });
-    assert.equal(requestWithHost('shoteasy.fun').url, `${CONFIG.website}/viewer/`);
+    assert.equal(requestWithHost(new URL(CONFIG.website).hostname).url, `${CONFIG.website}/viewer/`);
     assert.equal(new URL(requestWithHost('untrusted.invalid').url).hostname, 'localhost');
 });
 
 test('built SSR redirects have exact root-relative Location headers under proxy headers', { skip: !baseUrl }, async () => {
-    for (const forwardedHost of ['shoteasy.fun', 'untrusted.invalid']) {
+    for (const forwardedHost of [new URL(CONFIG.website).hostname, 'untrusted.invalid']) {
         for (const [path, expected] of redirects.slice(0, -1)) {
             const response = await fetch(new URL(path, baseUrl), {
                 redirect: 'manual',
@@ -150,7 +150,7 @@ test('all locale homepages expose root-relative header, tool, and language navig
         for (const href of new Set(internal)) {
             const navigation = await fetch(new URL(href, baseUrl), {
                 redirect: 'manual',
-                headers: { 'x-forwarded-host': 'shoteasy.fun', 'x-forwarded-proto': 'https' },
+                headers: { 'x-forwarded-host': new URL(CONFIG.website).hostname, 'x-forwarded-proto': 'https' },
                 signal: AbortSignal.timeout(30000)
             });
             if (navigation.status >= 300 && navigation.status < 400) {

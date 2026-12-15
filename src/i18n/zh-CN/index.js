@@ -14,11 +14,11 @@ import convert from './convert';
 import viewer from './viewer';
 
 export default {
-    title: '在线截图、图片编辑与格式转换工具 | ShotEasy',
+    title: '在线图片编辑器｜免费截图、图片压缩与格式转换工具 - ShotEasy',
     description:
-        '免费在线截图和编辑照片，直接在浏览器中截图和调整图像大小并为任何照片添加滤镜。将图像转换为各种格式，如 jpg、png、jpeg 或 webp。截取特定区域或滚动截取整个页面。',
+        'ShotEasy 免费在线图片工具箱：截图、截图美化、修图、图片压缩、去除背景、JPG/PNG/WebP 格式转换、PDF 与长图合成。文件在浏览器本地处理，无需上传，免注册即可使用。',
     keywords:
-        'ShotEasy,截图,长页面,编辑照片,照片转换器,图像转换器,在线编辑器,在线更改图像格式,将图像转换为jpg,jpg转webp,jpg转png',
+        '在线图片编辑,免费截图工具,图片压缩,图片格式转换,去背景,长图合成,在线修图,截图美化,jpg转webp,png转jpg,ShotEasy',
     privacy: '隐私',
     terms: '条款',
     blog: '博客',

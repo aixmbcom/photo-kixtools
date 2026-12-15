@@ -1,6 +1,6 @@
 export default {
     title: 'Blur Background Online - Focus Photo Subject | ShotEasy',
-    description: 'Blur photo backgrounds online while keeping the subject sharp. Free browser-based AI tool, no signup required. Upload a photo and export instantly.',
+    description: 'Blur photo backgrounds while keeping the subject sharp. Adjust the blur and export your image in the browser, with no sign-up or server upload.',
     keywords: 'blur background online, photo background blur, blur photo background, portrait blur, subject focus photo editor',
     tips: 'Add an image to keep the subject sharp and blur the background',
     modelTip: 'Uses local AI segmentation to keep the subject sharp, blur the original background, and merge both layers in your browser.',

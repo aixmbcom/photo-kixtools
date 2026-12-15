@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import QRCode from 'qrcode';
+import { CONFIG } from '../src/lib/config.js';
 import { decodeQrFromImageData, isProbablyUrl, openableHref } from '../src/lib/qrScannerCore.js';
 
 // Paints a QR matrix into an RGBA buffer jsQR can read: white quiet zone + black modules.
@@ -26,8 +27,9 @@ const renderQrPixels = (text, scale = 4, quiet = 4) => {
 };
 
 test('decodeQrFromImageData reads a generated QR code', () => {
-    const { data, width, height } = renderQrPixels('https://shoteasy.fun/qr-scanner/');
-    assert.equal(decodeQrFromImageData(data, width, height), 'https://shoteasy.fun/qr-scanner/');
+    const url = `${CONFIG.website}/qr-scanner/`;
+    const { data, width, height } = renderQrPixels(url);
+    assert.equal(decodeQrFromImageData(data, width, height), url);
 });
 
 test('decodeQrFromImageData returns null when no code is present', () => {

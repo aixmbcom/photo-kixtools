@@ -15,7 +15,10 @@ export const toolGuides: Record<string, [string, string][]> = {
         ['/ru/kak-konvertirovat-video/', 'Как конвертировать видео'],
         ['/ru/kak-sdelat-gif-iz-video/', 'Как сделать GIF из видео'],
     ],
-    '/ru/archive-viewer/': [['/ru/kak-otkryt-arhiv/', 'Как открыть архив']],
+    '/ru/archive-viewer/': [
+        ['/ru/kak-otkryt-arhiv/', 'Как открыть архив'],
+        ['/ru/kak-otkryt-rar/', 'Как открыть RAR'],
+    ],
     '/ru/doc-viewer/': [['/ru/kak-otkryt-docx/', 'Как открыть DOCX']],
     '/ru/excel-viewer/': [['/ru/kak-otkryt-excel/', 'Как открыть Excel']],
     '/ru/ppt-viewer/': [['/ru/kak-otkryt-prezentatsiyu/', 'Как открыть презентацию']],

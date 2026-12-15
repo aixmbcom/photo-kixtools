@@ -177,7 +177,7 @@ ShotEasy has pages in English, Brazilian Portuguese, Spanish, French, German, Ja
 - [Privacy policy](https://photo.kixtools.com/privacy-policy/)
 - [Terms of service](https://photo.kixtools.com/terms-of-service/)
 - [Blog and technical guides](https://photo.kixtools.com/blog/)
-- [AI星码](https://aixmb.com/)
+- [ShotEasy source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
 
 ## Discovery
 

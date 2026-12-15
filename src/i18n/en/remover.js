@@ -1,6 +1,7 @@
 export default {
     title: 'Background Remover Online - Create Transparent Images | ShotEasy',
-    description: 'Remove image backgrounds automatically just one click. Background remover tool can process your images FAST & FREE--no signup required. Upload your photo now.',
+    description: 'Remove image backgrounds automatically and export transparent PNGs in your browser. Free, with no sign-up or server upload for the browser-based tool.',
+    keywords: 'background remover, remove background online, transparent background PNG, free background remover, remove image background',
     tips: 'Add an image to remove the background or replace to Any Background',
     how: 'How to remove image background?',
     howCont: 'Just upload your image, Background Remover is automatically to remove image backgrounds.',

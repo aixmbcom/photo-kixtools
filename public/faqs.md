@@ -38,4 +38,5 @@ Tap **Download** or **Save** when the result is ready. Check the browser's downl
 
 Use [Contact](https://photo.kixtools.com/contact/). Include the tool link, device, browser, input format, approximate size and the step that failed. Leave out passwords, personal files and pairing codes.
 
+- [ShotEasy source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
 - [AI星码 - AI工具与软件分享](https://aixmb.com/)

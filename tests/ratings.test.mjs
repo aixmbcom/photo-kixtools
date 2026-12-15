@@ -103,7 +103,7 @@ test('opt-in API uses a private store, keeps votes isolated and reports the same
     process.env = { ...original, SHOTEASY_RATINGS_ENABLED: '1', SHOTEASY_RATINGS_BLOB_TOKEN: 'test-only' };
     const { submitRating, ratingFor } = await import('../src/lib/ratingStore.js?mocked');
     process.env = original;
-    const url = new URL('https://shoteasy.fun/api/ratings');
+    const url = new URL('/api/ratings', CONFIG.website);
     const submit = (rating, clientAddress, origin = url.origin) => {
         const body = JSON.stringify({ tool: 'tools/pdf-to-word', rating });
         const request = new Request(url, { method: 'POST', body, headers: {

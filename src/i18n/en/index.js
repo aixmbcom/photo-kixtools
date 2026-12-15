@@ -21,9 +21,9 @@ import birthdayCard from './birthday-card';
 import invitationCard from './invitation-card';
 
 export default {
-    title: '在线图片编辑器 - 免费修图、截图、图片格式转换工具 | ShotEasy',
-    description: '免费在线图片编辑工具：修图、裁剪、加滤镜、截图美化、图片压缩、JPG/PNG/WebP 格式转换、去背景，浏览器本地处理不用上传，打开就能用。',
-    keywords: '在线图片编辑,免费修图,在线截图,图片格式转换,图片压缩,去背景,photo editor online',
+    title: 'Free Online Photo Editor, Screenshot & Image Tools | ShotEasy',
+    description: 'Edit photos, take screenshots, compress images, remove backgrounds and convert JPG, PNG or WebP files in your browser. Free, local-first tools with no sign-up.',
+    keywords: 'online photo editor, screenshot tool, image compressor, image converter, background remover, browser photo tools',
     privacy: 'Privacy',
     terms: 'Terms',
     blog: 'Blog',

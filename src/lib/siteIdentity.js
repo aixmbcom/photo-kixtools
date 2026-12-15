@@ -6,11 +6,11 @@ export const SITE_IDENTITY = {
     projectId: `${root}#project`,
     websiteId: `${root}#website`,
     maintainerId: `${root}about/#maintainer`,
-    repository: 'https://aixmb.com/',
-    issues: 'https://aixmb.com/',
-    maintainerProfile: 'https://aixmb.com/',
+    repository: 'https://github.com/aixmbcom/photo-kixtools',
+    issues: 'https://github.com/aixmbcom/photo-kixtools/issues',
+    maintainerProfile: 'https://github.com/aixmbcom',
     socialProfile: 'https://aixmb.com/',
-    updatedDate: '2026-09-17'
+    updatedDate: '2026-12-15'
 };
 
 export const siteGraph = [
@@ -18,7 +18,7 @@ export const siteGraph = [
         '@type': 'Organization',
         '@id': SITE_IDENTITY.projectId,
         name: 'ShotEasy',
-        description: 'ShotEasy free online photo editor and screenshot tools by AI星码.',
+        description: 'ShotEasy is a free, local-first browser toolkit by AI星码 for photo editing, screenshots, image compression, file conversion, PDF tools, OCR, and video or GIF tasks.',
         url: root,
         logo: `${root}favicon.svg`,
         sameAs: [SITE_IDENTITY.repository],

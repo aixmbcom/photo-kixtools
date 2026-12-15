@@ -1,6 +1,7 @@
 export default {
     title: 'Round Photo Corners Online and Export PNG | ShotEasy',
-    description: 'Online photo to rounded tool, quickly add rounded to the photo, made of beautiful rounded photo, size of the rounded, generate rounded photo in PNG format.',
+    description: 'Round photo corners online and export a transparent PNG. Adjust the corner radius and process images locally in your browser, with no sign-up.',
+    keywords: 'round photo corners, rounded image online, rounded corners png, photo corner radius, round picture corners free',
     tip: 'Not uploaded and editing in browser',
     online: 'Photo To Rounded Online',
     onlineCont: 'Online photo to rounded tool, quickly add rounded to the photo, made of beautiful rounded photo, size of the rounded, generate rounded photo in PNG format.',

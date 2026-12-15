@@ -38,7 +38,7 @@ test('JSON-LD serialization cannot close the script element', () => {
 test('llms.txt has Markdown discovery links and discloses the processing exception', async () => {
     const text = await readFile(new URL('../public/llms.txt', import.meta.url), 'utf8');
     for (const path of ['about/', 'contact/', 'privacy-policy/', 'terms-of-service/', 'blog/', 'ocr-pdf/']) {
-        assert.ok(text.includes(`](https://shoteasy.fun/${path})`), path);
+        assert.ok(text.includes(`](${CONFIG.website}/${path})`), path);
     }
     assert.match(text, /separate server-side background-removal API/i);
     assert.doesNotMatch(text, /^- [^\n]*: https:\/\//m);

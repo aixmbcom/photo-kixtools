@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
+import { CONFIG } from '../src/lib/config.js';
 
 const root = new URL('../', import.meta.url);
 const textAt = path => readFile(new URL(path, root), 'utf8');
@@ -51,7 +52,7 @@ test('the content-loader migration preserves all published blog URLs and rendere
         const id = article.slice(0, -3);
         const html = await textAt(`.vercel/output/static/blog/${id}/index.html`);
         assert.equal((html.match(/<h1\b/g) || []).length, 1, id);
-        assert.ok(html.includes(`https://shoteasy.fun/blog/${id}/`), id);
+        assert.ok(html.includes(`${CONFIG.website}/blog/${id}/`), id);
         assert.ok(html.includes('"@type":"Article"'), id);
         assert.ok(html.includes('datePublished'), id);
         assert.match(html, /<article\b[^>]*class="prose\b/, id);

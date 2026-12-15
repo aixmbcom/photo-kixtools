@@ -130,13 +130,13 @@ All commands are run from the root of the project, from a terminal:
 - Navigation links target canonical trailing-slash paths directly, avoiding unnecessary redirects and cached broken slashless redirects. After a redirect hotfix, verify the deployment in a private window; browsers may retain an old permanent redirect.
 - Reference: [Vercel Node 20 deprecation notice](https://vercel.com/changelog/node-js-20-is-being-deprecated).
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAI星码%2Fshot-easy-website)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Faixmbcom%2Fphoto-kixtools)
 
 [Vercel:](https://vercel.com/) used for deploying website
 
 ### If you find anything wrong, give me an Issues
 
-[Give me the bugs](https://aixmb.com/)
+[Report an issue](https://github.com/aixmbcom/photo-kixtools/issues)
 
 ## Update
 

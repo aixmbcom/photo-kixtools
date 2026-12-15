@@ -120,7 +120,7 @@ const langUrls = getPageLocales(Astro.url.pathname).map(item => {
                 <a href="/blog/">{l.blog}</a>
             </nav>
             <div class="social">
-                <a href="https://aixmb.com/" target="_blank" rel="noopener" aria-label="AI星码">AI星码</a>
+                <a href={SITE_IDENTITY.socialProfile} target="_blank" rel="noopener" aria-label="AI星码">AI星码</a>
                 <span class="hidden md:inline text-slate-300">|</span>
                 <span class="sr-only">Ask AI about ShotEasy</span>
                 <a href={chatGptUrl} target="_blank" rel="noopener noreferrer" aria-label="Ask ChatGPT about ShotEasy" title="Ask ChatGPT about ShotEasy">
