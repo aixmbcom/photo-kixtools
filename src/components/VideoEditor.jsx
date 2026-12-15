@@ -451,7 +451,7 @@ export default function VideoEditor({ copy }) {
         if (!output) return;
         const link = document.createElement('a');
         link.href = output.url;
-        link.download = 'shoteasy-video.mp4';
+        link.download = 'kixphoto-video.mp4';
         link.click();
     };
 

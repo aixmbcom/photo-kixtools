@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 // Interface strings and languages. English is the source; src/i18n/<lang>.json holds translations
 // of these strings plus the tool copy from site.ts. Anything missing falls back to English.
 
@@ -184,8 +184,8 @@ export const UI = {
   'offline.needed': 'You’re offline, and this tool isn’t on this device yet. It needs the internet once: connect and try again.',
   'offline.ready': 'Ready: this tool now works on this device with Wi-Fi or mobile data turned off.',
   'offline.badge': 'Works offline',
-  'offline.install': 'Install ShotEasy',
-  'offline.iosSteps': 'To install ShotEasy on iPhone or iPad, tap the Share button, then “Add to Home Screen”.',
+  'offline.install': 'Install KixTools Photo',
+  'offline.iosSteps': 'To install KixTools Photo on iPhone or iPad, tap the Share button, then “Add to Home Screen”.',
   'error.NO_PASSWORD': 'Type the password you want to add.',
   'error.PASSWORDS_DIFFER': 'The two passwords do not match.',
   'error.NOT_OFFICE': 'This file is not a valid Word, Excel or PowerPoint document.',

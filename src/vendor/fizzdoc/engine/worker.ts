@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // One disposable worker per job: the page terminates it when the job ends or is canceled,
 // which also discards the files, passwords and engine memory it held.
 import createQpdf from '@neslinesli93/qpdf-wasm';

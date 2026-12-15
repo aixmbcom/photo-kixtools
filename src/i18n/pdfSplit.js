@@ -10,14 +10,14 @@ const pages = {
     en, fr, ru, uk, 'zh-CN': zh,
     'en-in': {
         ...en,
-        title: 'Split PDF Online Free – Extract Selected Pages | ShotEasy',
+        title: 'Split PDF Online Free – Extract Selected Pages | KixTools Photo',
         keywords: 'split PDF online free, extract selected PDF pages, split PDF by page count, PDF splitter',
         description: 'Save selected PDF pages or split a document into sets of 2, 5 or more pages. Download the files in a ZIP. Your browser processes the PDF without uploading it.',
         h1: 'Split PDF pages online',
         tip: 'Save a page range as one PDF or choose how many pages go in each file. Download the files in one ZIP without uploading your PDF.',
     },
     de: {
-        title: 'PDF teilen und einzelne Seiten extrahieren | ShotEasy',
+        title: 'PDF teilen und einzelne Seiten extrahieren | KixTools Photo',
         description: 'Seiten als eigene PDF speichern oder das Dokument nach einer festen Seitenzahl aufteilen. Alle Dateien als ZIP herunterladen, direkt im Browser ohne Upload.',
         keywords: 'PDF teilen, PDF Seiten extrahieren, PDF nach Seitenzahl aufteilen, PDF trennen',
         h1: 'PDF teilen und Seiten extrahieren',
@@ -38,7 +38,7 @@ const pages = {
         }
     },
     es: {
-        title: 'Dividir PDF y extraer páginas online gratis | ShotEasy',
+        title: 'Dividir PDF y extraer páginas online gratis | KixTools Photo',
         description: 'Extrae las páginas que quieras o divide el PDF cada cierto número de páginas. Descarga los archivos en un ZIP sin subir el documento a un servidor.',
         keywords: 'dividir PDF, extraer páginas de PDF, separar PDF por páginas, dividir PDF en partes',
         h1: 'Dividir PDF y extraer páginas',
@@ -59,7 +59,7 @@ const pages = {
         }
     },
     'pt-br': {
-        title: 'Dividir PDF e extrair páginas online grátis | ShotEasy',
+        title: 'Dividir PDF e extrair páginas online grátis | KixTools Photo',
         description: 'Extraia páginas do PDF ou divida o documento em partes com o número de páginas que escolher. Baixe os arquivos em um ZIP sem enviar o PDF ao servidor.',
         keywords: 'dividir PDF, extrair páginas do PDF, separar páginas de PDF, dividir PDF em partes',
         h1: 'Dividir PDF e extrair páginas',
@@ -80,7 +80,7 @@ const pages = {
         }
     },
     ja: {
-        title: 'PDFを分割・ページを抽出｜指定ページ数ごとに保存 | ShotEasy',
+        title: 'PDFを分割・ページを抽出｜指定ページ数ごとに保存 | KixTools Photo',
         description: 'PDFの必要なページを抽出して1つにまとめるか、指定したページ数ごとに分割してZIPで一括ダウンロード。ブラウザ内で処理するため、ファイルのアップロードは不要です。',
         keywords: 'PDF 分割, PDF ページ抽出, PDF 1ページずつ保存, PDF ページ数で分割',
         h1: 'PDFの分割とページ抽出',
@@ -101,7 +101,7 @@ const pages = {
         }
     },
     ko: {
-        title: 'PDF 분할 및 페이지 추출 – 원하는 쪽수로 나누기 | ShotEasy',
+        title: 'PDF 분할 및 페이지 추출 – 원하는 쪽수로 나누기 | KixTools Photo',
         description: '필요한 페이지만 PDF로 추출하거나 정해진 페이지 수만큼 PDF를 나눠 ZIP으로 다운로드하세요. 파일을 서버에 올리지 않고 브라우저에서 처리합니다.',
         keywords: 'PDF 분할, PDF 페이지 추출, PDF 나누기, PDF 한 페이지씩 저장',
         h1: 'PDF 분할 및 페이지 추출',
@@ -122,7 +122,7 @@ const pages = {
         },
     },
     id: {
-        title: 'Pisah PDF dan Ekstrak Halaman Online Gratis | ShotEasy',
+        title: 'Pisah PDF dan Ekstrak Halaman Online Gratis | KixTools Photo',
         description: 'Ambil halaman tertentu atau pisahkan PDF tiap beberapa halaman. Unduh semua berkas dalam satu ZIP. Proses berjalan di browser tanpa unggah ke server.',
         keywords: 'pisah PDF, ekstrak halaman PDF, pisahkan PDF per halaman, potong PDF',
         h1: 'Pisah PDF dan ekstrak halaman',
@@ -143,7 +143,7 @@ const pages = {
         }
     },
     vn: {
-        title: 'Tách PDF và trích xuất trang trực tuyến miễn phí | ShotEasy',
+        title: 'Tách PDF và trích xuất trang trực tuyến miễn phí | KixTools Photo',
         description: 'Trích xuất các trang đã chọn hoặc chia PDF theo số trang mỗi tệp. Tải các tệp trong một gói ZIP. Xử lý ngay trên trình duyệt, không tải lên máy chủ.',
         keywords: 'tách PDF, trích xuất trang PDF, chia PDF theo số trang, cắt PDF',
         h1: 'Tách PDF và trích xuất trang',
@@ -164,7 +164,7 @@ const pages = {
         }
     },
     hi: {
-        title: 'PDF बाँटें और चुने हुए पेज अलग करें | ShotEasy',
+        title: 'PDF बाँटें और चुने हुए पेज अलग करें | KixTools Photo',
         description: 'चुने हुए पेज एक PDF में निकालें या हर कुछ पेज की अलग PDF बनाकर ZIP डाउनलोड करें। फ़ाइल सर्वर पर अपलोड किए बिना ब्राउज़र में काम करें।',
         keywords: 'PDF बाँटें, PDF से पेज निकालें, PDF स्प्लिट करें, PDF के पेज अलग करें',
         h1: 'PDF बाँटें और पेज अलग करें',

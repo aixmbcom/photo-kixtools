@@ -1,5 +1,5 @@
 export default {
-    title: 'QR Code Generator Online Free, No Upload | ShotEasy',
+    title: 'QR Code Generator Online Free, No Upload | KixTools Photo',
     description: 'Generate QR codes online for free in your browser. Turn text or a link into a QR code with custom colors and error correction — local processing, no upload, no sign-up.',
     keywords: 'qr code generator online, create qr code free, qr code maker, generate qr code for link, qr code generator no sign up',
     h1: 'QR Code Generator Online',

@@ -1,5 +1,5 @@
 export default {
-    title: 'Prendre une capture d\'écran en ligne, sans installation | ShotEasy',
+    title: 'Prendre une capture d\'écran en ligne, sans installation | KixTools Photo',
     description: 'Prenez une capture d\'écran en ligne dans le navigateur : capturez l\'écran, une fenêtre ou un onglet, puis recadrez, ajoutez un fond et enregistrez en PNG. Sans installation et sans envoi sur un serveur.',
     keywords: 'prendre une capture d\'écran en ligne, capture d\'écran en ligne, screenshot en ligne, recadrer capture d\'écran, capture d\'écran navigateur, capture d\'écran sans installation',
     tip: 'Non téléchargé et édition dans le navigateur',
@@ -16,7 +16,7 @@ export default {
     whyCont2: 'Non limité à un système particulier, peut être utilisé dans tous les scénarios',
     whyCont3: 'Aucun plugin requis',
     captureTechTitle: 'Basé sur l’API de capture d’écran du navigateur',
-    captureTechCont1: 'ShotEasy utilise navigator.mediaDevices.getDisplayMedia pour demander l’autorisation de capture directement dans le navigateur, sans plugin ni logiciel séparé.',
+    captureTechCont1: 'KixTools Photo utilise navigator.mediaDevices.getDisplayMedia pour demander l’autorisation de capture directement dans le navigateur, sans plugin ni logiciel séparé.',
     captureTechCont2: 'Vous pouvez capturer le bureau, un onglet, une fenêtre de discussion, un jeu ou une application, puis recadrer, copier et enregistrer l’image comme alternative à l’outil de capture du système.',
     can: 'Puis-je utiliser l\'outil de capture d\'écran fourni par Windows/MacOS ?',
     canWin: 'Capture d\'écran sur PC Windows',
@@ -35,11 +35,11 @@ export default {
     faq: [
         {
             question: 'Puis-je prendre une capture d\'écran en ligne sans installer de logiciel ?',
-            answer: 'Oui. ShotEasy fonctionne dans le navigateur : ouvrez la page, cliquez sur Capture d\'écran, choisissez l\'écran, la fenêtre ou l\'onglet, puis enregistrez l\'image.'
+            answer: 'Oui. KixTools Photo fonctionne dans le navigateur : ouvrez la page, cliquez sur Capture d\'écran, choisissez l\'écran, la fenêtre ou l\'onglet, puis enregistrez l\'image.'
         },
         {
             question: 'Mes captures d\'écran sont-elles envoyées sur un serveur ?',
-            answer: 'Non. La capture, le recadrage et l\'édition se font localement dans le navigateur. Les images ne sont pas envoyées sur un serveur ShotEasy.'
+            answer: 'Non. La capture, le recadrage et l\'édition se font localement dans le navigateur. Les images ne sont pas envoyées sur un serveur KixTools Photo.'
         },
         {
             question: 'Puis-je coller une capture d\'écran déjà faite depuis le presse-papiers ?',
@@ -51,7 +51,7 @@ export default {
         },
         {
             question: 'Puis-je capturer une page entière avec défilement ?',
-            answer: 'L\'outil web capture l\'écran, une fenêtre ou un onglet du navigateur. Pour capturer une page entière avec défilement en un clic, utilisez l\'extension ShotEasy pour navigateur.'
+            answer: 'L\'outil web capture l\'écran, une fenêtre ou un onglet du navigateur. Pour capturer une page entière avec défilement en un clic, utilisez l\'extension KixTools Photo pour navigateur.'
         }
     ]
 }

@@ -11,7 +11,7 @@ export function showGitHubStars(link: HTMLAnchorElement) {
         const exact = count.toLocaleString('en-US');
         label.textContent = compact.format(count);
         label.dataset.exact = exact;
-        link.title = `ShotEasy · GitHub · ${exact} ${count === 1 ? 'star' : 'stars'}`;
+        link.title = `KixTools Photo · GitHub · ${exact} ${count === 1 ? 'star' : 'stars'}`;
         link.setAttribute('aria-label', link.title);
         return true;
     }

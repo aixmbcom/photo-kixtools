@@ -12,7 +12,7 @@ import convert from './convert';
 import viewer from './viewer';
 
 export default {
-    title: 'Editor de fotos y capturas online gratis | ShotEasy',
+    title: 'Editor de fotos y capturas online gratis | KixTools Photo',
     description:
         'Edita fotos en línea de forma gratuita, redimensiona y filtra cualquier foto, edita fotos en el navegador, convierte imágenes a jpg/png/jpeg/webp, captura fácilmente áreas o páginas completas',
     keywords:

@@ -1,5 +1,5 @@
 export default {
-    title: 'Photo Dump Maker Online Free — Instagram Photo Collage Carousel | ShotEasy',
+    title: 'Photo Dump Maker Online Free — Instagram Photo Collage Carousel | KixTools Photo',
     description: 'Make a photo dump carousel online for free: turn your photos into scrapbook collage slides for Instagram, with captions and stickers. No upload, no sign-up, no watermark.',
     keywords: 'photo dump maker, photo dump template, instagram collage maker, photo collage maker online free, carousel collage maker, scrapbook collage online',
     h1: 'Photo Dump Maker',

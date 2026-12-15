@@ -11,7 +11,7 @@ const actions = source.slice(source.indexOf('export const copyAsBlob'), source.i
 function browser({ clipboard, click = () => {}, execCommand } = {}) {
     const window = new EventTarget();
     const events = [];
-    window.addEventListener('shoteasy:tool-success', event => events.push(event));
+    window.addEventListener('kixphoto:tool-success', event => events.push(event));
     const document = {
         body: { appendChild() {}, removeChild() {} },
         createElement: () => ({ click, select() {} }),

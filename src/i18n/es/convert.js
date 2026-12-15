@@ -1,5 +1,5 @@
 export default {
-    title: 'Convertidor de archivos en línea gratis | ShotEasy',
+    title: 'Convertidor de archivos en línea gratis | KixTools Photo',
     description: 'Convierte imágenes, PDF y hojas de cálculo en tu navegador. Procesa varios archivos a la vez sin registrarte ni enviarlos a un servidor.',
     keywords: 'convertidor de archivos en línea, conversión por lotes, convertidor de imágenes, convertidor de PDF, convertir hojas de cálculo',
     h1: 'Convertidor de archivos en línea',

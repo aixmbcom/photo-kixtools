@@ -1,5 +1,5 @@
 export default {
-    title: 'Compress Images Online Free, No Upload | ShotEasy',
+    title: 'Compress Images Online Free, No Upload | KixTools Photo',
     description: 'Compress JPG, PNG, WebP, GIF, SVG and AVIF images in your browser with WebAssembly. Batch compression, folder upload and ZIP download, no upload and no sign-up.',
     keywords: 'compress image online, image compressor online, reduce image file size, compress PNG JPG WebP, batch image compressor, compress image without uploading',
     tip: 'Not uploaded, compress in browser with Webassembly',
@@ -32,8 +32,8 @@ export default {
     why: 'Why would you want to compress images?',
     whyCont1: 'Depending on the source of an image, the file could be quite large. A JPG from a professional DSLR camera, for example, could be dozens of megabytes. Depending on your needs, this could be too big. Compressing this image would be very useful.',
     whyCont2: 'Likewise, you might have large images on your phone. These images could be taking up a lot of hard drive space and preventing you from taking more photos. Compressing them could free up more internal storage, fixing this problem.',
-    vsTitle: 'ShotEasy Compress vs TinyPNG Compress',
-    vsTitle1: 'ShotEasy Compress',
+    vsTitle: 'KixTools Photo Compress vs TinyPNG Compress',
+    vsTitle1: 'KixTools Photo Compress',
     vsTitle2: 'TinyPNG Compress',
     vsCont1: 'Using native C++ libraries: libimagequant / libpng / zlib, compiled into WebAssembly, used on the web.',
     vsCont2: 'Compression at the memory level through native encoding.',

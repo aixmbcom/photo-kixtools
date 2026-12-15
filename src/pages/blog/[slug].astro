@@ -56,7 +56,7 @@ const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
                     <h1 class="text-4xl font-extrabold leading-tight text-slate-900">{post.data.title}</h1>
                     <p class="mt-4 text-base leading-7 text-slate-600">{post.data.description}</p>
                     <div class="flex flex-wrap items-center gap-3 text-xs text-slate-400 pt-4 pb-8">
-                        {post.data.author === 'ShotEasy'
+                        {post.data.author === 'KixTools Photo'
                             ? <a href="/about/" rel="author" class="hover:underline">{post.data.author}</a>
                             : <span>{post.data.author}</span>}
                         <time datetime={publishedDate.toISOString()}>{formatDate(publishedDate)}</time>
@@ -95,11 +95,11 @@ const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
     "author": [{
         "@type": "Organization",
         "name": post.data.author,
-        ...(post.data.author === 'ShotEasy' ? { "@id": SITE_IDENTITY.projectId } : {})
+        ...(post.data.author === 'KixTools Photo' ? { "@id": SITE_IDENTITY.projectId } : {})
     }],
     "publisher": {
         "@type": "Organization",
-        "name": "ShotEasy",
+        "name": "KixTools Photo",
         "@id": SITE_IDENTITY.projectId,
         "url": `${CONFIG.website}/`
     },

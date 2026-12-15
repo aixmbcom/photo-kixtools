@@ -2,7 +2,7 @@ import en from '../en/convert.js';
 
 export default {
     ...en,
-    title: 'Online File Converter for Photos, PDFs & Excel | ShotEasy',
+    title: 'Online File Converter for Photos, PDFs & Excel | KixTools Photo',
     description: 'Convert photos, PDF pages and Excel files in your browser for free. Combine photos into one PDF or save spreadsheet data as CSV without uploading files.',
     keywords: 'online file converter, photo converter, PDF converter, Excel file converter',
     h1: 'Free Online File Converter',

@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // Redact PDF: mark areas by dragging on a page or by searching its text. Saving redraws every page
 // as an image with the marks burned in (engine/raster.ts), so what was covered is gone from the file.
 import './redact-pdf.css';

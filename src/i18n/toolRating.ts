@@ -2,7 +2,7 @@ import type { LANGUAGES } from '@lib/config';
 
 const en = {
     homeRatings: 'Site ratings',
-    homePrompt: 'Rate ShotEasy',
+    homePrompt: 'Rate KixTools Photo',
     ratings: 'Ratings',
     prompt: 'How was this tool?',
     rate: 'Rate this tool {n} out of 5',
@@ -18,7 +18,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     'en-in': en,
     'zh-CN': {
         homeRatings: '站内评分人数',
-        homePrompt: '为 ShotEasy 评分',
+        homePrompt: '为 KixTools Photo 评分',
         ratings: '评分人数',
         prompt: '这个工具好用吗？',
         rate: '给这个工具打 {n} 分，满分 5 分',
@@ -30,7 +30,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     'pt-br': {
         homeRatings: 'Avaliações no site',
-        homePrompt: 'Avalie o ShotEasy',
+        homePrompt: 'Avalie o KixTools Photo',
         ratings: 'Avaliações',
         prompt: 'O que achou desta ferramenta?',
         rate: 'Avaliar esta ferramenta com {n} de 5',
@@ -42,7 +42,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     es: {
         homeRatings: 'Valoraciones en el sitio',
-        homePrompt: 'Valora ShotEasy',
+        homePrompt: 'Valora KixTools Photo',
         ratings: 'Valoraciones',
         prompt: '¿Qué te pareció esta herramienta?',
         rate: 'Puntuar esta herramienta con {n} de 5',
@@ -54,7 +54,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     fr: {
         homeRatings: 'Notes sur le site',
-        homePrompt: 'Notez ShotEasy',
+        homePrompt: 'Notez KixTools Photo',
         ratings: 'Notes',
         prompt: 'Qu’avez-vous pensé de cet outil ?',
         rate: 'Donner la note de {n} sur 5 à cet outil',
@@ -66,7 +66,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     de: {
         homeRatings: 'Bewertungen auf dieser Website',
-        homePrompt: 'Bewerte ShotEasy',
+        homePrompt: 'Bewerte KixTools Photo',
         ratings: 'Bewertungen',
         prompt: 'Wie fandest du dieses Tool?',
         rate: 'Diesem Tool {n} von 5 Punkten geben',
@@ -78,7 +78,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     ja: {
         homeRatings: 'サイト内の評価件数',
-        homePrompt: 'ShotEasy を評価する',
+        homePrompt: 'KixTools Photo を評価する',
         ratings: '評価件数',
         prompt: 'このツールはいかがでしたか？',
         rate: 'このツールを5点満点中{n}点で評価する',
@@ -90,7 +90,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     hi: {
         homeRatings: 'साइट पर मिली रेटिंग',
-        homePrompt: 'ShotEasy को रेटिंग दें',
+        homePrompt: 'KixTools Photo को रेटिंग दें',
         ratings: 'कुल रेटिंग',
         prompt: 'आपको यह टूल कैसा लगा?',
         rate: 'इस टूल को 5 में से {n} अंक दें',
@@ -102,7 +102,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     ko: {
         homeRatings: '사이트 내 평가 수',
-        homePrompt: 'ShotEasy 평가하기',
+        homePrompt: 'KixTools Photo 평가하기',
         ratings: '평가 수',
         prompt: '이 도구는 어떠셨나요?',
         rate: '이 도구에 5점 만점에 {n}점 주기',
@@ -114,7 +114,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     id: {
         homeRatings: 'Penilaian di situs ini',
-        homePrompt: 'Beri nilai untuk ShotEasy',
+        homePrompt: 'Beri nilai untuk KixTools Photo',
         ratings: 'Jumlah penilaian',
         prompt: 'Bagaimana pengalaman Anda menggunakan alat ini?',
         rate: 'Beri alat ini nilai {n} dari 5',
@@ -126,7 +126,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     vn: {
         homeRatings: 'Lượt đánh giá trên trang',
-        homePrompt: 'Đánh giá ShotEasy',
+        homePrompt: 'Đánh giá KixTools Photo',
         ratings: 'Lượt đánh giá',
         prompt: 'Bạn thấy công cụ này thế nào?',
         rate: 'Chấm công cụ này {n} trên 5 điểm',
@@ -138,7 +138,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     uk: {
         homeRatings: 'Оцінки на сайті',
-        homePrompt: 'Оцініть ShotEasy',
+        homePrompt: 'Оцініть KixTools Photo',
         ratings: 'Кількість оцінок',
         prompt: 'Як вам цей інструмент?',
         rate: 'Оцінити цей інструмент на {n} з 5',
@@ -150,7 +150,7 @@ const copy: Record<keyof typeof LANGUAGES, typeof en> = {
     },
     ru: {
         homeRatings: 'Оценки на сайте',
-        homePrompt: 'Оцените ShotEasy',
+        homePrompt: 'Оцените KixTools Photo',
         ratings: 'Количество оценок',
         prompt: 'Как вам этот инструмент?',
         rate: 'Оценить этот инструмент на {n} из 5',

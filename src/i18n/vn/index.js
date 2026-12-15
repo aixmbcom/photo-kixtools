@@ -12,7 +12,7 @@ import convert from './convert';
 import viewer from './viewer';
 
 export default {
-    title: 'Chỉnh sửa ảnh và chụp màn hình online miễn phí | ShotEasy',
+    title: 'Chỉnh sửa ảnh và chụp màn hình online miễn phí | KixTools Photo',
     description:
         'Chỉnh sửa ảnh trực tuyến miễn phí, thay đổi kích thước và lọc bất kỳ ảnh nào, chỉnh sửa ảnh trên trình duyệt, chuyển đổi ảnh sang jpg/png/jpeg/webp, dễ dàng chụp ảnh vùng hoặc toàn trang',
     keywords:

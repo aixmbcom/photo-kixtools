@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 import { type UiKey } from './i18n';
 import { FORMATS, type Tool } from './site';
 
@@ -34,7 +34,7 @@ function input(c: Copy, tool: Tool) {
 
 // Shown in the Mermaid box so the page works straight away; replaced by the user's own code.
 const MERMAID_SAMPLE = `flowchart LR
-    A[Your file] --> B{ShotEasy}
+    A[Your file] --> B{KixTools Photo}
     B -->|PDF, images, audio| C[Processed in your browser]
     C --> D[Saved on your device]`;
 const option = (value: string, label: string, selected = false) => `<option value="${value}"${selected ? ' selected' : ''}>${esc(label)}</option>`;

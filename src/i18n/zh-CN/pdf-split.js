@@ -1,5 +1,5 @@
 export default {
-    title: '在线拆分 PDF，提取指定页面或按页数分割 | ShotEasy',
+    title: '在线拆分 PDF，提取指定页面或按页数分割 | KixTools Photo',
     description: '免费在线拆分 PDF，按页码或范围提取指定页面，也可以每隔几页分割成独立的 PDF，打包为 ZIP 下载。浏览器本地处理，文件无需上传。',
     keywords: '在线拆分 PDF, PDF 提取指定页面, PDF 按页数分割, PDF 逐页拆分, PDF 分割器',
     h1: '拆分 PDF 和提取页面',

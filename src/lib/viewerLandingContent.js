@@ -3,10 +3,10 @@
 const content = {
   ru: {
     'doc-viewer': {
-      title: 'Открыть DOCX онлайн бесплатно, без Word | ShotEasy',
+      title: 'Открыть DOCX онлайн бесплатно, без Word | KixTools Photo',
       h1: 'Открыть документ DOCX онлайн',
-      description: 'Откройте документ DOCX онлайн без установки Word и без регистрации. Бесплатный просмотр страниц в браузере: документ обрабатывается локально и не отправляется на сервер ShotEasy.',
-      intro: 'Выберите документ DOCX или перетащите его в поле ниже. ShotEasy покажет страницы прямо в браузере — без установки Word и отправки документа на сервер ShotEasy.',
+      description: 'Откройте документ DOCX онлайн без установки Word и без регистрации. Бесплатный просмотр страниц в браузере: документ обрабатывается локально и не отправляется на сервер KixTools Photo.',
+      intro: 'Выберите документ DOCX или перетащите его в поле ниже. KixTools Photo покажет страницы прямо в браузере — без установки Word и отправки документа на сервер KixTools Photo.',
       keywords: 'открыть docx онлайн, открыть файл docx, просмотр docx онлайн, открыть документ онлайн',
       tool: { emptyTitle: 'Выберите или перетащите файл DOCX', emptyHint: 'Просмотр .docx в браузере. Старый формат .doc не поддерживается.' },
       stepsTitle: 'Как открыть документ DOCX без Word?',
@@ -18,15 +18,15 @@ const content = {
         { question: 'Можно ли открыть DOCX онлайн бесплатно?', answer: 'Да. Выберите DOCX в поле выше, чтобы просмотреть страницы без установки Word.' },
         { question: 'Отправляется ли документ на сервер?', answer: 'Нет. Файл DOCX обрабатывается локально в браузере. Загрузка компонентов сайта и запросы аналитики или рекламы отдельно от этого могут использовать сеть.' },
         { question: 'Можно ли открыть старый файл DOC?', answer: 'Нет. Этот просмотрщик поддерживает DOCX, но не старый бинарный формат DOC. Сначала сохраните документ как DOCX в совместимой программе.' },
-        { question: 'Можно ли редактировать текст документа?', answer: 'Нет. ShotEasy предназначен для просмотра. Для редактирования используйте Word, LibreOffice или другой редактор документов.' }
+        { question: 'Можно ли редактировать текст документа?', answer: 'Нет. KixTools Photo предназначен для просмотра. Для редактирования используйте Word, LibreOffice или другой редактор документов.' }
       ],
       relatedTitle: 'Другие форматы файлов',
       featureList: ['Локальный просмотр DOCX', 'Переключение страниц', 'Полноэкранный просмотр', 'Скачивание исходного файла и PNG страницы']
     },
     'ppt-viewer': {
-      title: 'Открыть презентацию онлайн бесплатно, без PowerPoint | ShotEasy',
+      title: 'Открыть презентацию онлайн бесплатно, без PowerPoint | KixTools Photo',
       h1: 'Открыть презентацию онлайн',
-      description: 'Откройте презентацию PPTX онлайн без установки PowerPoint. Бесплатно просматривайте слайды в браузере: файл обрабатывается локально и не отправляется на сервер ShotEasy.',
+      description: 'Откройте презентацию PPTX онлайн без установки PowerPoint. Бесплатно просматривайте слайды в браузере: файл обрабатывается локально и не отправляется на сервер KixTools Photo.',
       intro: 'Просматривайте слайды PPTX без PowerPoint и сохраняйте их в PNG. Презентация остаётся в вашем браузере.',
       keywords: 'открыть pptx онлайн, открыть презентацию онлайн, просмотр слайдов pptx',
       tool: { emptyTitle: 'Выберите или перетащите презентацию PPTX', emptyHint: 'Просмотр .pptx в браузере. Старый формат .ppt не поддерживается.' },
@@ -39,16 +39,16 @@ const content = {
         { question: 'Можно ли открыть PPTX онлайн бесплатно?', answer: 'Да. Выберите PPTX в поле выше, чтобы просмотреть слайды без установки PowerPoint.' },
         { question: 'Отправляется ли презентация на сервер?', answer: 'Нет. Файл PPTX обрабатывается локально в браузере. Загрузка компонентов сайта и запросы аналитики или рекламы отдельно от этого могут использовать сеть.' },
         { question: 'Можно ли открыть старый файл PPT?', answer: 'Нет. Этот просмотрщик поддерживает PPTX, но не старый бинарный формат PPT. Сначала сохраните презентацию как PPTX в совместимой программе.' },
-        { question: 'Можно ли редактировать слайды или воспроизводить анимацию?', answer: 'Нет. ShotEasy предназначен для просмотра слайдов, а не для редактирования или полноценного показа с анимацией. Для этого используйте программу для презентаций.' }
+        { question: 'Можно ли редактировать слайды или воспроизводить анимацию?', answer: 'Нет. KixTools Photo предназначен для просмотра слайдов, а не для редактирования или полноценного показа с анимацией. Для этого используйте программу для презентаций.' }
       ],
       relatedTitle: 'Другие форматы файлов',
       featureList: ['Локальный просмотр PPTX', 'Миниатюры слайдов', 'Полноэкранный просмотр', 'Сохранение слайда как PNG']
     },
     'excel-viewer': {
-      title: 'Открыть XLSX онлайн бесплатно, без Excel | ShotEasy',
+      title: 'Открыть XLSX онлайн бесплатно, без Excel | KixTools Photo',
       h1: 'Открыть таблицу XLSX онлайн',
-      description: 'Откройте таблицу XLSX онлайн без установки Excel. Бесплатно просматривайте листы в браузере: файл обрабатывается локально и не отправляется на сервер ShotEasy.',
-      intro: 'Выберите таблицу XLSX или перетащите её в поле ниже. ShotEasy покажет листы прямо в браузере — без установки Excel и отправки файла на сервер ShotEasy.',
+      description: 'Откройте таблицу XLSX онлайн без установки Excel. Бесплатно просматривайте листы в браузере: файл обрабатывается локально и не отправляется на сервер KixTools Photo.',
+      intro: 'Выберите таблицу XLSX или перетащите её в поле ниже. KixTools Photo покажет листы прямо в браузере — без установки Excel и отправки файла на сервер KixTools Photo.',
       keywords: 'открыть xlsx онлайн, открыть таблицу excel онлайн, просмотр xlsx онлайн, открыть эксель, открыть эксель онлайн',
       tool: { emptyTitle: 'Выберите или перетащите таблицу XLSX', emptyHint: 'Просмотр .xlsx в браузере. Старый формат .xls не поддерживается.' },
       stepsTitle: 'Как открыть таблицу без Excel?',
@@ -60,16 +60,16 @@ const content = {
         { question: 'Можно ли открыть XLSX онлайн бесплатно?', answer: 'Да. Выберите XLSX в поле выше, чтобы просмотреть листы без установки Excel.' },
         { question: 'Отправляется ли таблица на сервер?', answer: 'Нет. Файл XLSX обрабатывается локально в браузере. Загрузка компонентов сайта и запросы аналитики или рекламы отдельно от этого могут использовать сеть.' },
         { question: 'Можно ли открыть старый файл XLS?', answer: 'Нет. Этот просмотрщик поддерживает XLSX, но не старый бинарный формат XLS. Сначала сохраните таблицу как XLSX в совместимой программе.' },
-        { question: 'Можно ли изменить ячейки или пересчитать формулы?', answer: 'Нет. ShotEasy предназначен для просмотра. Для изменения ячеек, пересчёта формул или макросов используйте программу для работы с таблицами.' }
+        { question: 'Можно ли изменить ячейки или пересчитать формулы?', answer: 'Нет. KixTools Photo предназначен для просмотра. Для изменения ячеек, пересчёта формул или макросов используйте программу для работы с таблицами.' }
       ],
       relatedTitle: 'Другие форматы файлов',
       featureList: ['Локальный просмотр XLSX', 'Навигация по листам', 'Полноэкранный просмотр', 'Скачивание исходного файла']
     },
     'csv-viewer': {
-      title: 'Открыть CSV онлайн бесплатно, без Excel | ShotEasy',
+      title: 'Открыть CSV онлайн бесплатно, без Excel | KixTools Photo',
       h1: 'Открыть таблицу CSV онлайн',
-      description: 'Откройте файл CSV онлайн без установки Excel. Бесплатно просматривайте строки и столбцы в браузере: файл обрабатывается локально и не отправляется на сервер ShotEasy.',
-      intro: 'Выберите файл CSV или перетащите его в поле ниже. ShotEasy покажет таблицу прямо в браузере — без установки Excel и отправки файла на сервер ShotEasy.',
+      description: 'Откройте файл CSV онлайн без установки Excel. Бесплатно просматривайте строки и столбцы в браузере: файл обрабатывается локально и не отправляется на сервер KixTools Photo.',
+      intro: 'Выберите файл CSV или перетащите его в поле ниже. KixTools Photo покажет таблицу прямо в браузере — без установки Excel и отправки файла на сервер KixTools Photo.',
       keywords: 'открыть csv онлайн, просмотр csv онлайн, открыть файл csv, csv таблица онлайн',
       tool: { emptyTitle: 'Выберите или перетащите файл CSV', emptyHint: 'Просмотр .csv в браузере в виде таблицы.' },
       stepsTitle: 'Как открыть файл CSV без Excel?',
@@ -81,16 +81,16 @@ const content = {
         { question: 'Можно ли открыть CSV онлайн бесплатно?', answer: 'Да. Выберите CSV в поле выше, чтобы просмотреть таблицу без установки Excel.' },
         { question: 'Отправляется ли файл на сервер?', answer: 'Нет. Файл CSV обрабатывается локально в браузере. Загрузка компонентов сайта и запросы аналитики или рекламы отдельно от этого могут использовать сеть.' },
         { question: 'Сколько строк таблицы показывается?', answer: 'Показываются первые 200 непустых строк файла. Для просмотра полного файла используйте программу для работы с таблицами.' },
-        { question: 'Можно ли изменить ячейки или сохранить таблицу?', answer: 'Нет. ShotEasy предназначен для просмотра. Для изменения ячеек и сохранения используйте программу для работы с таблицами.' }
+        { question: 'Можно ли изменить ячейки или сохранить таблицу?', answer: 'Нет. KixTools Photo предназначен для просмотра. Для изменения ячеек и сохранения используйте программу для работы с таблицами.' }
       ],
       relatedTitle: 'Другие форматы файлов',
       featureList: ['Локальный просмотр CSV', 'Таблица строк и столбцов', 'Скачивание таблицы как PNG', 'Скачивание исходного файла']
     },
     'pdf-viewer': {
-      title: 'Открыть PDF онлайн бесплатно, без установки программ | ShotEasy',
+      title: 'Открыть PDF онлайн бесплатно, без установки программ | KixTools Photo',
       h1: 'Открыть PDF онлайн',
-      description: 'Откройте файл PDF онлайн без установки программ для чтения PDF. Бесплатно просматривайте страницы в браузере: файл обрабатывается локально и не отправляется на сервер ShotEasy.',
-      intro: 'Выберите файл PDF или перетащите его в поле ниже. ShotEasy покажет страницы прямо в браузере — без установки программ и отправки файла на сервер ShotEasy.',
+      description: 'Откройте файл PDF онлайн без установки программ для чтения PDF. Бесплатно просматривайте страницы в браузере: файл обрабатывается локально и не отправляется на сервер KixTools Photo.',
+      intro: 'Выберите файл PDF или перетащите его в поле ниже. KixTools Photo покажет страницы прямо в браузере — без установки программ и отправки файла на сервер KixTools Photo.',
       keywords: 'открыть pdf онлайн, просмотр pdf онлайн, открыть файл pdf, pdf читать онлайн',
       tool: { emptyTitle: 'Выберите или перетащите файл PDF', emptyHint: 'Просмотр .pdf в браузере.' },
       stepsTitle: 'Как открыть файл PDF онлайн?',
@@ -101,21 +101,21 @@ const content = {
       faqs: [
         { question: 'Можно ли открыть PDF онлайн бесплатно?', answer: 'Да. Выберите PDF в поле выше, чтобы просмотреть страницы без установки программ.' },
         { question: 'Отправляется ли файл на сервер?', answer: 'Нет. Файл PDF обрабатывается локально в браузере. Загрузка компонентов сайта и запросы аналитики или рекламы отдельно от этого могут использовать сеть.' },
-        { question: 'Можно ли редактировать PDF или добавлять пометки?', answer: 'Нет. ShotEasy предназначен для просмотра. Для редактирования используйте программу для работы с PDF.' },
+        { question: 'Можно ли редактировать PDF или добавлять пометки?', answer: 'Нет. KixTools Photo предназначен для просмотра. Для редактирования используйте программу для работы с PDF.' },
         { question: 'Можно ли скачать страницу как изображение?', answer: 'Да. Текущую страницу можно скачать как PNG, а также скачать исходный файл PDF.' }
       ],
       relatedTitle: 'Другие форматы файлов',
       featureList: ['Локальный просмотр PDF', 'Миниатюры страниц', 'Полноэкранный просмотр', 'Сохранение страницы как PNG']
     },
     'archive-viewer': {
-      title: 'Открыть ZIP и RAR онлайн бесплатно | ShotEasy',
+      title: 'Открыть ZIP и RAR онлайн бесплатно | KixTools Photo',
       h1: 'Открыть архив ZIP или RAR онлайн',
-      description: 'Откройте архив ZIP или RAR онлайн без установки программ-архиваторов. Бесплатно просматривайте содержимое в браузере: файл обрабатывается локально и не отправляется на сервер ShotEasy.',
-      intro: 'Выберите архив ZIP или RAR или перетащите его в поле ниже. ShotEasy покажет список файлов внутри архива прямо в браузере — без установки архиватора и отправки файла на сервер ShotEasy.',
+      description: 'Откройте архив ZIP или RAR онлайн без установки программ-архиваторов. Бесплатно просматривайте содержимое в браузере: файл обрабатывается локально и не отправляется на сервер KixTools Photo.',
+      intro: 'Выберите архив ZIP или RAR или перетащите его в поле ниже. KixTools Photo покажет список файлов внутри архива прямо в браузере — без установки архиватора и отправки файла на сервер KixTools Photo.',
       keywords: 'открыть zip онлайн, открыть rar онлайн, просмотр архива онлайн, распаковать zip онлайн',
       tool: { emptyTitle: 'Выберите или перетащите архив ZIP или RAR', emptyHint: 'Просмотр .zip и .rar в браузере. Также открываются .7z, .tar и .gz.' },
       stepsTitle: 'Как открыть архив без архиватора?',
-      steps: ['Выберите файл архива на устройстве или перетащите его в поле просмотра.', 'Дождитесь чтения архива. ShotEasy покажет дерево файлов и папок внутри архива.', 'Выберите файл в списке, чтобы просмотреть его, или скачайте отдельный файл либо исходный архив.'],
+      steps: ['Выберите файл архива на устройстве или перетащите его в поле просмотра.', 'Дождитесь чтения архива. KixTools Photo покажет дерево файлов и папок внутри архива.', 'Выберите файл в списке, чтобы просмотреть его, или скачайте отдельный файл либо исходный архив.'],
       limitsTitle: 'Что позволяет этот просмотрщик архивов?',
       limits: ['Это просмотрщик, а не архиватор: изменить содержимое архива и сохранить новый архив нельзя.', 'Поддерживаются ZIP и RAR, а также 7z, tar и gz. Зашифрованные архивы без пароля просмотреть нельзя.', 'Предпросмотр файла внутри архива зависит от его формата: поддерживаются документы, таблицы, PDF, CSV и изображения.', 'Для больших архивов требуется больше памяти. Если архив не открывается, попробуйте актуальный настольный браузер.'],
       faqTitle: 'Вопросы о просмотре архивов онлайн',
@@ -131,10 +131,10 @@ const content = {
   },
   uk: {
     'ppt-viewer': {
-      title: 'Відкрити PPTX онлайн без PowerPoint — безкоштовно | ShotEasy',
+      title: 'Відкрити PPTX онлайн без PowerPoint — безкоштовно | KixTools Photo',
       h1: 'Відкрити презентацію PPTX онлайн',
       description: 'Відкрийте презентацію PPTX онлайн без встановлення PowerPoint. Безкоштовно переглядайте слайди у браузері: файл обробляється локально на вашому пристрої.',
-      intro: 'Виберіть презентацію PPTX або перетягніть її в поле нижче. ShotEasy відобразить слайди у браузері без встановлення PowerPoint і надсилання файлу на сервер ShotEasy.',
+      intro: 'Виберіть презентацію PPTX або перетягніть її в поле нижче. KixTools Photo відобразить слайди у браузері без встановлення PowerPoint і надсилання файлу на сервер KixTools Photo.',
       keywords: 'відкрити pptx онлайн, відкрити презентацію онлайн, перегляд слайдів pptx',
       tool: { emptyTitle: 'Виберіть або перетягніть презентацію PPTX', emptyHint: 'Перегляд .pptx у браузері. Старий формат .ppt не підтримується.' },
       stepsTitle: 'Як відкрити презентацію без PowerPoint?',
@@ -152,10 +152,10 @@ const content = {
       featureList: ['Локальний перегляд PPTX', 'Мініатюри слайдів', 'Повноекранний перегляд', 'Збереження слайда як PNG']
     },
     'doc-viewer': {
-      title: 'Відкрити DOCX онлайн безкоштовно, без Word | ShotEasy',
+      title: 'Відкрити DOCX онлайн безкоштовно, без Word | KixTools Photo',
       h1: 'Відкрити DOCX онлайн',
-      description: 'Відкрийте файл DOCX онлайн без встановлення Word. Безкоштовно переглядайте сторінки у браузері: файл обробляється локально і не надсилається на сервер ShotEasy.',
-      intro: 'Виберіть документ DOCX або перетягніть його в поле нижче. ShotEasy покаже сторінки прямо у браузері — без встановлення Word і надсилання документа на сервер ShotEasy.',
+      description: 'Відкрийте файл DOCX онлайн без встановлення Word. Безкоштовно переглядайте сторінки у браузері: файл обробляється локально і не надсилається на сервер KixTools Photo.',
+      intro: 'Виберіть документ DOCX або перетягніть його в поле нижче. KixTools Photo покаже сторінки прямо у браузері — без встановлення Word і надсилання документа на сервер KixTools Photo.',
       keywords: 'відкрити docx онлайн, відкрити файл docx, перегляд docx онлайн',
       tool: { emptyTitle: 'Виберіть або перетягніть файл DOCX', emptyHint: 'Перегляд .docx у браузері. Старий формат .doc не підтримується.' },
       stepsTitle: 'Як відкрити файл DOCX без Word?',
@@ -167,16 +167,16 @@ const content = {
         { question: 'Чи можна відкрити DOCX онлайн безкоштовно?', answer: 'Так. Виберіть DOCX у полі вище, щоб переглянути сторінки без встановлення Word.' },
         { question: 'Чи надсилається документ на сервер?', answer: 'Ні. Файл DOCX обробляється локально у браузері. Завантаження компонентів сайту та запити аналітики або реклами окремо від цього можуть використовувати мережу.' },
         { question: 'Чи можна відкрити старий файл DOC?', answer: 'Ні. Цей переглядач підтримує DOCX, але не старий бінарний формат DOC. Спочатку збережіть документ як DOCX у сумісній програмі.' },
-        { question: 'Чи можна редагувати текст документа?', answer: 'Ні. ShotEasy призначений для перегляду. Для редагування використовуйте Word, LibreOffice або інший редактор документів.' }
+        { question: 'Чи можна редагувати текст документа?', answer: 'Ні. KixTools Photo призначений для перегляду. Для редагування використовуйте Word, LibreOffice або інший редактор документів.' }
       ],
       relatedTitle: 'Перегляд інших форматів',
       featureList: ['Локальний перегляд DOCX', 'Перемикання сторінок', 'Повноекранний перегляд', 'Завантаження вихідного файлу та PNG сторінки']
     },
     'excel-viewer': {
-      title: 'Відкрити XLSX онлайн безкоштовно, без Excel | ShotEasy',
+      title: 'Відкрити XLSX онлайн безкоштовно, без Excel | KixTools Photo',
       h1: 'Відкрити таблицю XLSX онлайн',
-      description: 'Відкрийте таблицю XLSX онлайн без встановлення Excel. Безкоштовно переглядайте аркуші у браузері: файл обробляється локально і не надсилається на сервер ShotEasy.',
-      intro: 'Виберіть таблицю XLSX або перетягніть її в поле нижче. ShotEasy покаже аркуші прямо у браузері — без встановлення Excel і надсилання файлу на сервер ShotEasy.',
+      description: 'Відкрийте таблицю XLSX онлайн без встановлення Excel. Безкоштовно переглядайте аркуші у браузері: файл обробляється локально і не надсилається на сервер KixTools Photo.',
+      intro: 'Виберіть таблицю XLSX або перетягніть її в поле нижче. KixTools Photo покаже аркуші прямо у браузері — без встановлення Excel і надсилання файлу на сервер KixTools Photo.',
       keywords: 'відкрити xlsx онлайн, відкрити таблицю excel онлайн, перегляд xlsx онлайн',
       tool: { emptyTitle: 'Виберіть або перетягніть таблицю XLSX', emptyHint: 'Перегляд .xlsx у браузері. Старий формат .xls не підтримується.' },
       stepsTitle: 'Як відкрити таблицю без Excel?',
@@ -188,16 +188,16 @@ const content = {
         { question: 'Чи можна відкрити XLSX онлайн безкоштовно?', answer: 'Так. Виберіть XLSX у полі вище, щоб переглянути аркуші без встановлення Excel.' },
         { question: 'Чи надсилається таблиця на сервер?', answer: 'Ні. Файл XLSX обробляється локально у браузері. Завантаження компонентів сайту та запити аналітики або реклами окремо від цього можуть використовувати мережу.' },
         { question: 'Чи можна відкрити старий файл XLS?', answer: 'Ні. Цей переглядач підтримує XLSX, але не старий бінарний формат XLS. Спочатку збережіть таблицю як XLSX у сумісній програмі.' },
-        { question: 'Чи можна змінити комірки або перерахувати формули?', answer: 'Ні. ShotEasy призначений для перегляду. Для зміни комірок, перерахунку формул або макросів використовуйте програму для роботи з таблицями.' }
+        { question: 'Чи можна змінити комірки або перерахувати формули?', answer: 'Ні. KixTools Photo призначений для перегляду. Для зміни комірок, перерахунку формул або макросів використовуйте програму для роботи з таблицями.' }
       ],
       relatedTitle: 'Перегляд інших форматів',
       featureList: ['Локальний перегляд XLSX', 'Навігація між аркушами', 'Повноекранний перегляд', 'Завантаження вихідного файлу']
     },
     'csv-viewer': {
-      title: 'Відкрити CSV онлайн безкоштовно, без Excel | ShotEasy',
+      title: 'Відкрити CSV онлайн безкоштовно, без Excel | KixTools Photo',
       h1: 'Відкрити таблицю CSV онлайн',
-      description: 'Відкрийте файл CSV онлайн без встановлення Excel. Безкоштовно переглядайте рядки та стовпці у браузері: файл обробляється локально і не надсилається на сервер ShotEasy.',
-      intro: 'Виберіть файл CSV або перетягніть його в поле нижче. ShotEasy покаже таблицю прямо у браузері — без встановлення Excel і надсилання файлу на сервер ShotEasy.',
+      description: 'Відкрийте файл CSV онлайн без встановлення Excel. Безкоштовно переглядайте рядки та стовпці у браузері: файл обробляється локально і не надсилається на сервер KixTools Photo.',
+      intro: 'Виберіть файл CSV або перетягніть його в поле нижче. KixTools Photo покаже таблицю прямо у браузері — без встановлення Excel і надсилання файлу на сервер KixTools Photo.',
       keywords: 'відкрити csv онлайн, перегляд csv онлайн, відкрити файл csv, csv таблиця онлайн',
       tool: { emptyTitle: 'Виберіть або перетягніть файл CSV', emptyHint: 'Перегляд .csv у браузері у вигляді таблиці.' },
       stepsTitle: 'Як відкрити файл CSV без Excel?',
@@ -209,16 +209,16 @@ const content = {
         { question: 'Чи можна відкрити CSV онлайн безкоштовно?', answer: 'Так. Виберіть CSV у полі вище, щоб переглянути таблицю без встановлення Excel.' },
         { question: 'Чи надсилається файл на сервер?', answer: 'Ні. Файл CSV обробляється локально у браузері. Завантаження компонентів сайту та запити аналітики або реклами окремо від цього можуть використовувати мережу.' },
         { question: 'Скільки рядків таблиці показується?', answer: 'Показуються перші 200 непорожніх рядків файлу. Для перегляду повного файлу використовуйте програму для роботи з таблицями.' },
-        { question: 'Чи можна змінити комірки або зберегти таблицю?', answer: 'Ні. ShotEasy призначений для перегляду. Для зміни комірок і збереження використовуйте програму для роботи з таблицями.' }
+        { question: 'Чи можна змінити комірки або зберегти таблицю?', answer: 'Ні. KixTools Photo призначений для перегляду. Для зміни комірок і збереження використовуйте програму для роботи з таблицями.' }
       ],
       relatedTitle: 'Перегляд інших форматів',
       featureList: ['Локальний перегляд CSV', 'Таблиця рядків і стовпців', 'Завантаження таблиці як PNG', 'Завантаження вихідного файлу']
     },
     'pdf-viewer': {
-      title: 'Відкрити PDF онлайн безкоштовно, без встановлення програм | ShotEasy',
+      title: 'Відкрити PDF онлайн безкоштовно, без встановлення програм | KixTools Photo',
       h1: 'Відкрити PDF онлайн',
-      description: 'Відкрийте файл PDF онлайн без встановлення програм для читання PDF. Безкоштовно переглядайте сторінки у браузері: файл обробляється локально і не надсилається на сервер ShotEasy.',
-      intro: 'Виберіть файл PDF або перетягніть його в поле нижче. ShotEasy покаже сторінки прямо у браузері — без встановлення програм і надсилання файлу на сервер ShotEasy.',
+      description: 'Відкрийте файл PDF онлайн без встановлення програм для читання PDF. Безкоштовно переглядайте сторінки у браузері: файл обробляється локально і не надсилається на сервер KixTools Photo.',
+      intro: 'Виберіть файл PDF або перетягніть його в поле нижче. KixTools Photo покаже сторінки прямо у браузері — без встановлення програм і надсилання файлу на сервер KixTools Photo.',
       keywords: 'відкрити pdf онлайн, перегляд pdf онлайн, відкрити файл pdf, pdf читати онлайн',
       tool: { emptyTitle: 'Виберіть або перетягніть файл PDF', emptyHint: 'Перегляд .pdf у браузері.' },
       stepsTitle: 'Як відкрити файл PDF онлайн?',
@@ -229,21 +229,21 @@ const content = {
       faqs: [
         { question: 'Чи можна відкрити PDF онлайн безкоштовно?', answer: 'Так. Виберіть PDF у полі вище, щоб переглянути сторінки без встановлення програм.' },
         { question: 'Чи надсилається файл на сервер?', answer: 'Ні. Файл PDF обробляється локально у браузері. Завантаження компонентів сайту та запити аналітики або реклами окремо від цього можуть використовувати мережу.' },
-        { question: 'Чи можна редагувати PDF або додавати позначки?', answer: 'Ні. ShotEasy призначений для перегляду. Для редагування використовуйте програму для роботи з PDF.' },
+        { question: 'Чи можна редагувати PDF або додавати позначки?', answer: 'Ні. KixTools Photo призначений для перегляду. Для редагування використовуйте програму для роботи з PDF.' },
         { question: 'Чи можна зберегти сторінку як зображення?', answer: 'Так. Поточну сторінку можна зберегти як PNG, а також завантажити вихідний файл PDF.' }
       ],
       relatedTitle: 'Перегляд інших форматів',
       featureList: ['Локальний перегляд PDF', 'Мініатюри сторінок', 'Повноекранний перегляд', 'Збереження сторінки як PNG']
     },
     'archive-viewer': {
-      title: 'Відкрити ZIP і RAR онлайн безкоштовно | ShotEasy',
+      title: 'Відкрити ZIP і RAR онлайн безкоштовно | KixTools Photo',
       h1: 'Відкрити архів ZIP або RAR онлайн',
-      description: 'Відкрийте архів ZIP або RAR онлайн без встановлення програм-архіваторів. Безкоштовно переглядайте вміст у браузері: файл обробляється локально і не надсилається на сервер ShotEasy.',
-      intro: 'Виберіть архів ZIP або RAR або перетягніть його в поле нижче. ShotEasy покаже список файлів усередині архіву прямо у браузері — без встановлення архіватора і надсилання файлу на сервер ShotEasy.',
+      description: 'Відкрийте архів ZIP або RAR онлайн без встановлення програм-архіваторів. Безкоштовно переглядайте вміст у браузері: файл обробляється локально і не надсилається на сервер KixTools Photo.',
+      intro: 'Виберіть архів ZIP або RAR або перетягніть його в поле нижче. KixTools Photo покаже список файлів усередині архіву прямо у браузері — без встановлення архіватора і надсилання файлу на сервер KixTools Photo.',
       keywords: 'відкрити zip онлайн, відкрити rar онлайн, перегляд архіву онлайн, розпакувати zip онлайн',
       tool: { emptyTitle: 'Виберіть або перетягніть архів ZIP або RAR', emptyHint: 'Перегляд .zip і .rar у браузері. Також відкриваються .7z, .tar і .gz.' },
       stepsTitle: 'Як відкрити архів без архіватора?',
-      steps: ['Виберіть файл архіву на пристрої або перетягніть його в поле перегляду.', 'Дочекайтеся читання архіву. ShotEasy покаже дерево файлів і папок усередині архіву.', 'Виберіть файл у списку, щоб переглянути його, або завантажте окремий файл чи вихідний архів.'],
+      steps: ['Виберіть файл архіву на пристрої або перетягніть його в поле перегляду.', 'Дочекайтеся читання архіву. KixTools Photo покаже дерево файлів і папок усередині архіву.', 'Виберіть файл у списку, щоб переглянути його, або завантажте окремий файл чи вихідний архів.'],
       limitsTitle: 'Що дозволяє цей переглядач архівів?',
       limits: ['Це переглядач, а не архіватор: змінити вміст архіву і зберегти новий архів не можна.', 'Підтримуються ZIP і RAR, а також 7z, tar і gz. Зашифровані архіви без пароля переглянути не можна.', 'Перегляд файлу всередині архіву залежить від його формату: підтримуються документи, таблиці, PDF, CSV і зображення.', 'Для великих архівів потрібно більше пам’яті. Якщо архів не відкривається, спробуйте актуальний настільний браузер.'],
       faqTitle: 'Питання про перегляд архівів онлайн',
@@ -259,10 +259,10 @@ const content = {
   },
   id: {
     'archive-viewer': {
-      title: 'Buka RAR dan ZIP Online Tanpa Unggah | ShotEasy',
+      title: 'Buka RAR dan ZIP Online Tanpa Unggah | KixTools Photo',
       h1: 'Buka RAR dan ZIP online',
       description: 'Buka file RAR atau ZIP di browser, lihat isi folder, lalu ekstrak dan unduh file yang dipilih. Gratis, tanpa mengunggah arsip ke server.',
-      intro: 'Lihat isi arsip dan unduh file yang Anda perlukan. File diproses di browser tanpa dikirim ke server ShotEasy.',
+      intro: 'Lihat isi arsip dan unduh file yang Anda perlukan. File diproses di browser tanpa dikirim ke server KixTools Photo.',
       keywords: 'buka rar online, buka file rar online, ekstrak zip online',
       tool: { emptyTitle: 'Pilih atau seret file RAR atau ZIP ke sini', emptyHint: 'Anda dapat memilih satu file dari dalam arsip untuk diunduh.' },
       stepsTitle: 'Cara membuka file RAR online',
@@ -282,7 +282,7 @@ const content = {
   },
   fr: {
     'excel-viewer': {
-      title: 'Ouvrir Excel en ligne gratuitement | ShotEasy',
+      title: 'Ouvrir Excel en ligne gratuitement | KixTools Photo',
       h1: 'Ouvrir Excel en ligne',
       description: 'Ouvrez un fichier Excel XLSX en ligne sans installer Excel. Consultez les feuilles gratuitement dans votre navigateur, avec un traitement local du fichier.',
       intro: 'Parcourez les feuilles d’un classeur XLSX sans installer Excel. Le fichier reste dans votre navigateur.',
@@ -303,10 +303,10 @@ const content = {
       featureList: ['Consultation locale de fichiers XLSX', 'Navigation entre les feuilles', 'Affichage plein écran', 'Téléchargement du fichier original']
     },
     'csv-viewer': {
-      title: 'Ouvrir un fichier CSV en ligne gratuitement | ShotEasy',
+      title: 'Ouvrir un fichier CSV en ligne gratuitement | KixTools Photo',
       h1: 'Ouvrir un fichier CSV en ligne',
       description: 'Ouvrez un fichier CSV en ligne sans installer Excel. Consultez les lignes et les colonnes gratuitement dans votre navigateur, avec un traitement local du fichier.',
-      intro: 'Sélectionnez un fichier CSV ou déposez-le ci-dessous pour consulter son tableau sans installer Excel. Le fichier est traité dans votre navigateur, sans être envoyé au serveur ShotEasy.',
+      intro: 'Sélectionnez un fichier CSV ou déposez-le ci-dessous pour consulter son tableau sans installer Excel. Le fichier est traité dans votre navigateur, sans être envoyé au serveur KixTools Photo.',
       keywords: 'ouvrir csv en ligne, visionneuse csv en ligne, ouvrir fichier csv, tableau csv en ligne',
       tool: { emptyTitle: 'Sélectionnez ou déposez un fichier CSV', emptyHint: 'Aperçu des fichiers .csv sous forme de tableau.' },
       stepsTitle: 'Comment ouvrir un fichier CSV sans Excel ?',
@@ -324,10 +324,10 @@ const content = {
       featureList: ['Consultation locale de fichiers CSV', 'Tableau des lignes et colonnes', 'Enregistrement du tableau en PNG', 'Téléchargement du fichier original']
     },
     'pdf-viewer': {
-      title: 'Ouvrir un fichier PDF en ligne gratuitement | ShotEasy',
+      title: 'Ouvrir un fichier PDF en ligne gratuitement | KixTools Photo',
       h1: 'Ouvrir un fichier PDF en ligne',
       description: 'Ouvrez un fichier PDF en ligne sans installer de lecteur PDF. Consultez les pages gratuitement dans votre navigateur, avec un traitement local du fichier.',
-      intro: 'Sélectionnez un fichier PDF ou déposez-le ci-dessous pour consulter ses pages sans installer de lecteur PDF. Le fichier est traité dans votre navigateur, sans être envoyé au serveur ShotEasy.',
+      intro: 'Sélectionnez un fichier PDF ou déposez-le ci-dessous pour consulter ses pages sans installer de lecteur PDF. Le fichier est traité dans votre navigateur, sans être envoyé au serveur KixTools Photo.',
       keywords: 'ouvrir pdf en ligne, visionneuse pdf en ligne, ouvrir fichier pdf, lire pdf en ligne',
       tool: { emptyTitle: 'Sélectionnez ou déposez un fichier PDF', emptyHint: 'Aperçu des fichiers .pdf.' },
       stepsTitle: 'Comment ouvrir un fichier PDF en ligne ?',
@@ -345,14 +345,14 @@ const content = {
       featureList: ['Consultation locale de fichiers PDF', 'Miniatures des pages', 'Affichage plein écran', 'Enregistrement de la page en PNG']
     },
     'archive-viewer': {
-      title: 'Ouvrir une archive ZIP ou RAR en ligne gratuitement | ShotEasy',
+      title: 'Ouvrir une archive ZIP ou RAR en ligne gratuitement | KixTools Photo',
       h1: 'Ouvrir une archive ZIP ou RAR en ligne',
       description: 'Ouvrez une archive ZIP ou RAR en ligne sans installer de logiciel d’archivage. Consultez son contenu gratuitement dans votre navigateur, avec un traitement local du fichier.',
-      intro: 'Sélectionnez une archive ZIP ou RAR ou déposez-la ci-dessous pour consulter la liste des fichiers qu’elle contient, sans installer de logiciel d’archivage. Le fichier est traité dans votre navigateur, sans être envoyé au serveur ShotEasy.',
+      intro: 'Sélectionnez une archive ZIP ou RAR ou déposez-la ci-dessous pour consulter la liste des fichiers qu’elle contient, sans installer de logiciel d’archivage. Le fichier est traité dans votre navigateur, sans être envoyé au serveur KixTools Photo.',
       keywords: 'ouvrir zip en ligne, ouvrir rar en ligne, visionneuse archive en ligne, extraire zip en ligne',
       tool: { emptyTitle: 'Sélectionnez ou déposez une archive ZIP ou RAR', emptyHint: 'Aperçu des archives .zip et .rar. Les formats .7z, .tar et .gz s’ouvrent aussi.' },
       stepsTitle: 'Comment ouvrir une archive sans logiciel d’archivage ?',
-      steps: ['Sélectionnez un fichier d’archive sur votre appareil ou déposez-le dans la zone de consultation.', 'Attendez la lecture de l’archive. ShotEasy affiche l’arborescence des fichiers et des dossiers qu’elle contient.', 'Sélectionnez un fichier dans la liste pour le consulter, ou téléchargez un fichier seul ou l’archive d’origine.'],
+      steps: ['Sélectionnez un fichier d’archive sur votre appareil ou déposez-le dans la zone de consultation.', 'Attendez la lecture de l’archive. KixTools Photo affiche l’arborescence des fichiers et des dossiers qu’elle contient.', 'Sélectionnez un fichier dans la liste pour le consulter, ou téléchargez un fichier seul ou l’archive d’origine.'],
       limitsTitle: 'Que permet cette visionneuse d’archives ?',
       limits: ['Elle permet de consulter une archive, pas d’en modifier le contenu ni d’enregistrer une nouvelle archive.', 'Les formats ZIP et RAR sont pris en charge, ainsi que 7z, tar et gz. Les archives chiffrées ne peuvent pas être consultées sans mot de passe.', 'L’aperçu d’un fichier dans l’archive dépend de son format : les documents, tableurs, PDF, CSV et images sont pris en charge.', 'Les grosses archives demandent davantage de mémoire. Si l’archive ne s’ouvre pas, essayez un navigateur de bureau récent.'],
       faqTitle: 'Questions sur les archives en ligne',
@@ -366,7 +366,7 @@ const content = {
       featureList: ['Consultation locale des archives ZIP et RAR', 'Liste des fichiers de l’archive', 'Aperçu des fichiers de l’archive', 'Téléchargement de fichiers seuls']
     },
     'doc-viewer': {
-      title: 'Ouvrir un fichier DOCX en ligne sans Word | ShotEasy',
+      title: 'Ouvrir un fichier DOCX en ligne sans Word | KixTools Photo',
       h1: 'Ouvrir un fichier DOCX en ligne',
       description: 'Ouvrez un fichier DOCX sans installer Word. Parcourez les pages dans votre navigateur et enregistrez celle de votre choix au format PNG.',
       intro: 'Consultez les pages d’un document Word et enregistrez une page en PNG. Le fichier reste dans votre navigateur.',
@@ -387,10 +387,10 @@ const content = {
       featureList: ['Consultation locale de fichiers DOCX', 'Navigation entre les pages', 'Affichage plein écran', 'Téléchargement du fichier original et de la page en PNG']
     },
     'ppt-viewer': {
-      title: 'Ouvrir une présentation PPTX en ligne gratuitement | ShotEasy',
+      title: 'Ouvrir une présentation PPTX en ligne gratuitement | KixTools Photo',
       h1: 'Ouvrir une présentation PPTX en ligne',
       description: 'Ouvrez une présentation PPTX en ligne sans installer PowerPoint. Consultez les diapositives gratuitement dans votre navigateur, avec un traitement local du fichier.',
-      intro: 'Sélectionnez une présentation PPTX ou déposez-la ci-dessous pour consulter ses diapositives sans installer PowerPoint. Le fichier est traité dans votre navigateur, sans être envoyé au serveur ShotEasy.',
+      intro: 'Sélectionnez une présentation PPTX ou déposez-la ci-dessous pour consulter ses diapositives sans installer PowerPoint. Le fichier est traité dans votre navigateur, sans être envoyé au serveur KixTools Photo.',
       keywords: 'ouvrir pptx en ligne, ouvrir présentation powerpoint en ligne, visionneuse pptx en ligne',
       tool: { emptyTitle: 'Sélectionnez ou déposez une présentation PPTX', emptyHint: 'Aperçu des fichiers .pptx. Le format ancien .ppt n’est pas pris en charge.' },
       stepsTitle: 'Comment ouvrir une présentation sans PowerPoint ?',

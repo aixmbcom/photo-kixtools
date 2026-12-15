@@ -136,7 +136,7 @@ export default function AudioTools({ copy = {} }) {
       setStatus('error');
     }
   };
-  const download = () => { if (!output) return; const a = document.createElement('a'); a.href = output.url; a.download = `shoteasy-audio.${output.ext}`; a.click(); };
+  const download = () => { if (!output) return; const a = document.createElement('a'); a.href = output.url; a.download = `kixphoto-audio.${output.ext}`; a.click(); };
   const clear = () => { if (inputUrl) URL.revokeObjectURL(inputUrl); if (outputUrlRef.current) URL.revokeObjectURL(outputUrlRef.current); outputUrlRef.current = ''; if (fileInputRef.current) fileInputRef.current.value = ''; setFile(null); setInputUrl(''); setDuration(0); setTrim({ start: 0, end: 0 }); setOutput(null); setLogs(['Ready. Choose an audio or video file to begin.']); };
 
   return (

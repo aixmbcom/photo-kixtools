@@ -1,5 +1,5 @@
 export default {
-    title: 'QR 코드 생성 온라인 무료, 업로드 없음 | ShotEasy',
+    title: 'QR 코드 생성 온라인 무료, 업로드 없음 | KixTools Photo',
     description: '브라우저에서 무료로 QR 코드를 만드세요. 텍스트나 링크를 색상과 오류 정정 수준을 조절할 수 있는 QR 코드로 변환합니다. 로컬 처리로 업로드가 없고 가입도 필요 없습니다.',
     keywords: 'QR 코드 생성, QR 코드 만들기 온라인, 무료 QR 코드, 링크 QR 코드, QR 코드 생성 가입 없음',
     h1: 'QR 코드 생성 온라인',

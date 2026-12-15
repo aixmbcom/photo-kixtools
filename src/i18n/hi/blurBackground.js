@@ -1,5 +1,5 @@
 export default {
-    title: 'फोटो का बैकग्राउंड ब्लर करें ऑनलाइन | ShotEasy',
+    title: 'फोटो का बैकग्राउंड ब्लर करें ऑनलाइन | KixTools Photo',
     description: 'फोटो में चेहरे या वस्तु को साफ़ रखते हुए पीछे का हिस्सा धुंधला करें। स्लाइडर से ब्लर की मात्रा बदलें और परिणाम देखकर तस्वीर सेव करें।',
     keywords: 'blur background online, photo background blur, background blur kare, portrait blur, subject focus photo editor',
     tips: 'फोटो चुनें और स्लाइडर से बैकग्राउंड का धुंधलापन तय करें।',

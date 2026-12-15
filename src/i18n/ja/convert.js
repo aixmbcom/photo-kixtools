@@ -1,5 +1,5 @@
 export default {
-    title: '無料オンラインファイル変換ツール｜画像・PDF・Excel | ShotEasy',
+    title: '無料オンラインファイル変換ツール｜画像・PDF・Excel | KixTools Photo',
     description: '画像やPDF、表計算ファイルをオンラインで無料変換。複数のPNG画像を1つのPDFにまとめたり、PDFをページごとに画像として保存したりできます。ブラウザ内で処理するため、ファイルのアップロードや登録は不要です。',
     keywords: 'オンラインファイル変換, 画像変換, PDF変換, PNGをPDFに変換, Excel変換',
     h1: 'オンラインファイル変換',

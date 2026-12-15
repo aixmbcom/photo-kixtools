@@ -61,7 +61,7 @@ const graph = [
         '@type': 'BreadcrumbList',
         '@id': `${url}#breadcrumb`,
         itemListElement: [
-            { name: 'ShotEasy', item: homeUrl },
+            { name: 'KixTools Photo', item: homeUrl },
             ...(parent ? [{ name: parent.name, item: new URL(parent.href, CONFIG.website).toString() }] : []),
             { name, item: url }
         ].map((link, index) => ({ '@type': 'ListItem', position: index + 1, ...link }))

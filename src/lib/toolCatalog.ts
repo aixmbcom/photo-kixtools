@@ -28,7 +28,7 @@ export function libraryCopy(lang: string) {
     return { title, categories: { pdf, convert, office, images, video, audio, more } as Record<string, string>, all, empty, clear, related };
 }
 
-// Summaries describe the combined ShotEasy tools, including existing modes.
+// Summaries describe the combined KixTools Photo tools, including existing modes.
 const combined: Record<string, [string, string, string, string]> = {
     'jpg-to-pdf': ['Images to PDF', 'Combine JPG, PNG and other images into one PDF.', '图片转 PDF', '将 JPG、PNG 等图片合并为一个 PDF。'],
     'compress-image-to-20kb': ['Compress to a size', 'Choose 20, 50, 100 KB or your own limit.', '按大小压缩图片', '选择 20、50、100 KB 或自定义大小。'],

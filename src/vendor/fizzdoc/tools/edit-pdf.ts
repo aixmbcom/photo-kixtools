@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // "Edit PDF": change text in place, add new text, white-out areas. Everything runs
 // against the original file in memory. On save, changed lines are rewritten inside the page with
 // the PDF's own font when it has every character (engine/pdf-text.ts); otherwise the old line is

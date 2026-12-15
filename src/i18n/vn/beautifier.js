@@ -1,5 +1,5 @@
 export default {
-    title: 'Làm đẹp ảnh chụp màn hình với khung máy và nền màu | ShotEasy',
+    title: 'Làm đẹp ảnh chụp màn hình với khung máy và nền màu | KixTools Photo',
     description: 'Đặt ảnh chụp màn hình vào khung MacBook hoặc iPhone, chọn nền và chỉnh khoảng cách để nội dung dễ đọc khi chia sẻ.',
     not: 'Chọn ảnh chụp màn hình để thêm khung, nền và khoảng đệm.',
     new: 'Phiên bản mới do LeaferJs phát triển, hãy sử dụng ngay',

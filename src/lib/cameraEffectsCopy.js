@@ -5,7 +5,7 @@ const en = {
   badge: 'longpipe · Local processing',
   tip: 'Virtual background, blur, beautify and auto-framing — right in your browser',
   cards: [
-    ['🔒', 'No video uploads', 'Your camera stream is processed on your device. The browser only downloads the effect model files from ShotEasy.'],
+    ['🔒', 'No video uploads', 'Your camera stream is processed on your device. The browser only downloads the effect model files from KixTools Photo.'],
     ['🎥', 'Virtual background & blur', 'Replace your background with a blur, a solid color or your own image — or keep the original scene.'],
     ['✨', 'Beautify & auto-framing', 'Smooth your skin tone and let the camera follow you as you move. Take a photo or record a clip anytime.'],
   ],
@@ -27,7 +27,7 @@ const en = {
   ],
   faqTitle: 'Camera effects FAQ',
   faqs: [
-    ['Does ShotEasy upload my video?', 'No. The camera stream is processed locally in your browser. Only the effect model files are downloaded from ShotEasy; your video never leaves the device.'],
+    ['Does KixTools Photo upload my video?', 'No. The camera stream is processed locally in your browser. Only the effect model files are downloaded from KixTools Photo; your video never leaves the device.'],
     ['Why is the first start slower?', 'The first run downloads the effect model (about 7 MB) plus face-landmark files (about 1.5 MB). The browser can cache them, so later starts are usually faster.'],
     ['What if my browser has no WebGPU?', 'The tool falls back to WebGL2, which most modern browsers support. If neither is available, it shows your original camera feed and tells you.'],
     ['Does recording include audio?', 'Yes, the camera microphone track is recorded as-is. Noise reduction is not part of this version.'],
@@ -41,7 +41,7 @@ const zh = {
   badge: 'longpipe · 本地处理',
   tip: '虚拟背景、模糊、美颜、自动取景，全部在浏览器中完成',
   cards: [
-    ['🔒', '视频不上传', '摄像头画面在设备本地处理，浏览器只从 ShotEasy 下载特效模型文件。'],
+    ['🔒', '视频不上传', '摄像头画面在设备本地处理，浏览器只从 KixTools Photo 下载特效模型文件。'],
     ['🎥', '虚拟背景与模糊', '把背景换成模糊、纯色或你自己的图片，也可以保留原始场景。'],
     ['✨', '美颜与自动取景', '平滑肤色，镜头还会跟随你移动，随时拍照或录制片段。'],
   ],
@@ -63,7 +63,7 @@ const zh = {
   ],
   faqTitle: '摄像头特效常见问题',
   faqs: [
-    ['ShotEasy 会上传我的视频吗？', '不会。摄像头画面在浏览器本地处理，只从 ShotEasy 下载特效模型文件，视频不会离开设备。'],
+    ['KixTools Photo 会上传我的视频吗？', '不会。摄像头画面在浏览器本地处理，只从 KixTools Photo 下载特效模型文件，视频不会离开设备。'],
     ['为什么第一次启动比较慢？', '首次运行需要下载特效模型（约 7 MB）及面部关键点文件（约 1.5 MB），浏览器缓存后再次启动通常更快。'],
     ['浏览器没有 WebGPU 怎么办？', '工具会回退到 WebGL2，绝大多数现代浏览器都支持。如果两者都没有，会显示原始摄像头画面并提示。'],
     ['录制包含声音吗？', '包含，摄像头麦克风音轨会原样录制。本版本不提供降噪功能。'],
@@ -77,7 +77,7 @@ const ru = {
   badge: 'longpipe · Локальная обработка',
   tip: 'Виртуальный фон, размытие, ретушь и авто-кадрирование — прямо в браузере',
   cards: [
-    ['🔒', 'Видео не загружается', 'Поток с камеры обрабатывается на вашем устройстве. Браузер скачивает только файлы модели эффектов с ShotEasy.'],
+    ['🔒', 'Видео не загружается', 'Поток с камеры обрабатывается на вашем устройстве. Браузер скачивает только файлы модели эффектов с KixTools Photo.'],
     ['🎥', 'Виртуальный фон и размытие', 'Замените фон размытием, сплошным цветом или своим изображением — или оставьте исходную сцену.'],
     ['✨', 'Ретушь и авто-кадрирование', 'Сгладьте тон кожи, а камера будет следовать за вами. Сделайте фото или запишите клип в любой момент.'],
   ],
@@ -99,7 +99,7 @@ const ru = {
   ],
   faqTitle: 'Вопросы об эффектах для камеры',
   faqs: [
-    ['Загружает ли ShotEasy моё видео?', 'Нет. Поток с камеры обрабатывается локально в браузере. С ShotEasy скачиваются только файлы модели эффектов, видео не покидает устройство.'],
+    ['Загружает ли KixTools Photo моё видео?', 'Нет. Поток с камеры обрабатывается локально в браузере. С KixTools Photo скачиваются только файлы модели эффектов, видео не покидает устройство.'],
     ['Почему первый запуск медленнее?', 'При первом запуске скачиваются модель эффектов (около 7 МБ) и файлы ключевых точек лица (около 1,5 МБ). Браузер может их кэшировать, поэтому следующие запуски обычно быстрее.'],
     ['Что делать, если в браузере нет WebGPU?', 'Инструмент перейдёт на WebGL2, который поддерживают почти все современные браузеры. Если нет и его, будет показано исходное видео с камеры.'],
     ['Записывается ли звук?', 'Да, звук с микрофона камеры записывается как есть. Шумоподавления в этой версии нет.'],
@@ -113,7 +113,7 @@ const uk = {
   badge: 'longpipe · Локальна обробка',
   tip: 'Віртуальний фон, розмиття, ретуш і авто-кадрування — просто в браузері',
   cards: [
-    ['🔒', 'Відео не завантажується', 'Потік із камери обробляється на вашому пристрої. Браузер завантажує лише файли моделі ефектів із ShotEasy.'],
+    ['🔒', 'Відео не завантажується', 'Потік із камери обробляється на вашому пристрої. Браузер завантажує лише файли моделі ефектів із KixTools Photo.'],
     ['🎥', 'Віртуальний фон і розмиття', 'Замініть фон розмиттям, суцільним кольором або власним зображенням — або залиште початкову сцену.'],
     ['✨', 'Ретуш і авто-кадрування', 'Згладьте тон шкіри, а камера стежитиме за вами. Зробіть фото або запишіть кліп у будь-який момент.'],
   ],
@@ -135,7 +135,7 @@ const uk = {
   ],
   faqTitle: 'Питання про ефекти для камери',
   faqs: [
-    ['Чи завантажує ShotEasy моє відео?', 'Ні. Потік із камери обробляється локально в браузері. Із ShotEasy завантажуються лише файли моделі ефектів, відео не покидає пристрій.'],
+    ['Чи завантажує KixTools Photo моє відео?', 'Ні. Потік із камери обробляється локально в браузері. Із KixTools Photo завантажуються лише файли моделі ефектів, відео не покидає пристрій.'],
     ['Чому перший запуск повільніший?', 'Під час першого запуску завантажуються модель ефектів (близько 7 МБ) і файли ключових точок обличчя (близько 1,5 МБ). Браузер може їх кешувати, тому наступні запуски зазвичай швидші.'],
     ['Що робити, якщо в браузері немає WebGPU?', 'Інструмент перейде на WebGL2, який підтримують майже всі сучасні браузери. Якщо немає і його, буде показано початкове відео з камери.'],
     ['Чи записується звук?', 'Так, звук із мікрофона камери записується як є. Шумозаглушення в цій версії немає.'],
@@ -149,7 +149,7 @@ const fr = {
   badge: 'longpipe · Traitement local',
   tip: 'Arrière-plan virtuel, flou, retouche et recadrage automatique — dans votre navigateur',
   cards: [
-    ['🔒', 'Aucune vidéo envoyée', 'Le flux de votre caméra est traité sur votre appareil. Le navigateur ne télécharge que les fichiers du modèle d’effets depuis ShotEasy.'],
+    ['🔒', 'Aucune vidéo envoyée', 'Le flux de votre caméra est traité sur votre appareil. Le navigateur ne télécharge que les fichiers du modèle d’effets depuis KixTools Photo.'],
     ['🎥', 'Arrière-plan virtuel et flou', 'Remplacez votre arrière-plan par un flou, une couleur unie ou votre propre image — ou gardez la scène d’origine.'],
     ['✨', 'Retouche et recadrage auto', 'Lissez le teint de votre peau et laissez la caméra vous suivre. Prenez une photo ou enregistrez un clip à tout moment.'],
   ],
@@ -171,7 +171,7 @@ const fr = {
   ],
   faqTitle: 'Questions sur les effets caméra',
   faqs: [
-    ['ShotEasy envoie-t-il ma vidéo ?', 'Non. Le flux de la caméra est traité localement dans votre navigateur. Seuls les fichiers du modèle d’effets sont téléchargés depuis ShotEasy ; votre vidéo ne quitte pas l’appareil.'],
+    ['KixTools Photo envoie-t-il ma vidéo ?', 'Non. Le flux de la caméra est traité localement dans votre navigateur. Seuls les fichiers du modèle d’effets sont téléchargés depuis KixTools Photo ; votre vidéo ne quitte pas l’appareil.'],
     ['Pourquoi le premier démarrage est-il plus lent ?', 'Le premier lancement télécharge le modèle d’effets (environ 7 Mo) et les fichiers de points de repère du visage (environ 1,5 Mo). Le navigateur peut les mettre en cache, donc les démarrages suivants sont généralement plus rapides.'],
     ['Que se passe-t-il sans WebGPU ?', 'L’outil bascule sur WebGL2, pris en charge par la plupart des navigateurs modernes. Si aucun des deux n’est disponible, il affiche votre vidéo d’origine.'],
     ['L’enregistrement inclut-il le son ?', 'Oui, la piste du microphone de la caméra est enregistrée telle quelle. La réduction de bruit ne fait pas partie de cette version.'],

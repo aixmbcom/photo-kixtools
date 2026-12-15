@@ -1,5 +1,5 @@
 export default {
-    title: 'Conversor de arquivos online grátis | ShotEasy',
+    title: 'Conversor de arquivos online grátis | KixTools Photo',
     description: 'Converta imagens, PDFs e planilhas direto no navegador. Processe vários arquivos de uma vez, sem cadastro e sem enviar seus dados para um servidor.',
     keywords: 'conversor de arquivos online, conversão em lote, conversor de imagens, conversor de PDF, converter planilhas',
     h1: 'Conversor de arquivos online',

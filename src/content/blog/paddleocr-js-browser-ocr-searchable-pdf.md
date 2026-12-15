@@ -9,7 +9,7 @@ tags: ["PaddleOCR.js", "browser OCR", "searchable PDF", "PP-OCRv5", "local proce
 
 A scanned PDF may look like a normal document, but each page is often just an image. You can read it on screen, yet you cannot reliably search for a name, select a paragraph, or copy a reference number. Optical character recognition, or OCR, solves that problem by detecting text inside the image and converting it into machine-readable characters.
 
-[ShotEasy OCR & Editable PDF](/ocr-pdf/) brings that workflow into the browser. It uses PaddleOCR.js to recognize an image or scanned PDF locally, shows the detected text for review, and exports a PDF with a searchable text layer. The selected document is not uploaded to an OCR server.
+[KixTools Photo OCR & Editable PDF](/ocr-pdf/) brings that workflow into the browser. It uses PaddleOCR.js to recognize an image or scanned PDF locally, shows the detected text for review, and exports a PDF with a searchable text layer. The selected document is not uploaded to an OCR server.
 
 ## What is PaddleOCR?
 
@@ -55,7 +55,7 @@ In practical terms, the workflow looks like this:
 5. The page displays editable OCR results over the scan.
 6. Corrected text is added to the exported PDF as a searchable layer.
 
-ShotEasy currently processes one selected image or PDF at a time. For a multipage PDF, the file remains a single document while its pages are rendered and recognized locally.
+KixTools Photo currently processes one selected image or PDF at a time. For a multipage PDF, the file remains a single document while its pages are rendered and recognized locally.
 
 ## Local OCR does not mean zero downloads
 
@@ -78,7 +78,7 @@ The first OCR run may take longer because model initialization is much heavier t
 
 Even a strong OCR model can make mistakes. Small type, motion blur, compression artifacts, unusual fonts, low contrast, curved pages, handwriting, and complex backgrounds can all affect recognition.
 
-That is why a reliable OCR workflow should include human review instead of immediately exporting raw model output. ShotEasy provides two ways to check the result:
+That is why a reliable OCR workflow should include human review instead of immediately exporting raw model output. KixTools Photo provides two ways to check the result:
 
 - **Page review** places editable fields over detected text regions.
 - **Full text** presents the recognized lines in a simpler text-focused view.
@@ -91,7 +91,7 @@ OCR does not need to visually rebuild the whole document. A common searchable PD
 
 This approach has two advantages. The page still looks like the source document, including stamps, signatures, spacing, and imagery. At the same time, a compatible PDF reader can index, search, and select the OCR text.
 
-Before export, ShotEasy uses the corrected line text rather than blindly using the first OCR prediction. The resulting PDF is useful for:
+Before export, KixTools Photo uses the corrected line text rather than blindly using the first OCR prediction. The resulting PDF is useful for:
 
 - Searching scanned reports and archived documents
 - Copying text from receipts, letters, or printed forms
@@ -117,11 +117,11 @@ Browser OCR is a strong fit when privacy, immediacy, and a simple single-documen
 
 Server processing may be more appropriate for large batches, centralized archives, shared processing jobs, extremely large documents, or pipelines that require powerful GPUs and advanced structure extraction. The main PaddleOCR project supports a much broader deployment ecosystem for those cases.
 
-ShotEasy deliberately focuses on the smaller local workflow: choose one document, recognize it in the browser, correct the text, and export a searchable PDF.
+KixTools Photo deliberately focuses on the smaller local workflow: choose one document, recognize it in the browser, correct the text, and export a searchable PDF.
 
 ## Try local OCR in your browser
 
-Open [ShotEasy OCR & Editable PDF](/ocr-pdf/), select an image or scanned PDF, and recognition starts automatically. Review the detected lines, correct any mistakes, then export the searchable PDF.
+Open [KixTools Photo OCR & Editable PDF](/ocr-pdf/), select an image or scanned PDF, and recognition starts automatically. Review the detected lines, correct any mistakes, then export the searchable PDF.
 
 The first run needs time to download and initialize the model. After that, browser caching can make the workflow faster while your document continues to stay on your device.
 

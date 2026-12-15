@@ -3,7 +3,7 @@ import { workspaces } from './toolRegistry.js';
 import { convertModes } from './convertModePages.js';
 
 // One app per canonical tool. Translations of that app share votes.
-// The homepage describes ShotEasy as a whole, not any one tool.
+// The homepage describes KixTools Photo as a whole, not any one tool.
 const tools = new Set([
     'home', 'take-a-screenshot', 'screenshot-beautifier', 'image-compressor',
     'background-remover', 'blur-background-online', 'photo-to-rounded', 'long-image',

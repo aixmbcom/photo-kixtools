@@ -13,7 +13,7 @@ import viewer from './viewer';
 import qrCode from './qr-code-generator';
 
 export default {
-    title: 'スクリーンショットと写真編集をオンラインで無料利用 | ShotEasy',
+    title: 'スクリーンショットと写真編集をオンラインで無料利用 | KixTools Photo',
     description:
         'オンラインで写真を無料で編集、リサイズ、フィルタリングができます。ブラウザで写真を編集、画像をjpg/png/jpeg/webpに変換、簡単に画面の一部または全体をスクリーンショットできます',
     keywords:
@@ -23,7 +23,7 @@ export default {
     blog: 'ブログ',
     localProcessing: {
         title: 'アップロード不要、ローカル処理',
-        cont1: 'ファイルはブラウザ内でローカルに処理されます。ShotEasyはこれらのツールで画像や動画をサーバーにアップロードする必要がありません。',
+        cont1: 'ファイルはブラウザ内でローカルに処理されます。KixTools Photoはこれらのツールで画像や動画をサーバーにアップロードする必要がありません。',
         cont2: 'スクリーンショット、プライベートな写真、ドキュメント、チュートリアル、商品画像、ちょっとしたメモを、より高いプライバシーで利用できます。'
     },
     nav,

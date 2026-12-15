@@ -1,5 +1,5 @@
 export default {
-    title: 'Scanner QR code en ligne gratuitement — par caméra ou image | ShotEasy',
+    title: 'Scanner QR code en ligne gratuitement — par caméra ou image | KixTools Photo',
     description: 'Scanner QR code en ligne gratuitement dans votre navigateur. Pointez votre caméra vers un code ou envoyez-en une photo — traitement local, sans envoi sur un serveur et sans inscription.',
     keywords: 'scanner qr code en ligne, scan qr code en ligne, lecteur qr code en ligne, scan qr code gratuit, lire qr code depuis image, scanner qr code avec caméra',
     h1: 'Scanner QR code en ligne',

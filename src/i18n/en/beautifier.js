@@ -1,5 +1,5 @@
 export default {
-    title: 'Screenshot Beautifier: Add Background & Frame | ShotEasy',
+    title: 'Screenshot Beautifier: Add Background & Frame | KixTools Photo',
     description: 'Beautify screenshots for free in your browser. Add a gradient, solid or photo background, a MacBook Pro, iPhone, macOS or Windows frame, rounded corners and shadow. No upload, no sign-up.',
     keywords: 'screenshot beautifier, beautify screenshot online, add background to screenshot, screenshot with browser frame, screenshot mockup online, free screenshot beautifier',
     not: 'Not uploaded and editing in browser',
@@ -8,7 +8,7 @@ export default {
     onlineCont: 'Add a gradient, solid or photo background to your screenshot, wrap it in a MacBook Pro, iPhone, macOS or Windows frame, then adjust padding, rounded corners and shadow and export it as a PNG. Your screenshot stays in your browser — it is not uploaded.',
     what: 'What can you do with Screenshot Beautifier Tool?',
     whatCont1: 'Turn a plain screenshot into a share-ready image: pick a background and frame, set the padding, corner radius and shadow, then download it for docs, social posts, Product Hunt launches and client handoffs.',
-    whatCont2: 'Export a PNG at your chosen size, copy it to the clipboard, or copy the styling as HTML to paste into a blog post, docs page or README. Drag the compare slider to check the original against the beautified result. No ShotEasy watermark is added to the export.',
+    whatCont2: 'Export a PNG at your chosen size, copy it to the clipboard, or copy the styling as HTML to paste into a blog post, docs page or README. Drag the compare slider to check the original against the beautified result. No KixTools Photo watermark is added to the export.',
     whatCont3: 'Online Screenshot Beautifier tool works well on Windows, MAC, Linux, Chrome, Firefox, Edge, and Safari.',
     faqTitle: 'Screenshot Beautifier FAQ',
     faq: [
@@ -34,7 +34,7 @@ export default {
         },
         {
             question: 'Does it add a watermark to my screenshot?',
-            answer: 'No. ShotEasy does not add its own watermark to the exported image.'
+            answer: 'No. KixTools Photo does not add its own watermark to the exported image.'
         }
     ]
 }

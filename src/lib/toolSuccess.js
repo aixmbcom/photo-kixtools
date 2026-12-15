@@ -2,6 +2,6 @@
 // with the tool. The rating UI decides whether and when to show an invite.
 export function notifyToolSuccess() {
     if (typeof window !== 'undefined') {
-        window.dispatchEvent(new Event('shoteasy:tool-success'));
+        window.dispatchEvent(new Event('kixphoto:tool-success'));
     }
 }

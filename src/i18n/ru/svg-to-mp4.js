@@ -1,5 +1,5 @@
 export default {
-    title: 'SVG в MP4 онлайн бесплатно — анимированный SVG в GIF и видео | ShotEasy',
+    title: 'SVG в MP4 онлайн бесплатно — анимированный SVG в GIF и видео | KixTools Photo',
     description: 'Конвертируйте анимированный SVG в MP4, GIF или WebM онлайн бесплатно. CSS- и SMIL-анимация, прозрачный фон для GIF/WebM, без загрузки на сервер, регистрации и водяных знаков.',
     keywords: 'svg в mp4, конвертировать svg в gif, svg в видео, анимированный svg в mp4, анимированный svg в gif, конвертер svg онлайн, svg анимация в видео',
     h1: 'Конвертер SVG в MP4',

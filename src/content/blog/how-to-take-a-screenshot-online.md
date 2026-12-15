@@ -1,6 +1,6 @@
 ---
 title: "How to Take a Screenshot Online Without Installing an App"
-description: "Learn how to capture, crop, copy, and save screenshots directly in your browser with ShotEasy."
+description: "Learn how to capture, crop, copy, and save screenshots directly in your browser with KixTools Photo."
 date: 2026-06-30
 cover: "/blog/how-to-take-a-screenshot-online.webp"
 coverAlt: "How to capture a screenshot online and crop a web page before downloading it"
@@ -13,7 +13,7 @@ For a support ticket, a screenshot usually needs just two things in the frame �
 
 1. Open the page you want to capture. Close any menus or notifications that reveal private details.
 2. In a separate tab, open the [Screenshot Tool](/take-a-screenshot/) and choose **Screenshot**.
-3. In the browser’s sharing dialog, select the tab or window with the issue. Check its thumbnail before you confirm. If you select the ShotEasy tab, you will capture the editor itself.
+3. In the browser’s sharing dialog, select the tab or window with the issue. Check its thumbnail before you confirm. If you select the KixTools Photo tab, you will capture the editor itself.
 4. Select **Crop image**. Frame the error and the button or field that triggered it, then choose **Apply crop**.
 5. Use **Copy image** to paste the result into a ticket, or **Save PNG** to attach a file.
 

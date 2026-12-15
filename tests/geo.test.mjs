@@ -9,7 +9,7 @@ test('every supported locale has a complete homepage introduction and four answe
     assert.deepEqual(Object.keys(homepageCopy).sort(), [...CONFIG.locals].sort());
     for (const locale of CONFIG.locals) {
         const copy = homepageCopy[locale];
-        assert.ok(copy.intro.includes('ShotEasy'), locale);
+        assert.ok(copy.intro.includes('KixTools Photo'), locale);
         assert.ok(copy.about && copy.contact && copy.faqTitle, locale);
         assert.equal(copy.questions.length, 4, locale);
         for (const [question, answer] of copy.questions) {
@@ -74,13 +74,13 @@ test('server HTML delivers localized answers, linked entities, and no invented r
         const copy = homepageCopy[locale];
         assert.ok(html.includes(copy.intro), locale);
         assert.ok(html.includes(copy.faqTitle), locale);
-        const faqSection = html.match(/<section\b[^>]*aria-labelledby="shoteasy-questions"[^>]*>([\s\S]*?)<\/section>/)[1];
+        const faqSection = html.match(/<section\b[^>]*aria-labelledby="kixphoto-questions"[^>]*>([\s\S]*?)<\/section>/)[1];
         assert.equal((faqSection.match(/<h3\b/g) || []).length, 4, locale);
         assert.doesNotMatch(faqSection, /<a\b/, locale);
         assert.equal((html.match(/href="\/about\/"/g) || []).length, 1, locale);
         assert.equal((html.match(/href="\/contact\/"/g) || []).length, 1, locale);
         const app = entities.find(entity => entity['@type'] === 'WebApplication');
-        assert.equal(app.name, 'ShotEasy');
+        assert.equal(app.name, 'KixTools Photo');
         assert.equal(app.url, `${CONFIG.website}${path}`);
         assert.equal(app.inLanguage, LANGUAGES_CODE[locale]);
         assert.equal(app.provider['@id'], SITE_IDENTITY.projectId);

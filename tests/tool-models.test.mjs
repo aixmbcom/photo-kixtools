@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { mirrorModel } from '../integrations/tool-models.mjs';
 
 test('only advertise a local model after its parts match the full digest in order', async t => {
-    const dir = await mkdtemp(join(tmpdir(), 'shoteasy-model-'));
+    const dir = await mkdtemp(join(tmpdir(), 'kixphoto-model-'));
     t.after(() => rm(dir, { recursive: true, force: true }));
     const base = pathToFileURL(dir + '/');
     const manifestURL = new URL('model/manifest.json', base);

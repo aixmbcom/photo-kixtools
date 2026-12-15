@@ -341,7 +341,7 @@ const LongImageComposer = ({ locale = 'en' }) => {
             const blob = await canvasToBlob(canvas, mimeType, 0.94);
             const url = URL.createObjectURL(blob);
             const timestamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
-            toDownloadFile(url, `shoteasy-long-image-${timestamp}.${option.format}`);
+            toDownloadFile(url, `kixphoto-long-image-${timestamp}.${option.format}`);
             window.setTimeout(() => URL.revokeObjectURL(url), 1500);
             messageApi.success(t.success);
         } catch (error) {

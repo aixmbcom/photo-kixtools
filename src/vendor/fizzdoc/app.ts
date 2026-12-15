@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 import { clipboardFiles } from '../../lib/clipboardFiles';
 import { modKey } from '../../lib/platform';
 import { notifyToolSuccess } from '../../lib/toolSuccess';

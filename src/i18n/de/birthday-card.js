@@ -2,7 +2,7 @@ import en from '../en/birthday-card';
 
 export default {
     ...en,
-    title: 'Geburtstagskarte online kostenlos erstellen – mit Foto | ShotEasy',
+    title: 'Geburtstagskarte online kostenlos erstellen – mit Foto | KixTools Photo',
     description: 'Geburtstagskarte online kostenlos erstellen: Foto hinzufügen oder Party-Vorlage mit Luftballons und Kuchen wählen, Glückwunsch schreiben und als PNG herunterladen. Kein Upload, keine Anmeldung, kein Wasserzeichen.',
     keywords: 'geburtstagskarte online erstellen, geburtstagskarte kostenlos, geburtstagskarte mit foto erstellen, geburtstagskarte generator, glückwunschkarte online',
     h1: 'Geburtstagskarten-Maker',

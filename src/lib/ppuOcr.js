@@ -1,4 +1,4 @@
-// ppu-paddle-ocr adapter for the ShotEasy OCR tool (src/components/OcrTool.jsx).
+// ppu-paddle-ocr adapter for the KixTools Photo OCR tool (src/components/OcrTool.jsx).
 //
 // Only ru/uk/fr locales use it: ru/uk get the PP-OCRv5 Cyrillic recognition
 // model, fr gets the PP-OCRv5 Latin model. All other locales keep the

@@ -2,7 +2,7 @@ import en from '../en/christmas-card';
 
 export default {
     ...en,
-    title: 'Weihnachtskarte online kostenlos erstellen – mit Foto, ohne Upload | ShotEasy',
+    title: 'Weihnachtskarte online kostenlos erstellen – mit Foto, ohne Upload | KixTools Photo',
     description: 'Weihnachts- oder Neujahrskarte online kostenlos erstellen: Foto hinzufügen, festliches Design wählen, Glückwunsch schreiben und als PNG herunterladen. Kein Upload, keine Anmeldung, kein Wasserzeichen.',
     keywords: 'weihnachtskarte online erstellen kostenlos, weihnachtskarte mit foto erstellen, neujahrskarte erstellen, weihnachtsgrußkarte online, weihnachtskarten generator ohne anmeldung',
     h1: 'Weihnachtskarten-Maker',

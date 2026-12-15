@@ -1,5 +1,5 @@
 export default {
-    title: 'Buka Word, Excel & PPT Online - Office Viewer Gratis | ShotEasy',
+    title: 'Buka Word, Excel & PPT Online - Office Viewer Gratis | KixTools Photo',
     description: 'Buka DOCX, XLSX, PPTX, CSV, PDF, ZIP, dan RAR online di browser. Tanpa instalasi dan tanpa wajib upload file pribadi.',
     keywords: 'buka docx online, office viewer, buka pptx online, excel viewer online, xlsx online, pdf viewer, zip extractor, rar extractor',
     h1: 'Buka Word, Excel & PPT Online - Office Viewer Gratis dan Aman',

@@ -194,8 +194,8 @@ export default function OcrTool({ lang = 'en' }) {
       const pdf = await PDFDocument.create();
       pdf.registerFontkit(fontkit);
       pdf.setTitle(`${baseName(pages[0].name)} OCR`);
-      pdf.setCreator('ShotEasy OCR');
-      pdf.setProducer('ShotEasy PDF Editor');
+      pdf.setCreator('KixTools Photo OCR');
+      pdf.setProducer('KixTools Photo PDF Editor');
       let font;
       const needsUnicodeFont = pages.some((source) => source.items.some((item) => /[^\u0000-\u00ff]/.test(item.text || '')));
       try {

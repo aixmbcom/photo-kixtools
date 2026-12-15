@@ -113,7 +113,7 @@ export const filerobotRu = {
   width: 'Ширина',
   height: 'Высота',
   cropItemNoEffect: 'Предпросмотр для этого варианта обрезки недоступен',
-  // Crop preset folders (ShotEasy)
+  // Crop preset folders (KixTools Photo)
   socialMedia: 'Соцсети',
   instagram: 'Instagram',
   youtube: 'YouTube',

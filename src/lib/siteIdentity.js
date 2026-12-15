@@ -17,8 +17,8 @@ export const siteGraph = [
     {
         '@type': 'Organization',
         '@id': SITE_IDENTITY.projectId,
-        name: 'ShotEasy',
-        description: 'ShotEasy is a free, local-first browser toolkit by AI星码 for photo editing, screenshots, image compression, file conversion, PDF tools, OCR, and video or GIF tasks.',
+        name: 'KixTools Photo',
+        description: 'KixTools Photo is a free, local-first browser toolkit by AI星码 for photo editing, screenshots, image compression, file conversion, PDF tools, OCR, and video or GIF tasks.',
         url: root,
         logo: `${root}favicon.svg`,
         sameAs: [SITE_IDENTITY.repository],
@@ -33,7 +33,7 @@ export const siteGraph = [
     {
         '@type': 'WebSite',
         '@id': SITE_IDENTITY.websiteId,
-        name: 'ShotEasy',
+        name: 'KixTools Photo',
         url: root,
         publisher: { '@id': SITE_IDENTITY.projectId },
         about: { '@id': SITE_IDENTITY.projectId }

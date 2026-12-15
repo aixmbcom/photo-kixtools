@@ -1,5 +1,5 @@
 export default {
-    title: '무료 온라인 파일 변환기 – 이미지, PDF, 엑셀 | ShotEasy',
+    title: '무료 온라인 파일 변환기 – 이미지, PDF, 엑셀 | KixTools Photo',
     description: '이미지, PDF, 엑셀 파일을 브라우저에서 무료로 변환하세요. 회원 가입이나 서버 업로드 없이 여러 파일을 한 번에 처리하고 ZIP 파일로 내려받을 수 있습니다.',
     keywords: '온라인 파일 변환기, 이미지 변환, PDF 변환, 엑셀 변환, 일괄 변환',
     h1: '온라인 파일 변환기',

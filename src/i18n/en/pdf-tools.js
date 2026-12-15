@@ -1,5 +1,5 @@
 export default {
-    title: 'Free Online PDF Tools to Merge, Compress & Edit PDFs | ShotEasy',
+    title: 'Free Online PDF Tools to Merge, Compress & Edit PDFs | KixTools Photo',
     description: 'Merge or compress PDF files in your browser for free. Explore 28 PDF tools to split pages, edit text and convert documents. No upload or sign-up required.',
     keywords: 'online PDF tools, merge PDF, compress PDF, edit PDF, PDF converter',
     h1: 'Online PDF Tools',

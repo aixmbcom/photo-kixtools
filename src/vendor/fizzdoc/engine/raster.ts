@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // Redraws every page of a PDF as an image. Redact PDF burns its marks in, so the text under them is
 // gone from the file, and PDF to scanned PDF uses the same path with an optional scanner look.
 import { PDFDocument, PDFHexString, PDFOperator, PDFOperatorNames as Op, PDFNumber, type PDFRef } from 'pdf-lib';

@@ -1,5 +1,5 @@
 export default {
-    title: 'Online-Dateikonverter für Bilder, PDF und Daten | ShotEasy',
+    title: 'Online-Dateikonverter für Bilder, PDF und Daten | KixTools Photo',
     description: 'Wandle Bilder, PDFs und Tabellen kostenlos im Browser um. Konvertiere mehrere Dateien auf einmal und lade die Ergebnisse ohne Anmeldung als ZIP herunter.',
     keywords: 'Online-Dateikonverter, Dateien umwandeln, Bildkonverter, PDF-Konverter, Tabellen konvertieren',
     h1: 'Online-Dateikonverter',

@@ -1,5 +1,5 @@
 export default {
-    title: '在线文件格式转换器，免费转换图片、PDF 和表格 | ShotEasy',
+    title: '在线文件格式转换器，免费转换图片、PDF 和表格 | KixTools Photo',
     description: '免费在线转换图片、PDF、Excel 表格和文本。可将多张图片合成一个 PDF、按页导出图片，或批量转换文件并打包下载。全程在浏览器本地处理，无需上传或注册。',
     keywords: '在线文件格式转换, 批量文件转换, 图片转换器, PDF 转换器, 表格转换',
     h1: '在线文件格式转换器',

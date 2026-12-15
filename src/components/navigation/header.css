@@ -92,8 +92,8 @@ body:has(> main.tool-scroll) .tool-overlay {
     align-items: center;
     gap: 9px;
     color: #182139;
-    font: 700 22.3px/1 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
-    letter-spacing: -.75px;
+    font: 700 19.6px/1 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: -.55px;
     white-space: nowrap;
     padding-left: 2px;
 }
@@ -360,7 +360,7 @@ html:has(.tool-nav.enhanced details[open], .tool-nav.searching) { overflow: hidd
 @media (max-width: 1160px) {
     .tool-nav { --height: 68px; --edge: 18px; font-size: 15.3px; }
     .tool-nav nav { border-radius: 18px; }
-    .tool-nav .brand { font-size: 20px; }
+    .tool-nav .brand { font-size: 17.8px; }
     .tool-nav .brand svg { width: 32px; }
     .tool-nav .brand::after { margin: 0 9px 0 13px; height: 26px; }
     .tool-nav summary { min-width: 124px; font-size: 15px; padding: 0 11px; }
@@ -386,7 +386,7 @@ html:has(.tool-nav.enhanced details[open], .tool-nav.searching) { overflow: hidd
 @media (max-width: 719px) {
     .tool-nav { --height: 62px; --edge: 12px; font-size: 15.5px; }
     .tool-nav nav { padding-left: 17px; }
-    .tool-nav .brand { padding: 0; font-size: 19.2px; }
+    .tool-nav .brand { padding: 0; font-size: 17px; }
     .tool-nav .brand svg { width: 31px; }
     .tool-nav .brand::after, .tool-nav .shortcuts, .tool-nav .tool-search { display: none; }
     .tool-nav.enhanced .mobile:not([hidden]) { display: flex; align-items: center; }
@@ -425,8 +425,8 @@ html:has(.tool-nav.enhanced details[open], .tool-nav.searching) { overflow: hidd
     .tool-search [role=option] { padding-left: 13px; }
 }
 @media (max-width: 489px) {
-    .tool-nav .brand { gap: 6px; font-size: 17px; }
-    .tool-nav .brand svg { width: 26px; }
+    .tool-nav .brand { gap: 6px; font-size: 14.6px; }
+    .tool-nav .brand svg { width: 24px; }
     .tool-nav summary { min-width: 0; padding: 0 7px; gap: 8px; font-size: 14px; }
     .tool-nav summary svg { display: none; }
     .tool-nav nav { padding-inline: 10px; }

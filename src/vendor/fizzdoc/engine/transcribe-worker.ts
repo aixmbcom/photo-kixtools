@@ -1,6 +1,6 @@
-// Adapted for ShotEasy: on-demand models with local integrity checks.
+// Adapted for KixTools Photo: on-demand models with local integrity checks.
 import { cacheModel, listing, type Wanted } from './models';
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 // Whisper runs in a worker. The first run caches verified public weights
 // and our same-origin WASM runtime. The audio stays in this browser.
 import { env, pipeline, type AutomaticSpeechRecognitionPipeline } from 'speech-transformers';
@@ -18,7 +18,7 @@ const BASE = new URL('/whisper/', self.location.origin).href;
 const MODEL = 'whisper-tiny';
 const WASM = `${BASE}ort/ort-wasm-simd-threaded.wasm`;
 // Bump when the model or runtime changes, so old copies are dropped instead of mixed in.
-const CACHE = 'shoteasy-speech-64d88072-ort1311';
+const CACHE = 'kixphoto-speech-64d88072-ort1311';
 // Whisper hears 30-second windows; 5 seconds of overlap on each side keeps words at the edges.
 const WINDOW = 30;
 const STRIDE = 5;

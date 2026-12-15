@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 // Remove Background: the background goes as soon as a picture is chosen, then the person picks
 // what goes behind (nothing, a colour, their own photo, or a blur), the size, and touches up any
 // spot the model missed. Built for big buttons and few decisions; everything stays on the device.

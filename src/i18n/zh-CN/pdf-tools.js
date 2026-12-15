@@ -1,5 +1,5 @@
 export default {
-    title: '免费在线 PDF 工具箱，合并、压缩、编辑与转换 PDF | ShotEasy',
+    title: '免费在线 PDF 工具箱，合并、压缩、编辑与转换 PDF | KixTools Photo',
     description: '在浏览器里将多个 PDF 合并成一个文件，或压缩 PDF 并比较文件大小。提供 28 种免费工具，可拆分页面、修改文字、识别扫描件和转换文档。文件在本地处理，无需上传或注册。',
     keywords: '在线 PDF 工具, 合并 PDF, 压缩 PDF, PDF 编辑, PDF 转换',
     h1: '在线 PDF 工具箱',

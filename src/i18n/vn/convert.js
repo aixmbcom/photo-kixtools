@@ -1,5 +1,5 @@
 export default {
-    title: 'Chuyển đổi tệp trực tuyến miễn phí | ShotEasy',
+    title: 'Chuyển đổi tệp trực tuyến miễn phí | KixTools Photo',
     description: 'Chuyển đổi ảnh, PDF và bảng tính ngay trong trình duyệt. Xử lý nhiều tệp cùng lúc và tải xuống dưới dạng ZIP mà không cần đăng ký hay tải tệp lên máy chủ.',
     keywords: 'chuyển đổi tệp trực tuyến, đổi định dạng tệp, chuyển đổi ảnh, chuyển đổi PDF, chuyển đổi Excel',
     h1: 'Chuyển đổi tệp trực tuyến',

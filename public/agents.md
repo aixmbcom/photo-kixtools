@@ -1,4 +1,4 @@
-# ShotEasy for AI assistants
+# KixTools Photo for AI assistants
 
 Use the [tool directory](https://photo.kixtools.com/tools/) to find a task and [llms.txt](https://photo.kixtools.com/llms.txt) for a categorized list of direct links. These links open interactive browser tools. A link alone cannot process a file.
 
@@ -30,5 +30,5 @@ Use the [tool directory](https://photo.kixtools.com/tools/) to find a task and [
 - [Privacy policy](https://photo.kixtools.com/privacy-policy/)
 - [Sitemap with localized pages](https://photo.kixtools.com/sitemap.xml)
 
-- [ShotEasy source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
+- [KixTools Photo source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
 - [AI星码 - AI工具与软件分享](https://aixmb.com/)

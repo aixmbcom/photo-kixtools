@@ -1,5 +1,5 @@
 export default {
-    title: 'Invitation Card Maker Online Free — Party & Event Invitations | ShotEasy',
+    title: 'Invitation Card Maker Online Free — Party & Event Invitations | KixTools Photo',
     description: 'Make an invitation card online for free: birthday party, wedding, baby shower or dinner invitations with date, time, venue and RSVP. Download a PNG, no upload, no sign-up, no watermark.',
     keywords: 'invitation card maker, invitation maker online free, party invitation maker, wedding invitation maker online, birthday invitation maker',
     h1: 'Invitation Card Maker',

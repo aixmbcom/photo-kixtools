@@ -1,5 +1,5 @@
 export default {
-    title: 'Bo góc ảnh online và lưu PNG trong suốt | ShotEasy',
+    title: 'Bo góc ảnh online và lưu PNG trong suốt | KixTools Photo',
     description: 'Chọn từng góc cần bo, điều chỉnh bán kính và xem trước ảnh. Tạo ảnh đại diện tròn hoặc ảnh chữ nhật bo góc cho website.',
     tip: 'Chọn ảnh và các góc cần bo rồi điều chỉnh bán kính.',
     online: 'Bo góc ảnh hay tạo ảnh tròn?',

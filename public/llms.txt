@@ -1,6 +1,6 @@
-# ShotEasy
+# KixTools Photo
 
-> ShotEasy is a free, open-source collection of browser tools for screenshots, images, PDFs, Office documents, spreadsheets, archives, video and audio. Most tools process selected files on the user's device.
+> KixTools Photo is a free, open-source collection of browser tools for screenshots, images, PDFs, Office documents, spreadsheets, archives, video and audio. Most tools process selected files on the user's device.
 
 ## Start here
 
@@ -150,7 +150,7 @@ These format guides open the shared viewer. It can preview documents, images and
 
 ## Privacy and processing
 
-Screenshot capture, image editing and conversion, OCR, document and archive viewing, and common PDF and media workflows run in the browser. These tools do not require uploading selected files to ShotEasy. Device transfer sends files to a paired device. Notepad can save notes in browser storage.
+Screenshot capture, image editing and conversion, OCR, document and archive viewing, and common PDF and media workflows run in the browser. These tools do not require uploading selected files to KixTools Photo. Device transfer sends files to a paired device. Notepad can save notes in browser storage.
 
 A separate server-side background-removal API sends submitted images to remove.bg for processing. The homepage editor and the browser-based background remover do not use that API.
 
@@ -158,7 +158,7 @@ The site downloads code, fonts, libraries and sometimes machine-learning models.
 
 ## Languages
 
-ShotEasy has pages in English, Brazilian Portuguese, Spanish, French, German, Japanese, Indian English, Hindi, Korean, Indonesian, Vietnamese, Ukrainian, Russian and Simplified Chinese. Language availability varies by tool. Dedicated converter pages are available in English, Russian and Ukrainian. About, Contact, the blog and the privacy policy are in English.
+KixTools Photo has pages in English, Brazilian Portuguese, Spanish, French, German, Japanese, Indian English, Hindi, Korean, Indonesian, Vietnamese, Ukrainian, Russian and Simplified Chinese. Language availability varies by tool. Dedicated converter pages are available in English, Russian and Ukrainian. About, Contact, the blog and the privacy policy are in English.
 
 - [Russian screenshot tool](https://photo.kixtools.com/ru/take-a-screenshot/)
 - [Ukrainian screenshot tool](https://photo.kixtools.com/uk/take-a-screenshot/)
@@ -172,12 +172,12 @@ ShotEasy has pages in English, Brazilian Portuguese, Spanish, French, German, Ja
 
 - [Agents guide](https://photo.kixtools.com/agents.md)
 - [Frequently asked questions](https://photo.kixtools.com/faqs.md)
-- [About ShotEasy](https://photo.kixtools.com/about/)
+- [About KixTools Photo](https://photo.kixtools.com/about/)
 - [Contact and feedback](https://photo.kixtools.com/contact/)
 - [Privacy policy](https://photo.kixtools.com/privacy-policy/)
 - [Terms of service](https://photo.kixtools.com/terms-of-service/)
 - [Blog and technical guides](https://photo.kixtools.com/blog/)
-- [ShotEasy source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
+- [KixTools Photo source code on GitHub](https://github.com/aixmbcom/photo-kixtools)
 
 ## Discovery
 

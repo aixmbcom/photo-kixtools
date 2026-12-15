@@ -86,7 +86,7 @@ test('the public guides cross-link and use direct, public tool routes', () => {
     const validPaths = new Set(Array.from(text.matchAll(/\]\((https:\/\/[^)]+)\)/g), match => new URL(match[1]).pathname));
     validPaths.add('/llms.txt');
     for (const guide of content.slice(1)) {
-        assert.match(guide, /^# ShotEasy /);
+        assert.match(guide, /^# KixTools Photo /);
         assert.ok(guide.includes(CONFIG.website + '/tools/'));
         assert.ok(guide.includes(CONFIG.website + '/privacy-policy/'));
     }

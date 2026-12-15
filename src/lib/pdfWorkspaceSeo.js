@@ -144,7 +144,7 @@ export function workspaceMetadata(tool, locale, category) {
     const keywords = page && locale === 'en' ? page.keywords : [name, category].join(', ');
     return {
         name,
-        title: name + context + ' | ShotEasy',
+        title: name + context + ' | KixTools Photo',
         description: page && localNote[locale] ? description + ' ' + localNote[locale] : description,
         keywords,
         relatedSlugs: page?.related

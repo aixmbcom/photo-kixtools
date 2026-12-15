@@ -8,7 +8,7 @@ export const emailFeedback = {
     'en-in': english,
     'zh-CN': [
         '据历年 {count} 封用户来信估算',
-        '用户常在来信中提到，ShotEasy 开源，多数文件能在本地处理，用起来更放心。工具集中在一处，也省去了切换网站的麻烦。'
+        '用户常在来信中提到，KixTools Photo 开源，多数文件能在本地处理，用起来更放心。工具集中在一处，也省去了切换网站的麻烦。'
     ],
     'pt-br': [
         'Estimativa com base em {count} e-mails recebidos ao longo dos anos',

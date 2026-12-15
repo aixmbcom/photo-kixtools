@@ -1,5 +1,5 @@
 export default {
-    title: 'Birthday Card Maker Online Free — Make a Birthday Card with Photo | ShotEasy',
+    title: 'Birthday Card Maker Online Free — Make a Birthday Card with Photo | KixTools Photo',
     description: 'Make a birthday card online for free: add a photo or pick a party template with balloons and cake, write your greeting and download a PNG. No upload, no sign-up, no watermark.',
     keywords: 'birthday card maker, birthday card online free, make birthday card with photo, happy birthday card maker, birthday greeting card online',
     h1: 'Birthday Card Maker',

@@ -1,4 +1,4 @@
-# ShotEasy - take a screenshot online
+# KixTools Photo - take a screenshot online
 
 Photo edit online for free, resize and filter photos, convert image formats, merge images or PDF pages into a long image, convert video to GIF, open documents, recognize text with browser-based OCR, create searchable PDFs, and easily screenshot an area or full page.
 
@@ -149,3 +149,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## License
+
+MIT. This project is a modified distribution of the original ShotEasy project (Copyright (c) 2024 Chenliwen), rebranded and extended as KixTools Photo. The original copyright and permission notice is retained in [LICENSE](./LICENSE) as required by the MIT license. Modifications Copyright (c) 2026 aixmbcom.

@@ -157,7 +157,7 @@ export function buildBeautifierEmbedHtml(options) {
         notes.push('Annotations and watermark are not included — export the PNG for the full result.');
     }
     const lines = [
-        '<!-- Screenshot styled with ShotEasy Screenshot Beautifier (https://photo.kixtools.com/screenshot-beautifier/) -->',
+        '<!-- Screenshot styled with KixTools Photo Screenshot Beautifier (https://photo.kixtools.com/screenshot-beautifier/) -->',
         '<!-- Replace shotEasy.png with your image file, or point src at a hosted image URL. -->'
     ];
     notes.forEach((note) => lines.push(`<!-- ${note} -->`));

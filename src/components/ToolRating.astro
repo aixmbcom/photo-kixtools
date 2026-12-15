@@ -52,7 +52,7 @@ const star = 'm12 2.5 2.94 6.01 6.64.96-4.8 4.68 1.13 6.6L12 17.64l-5.91 3.11 1.
         const tool = root.dataset.toolRating;
         if (!prompt || !tool) return;
 
-        const key = 'shoteasy:rated:' + tool;
+        const key = 'kixphoto:rated:' + tool;
         const rated = () => {
             try { return localStorage.getItem(key) === '1'; }
             catch { return false; }
@@ -65,7 +65,7 @@ const star = 'm12 2.5 2.94 6.01 6.64.96-4.8 4.68 1.13 6.6L12 17.64l-5.91 3.11 1.
         const copy = prompt.dataset;
         let pending = false;
 
-        window.addEventListener('shoteasy:tool-success', () => {
+        window.addEventListener('kixphoto:tool-success', () => {
             if (rated()) return;
             root.hidden = prompt.hidden = false;
         }, { once: true });

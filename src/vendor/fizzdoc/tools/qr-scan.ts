@@ -1,4 +1,4 @@
-// Adapted for ShotEasy paste handling. See README.md.
+// Adapted for KixTools Photo paste handling. See README.md.
 import { clipboardFiles } from '../../../lib/clipboardFiles';
 import { notifyToolSuccess } from '../../../lib/toolSuccess';
 // QR & Barcode Scanner: reads codes from the camera, a photo or a pasted screenshot, on the device.

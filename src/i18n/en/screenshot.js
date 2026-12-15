@@ -1,5 +1,5 @@
 export default {
-    title: 'Take a Screenshot Online, No Install | ShotEasy',
+    title: 'Take a Screenshot Online, No Install | KixTools Photo',
     description: 'Take a screenshot online in your browser. Capture a window or browser tab, crop it, copy it or save it — no plugin, no install and no sign-up.',
     keywords: 'take screenshot online, screenshot online no install, capture window screenshot, browser screenshot tool, online screenshot tool',
     h1: 'Take a screenshot online',
@@ -17,11 +17,11 @@ export default {
         },
         {
             question: 'Can I capture a full scrolling page with this page?',
-            answer: 'This page captures a window or browser tab. For a one-click full-page screenshot, use the ShotEasy browser extension, which captures the visible page, a selected area or the full page.'
+            answer: 'This page captures a window or browser tab. For a one-click full-page screenshot, use the KixTools Photo browser extension, which captures the visible page, a selected area or the full page.'
         },
         {
             question: 'How is this different from Windows Snipping Tool or macOS Screenshot?',
-            answer: 'System tools capture locally too, but ShotEasy lets you crop, beautify and export in the same browser flow, without switching apps.'
+            answer: 'System tools capture locally too, but KixTools Photo lets you crop, beautify and export in the same browser flow, without switching apps.'
         },
         {
             question: 'Which browsers are supported?',
@@ -41,13 +41,13 @@ export default {
     whyCont2: 'Not limited to any system, can be used in any scenario',
     whyCont3: 'No plugins required',
     captureTechTitle: 'Powered by the browser screen capture API',
-    captureTechCont1: 'ShotEasy uses navigator.mediaDevices.getDisplayMedia to ask the browser for screen capture permission, so no plugin or screenshot app is required.',
+    captureTechCont1: 'KixTools Photo uses navigator.mediaDevices.getDisplayMedia to ask the browser for screen capture permission, so no plugin or screenshot app is required.',
     captureTechCont2: 'You can capture your desktop, browser tab, chat window, game screen, or any app window, then crop, copy, and save it as a full replacement for a system screenshot tool or separate screenshot software.',
     can: 'How to take a screenshot on Windows or Mac',
     canWin: 'Screenshot on Windows PC',
     canWin1: 'Click on the window you want to capture.',
     canWin2: 'Press <span>Win</span> + <span>Shift</span> + <span>S</span> and select an area.',
-    canWin3: 'Return to ShotEasy and press <span>Ctrl</span> + <span>V</span> to paste your screenshot.',
+    canWin3: 'Return to KixTools Photo and press <span>Ctrl</span> + <span>V</span> to paste your screenshot.',
     canMac: 'Screenshot on Mac',
     canMac1: 'Hold Control with any shortcut below to copy the screenshot. Paste it here with Command + V.',
     canMacScreen: 'Screenshot of screen',

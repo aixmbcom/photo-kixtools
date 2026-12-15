@@ -1,5 +1,5 @@
 export default {
-    title: 'Diviser un PDF en ligne et extraire des pages | ShotEasy',
+    title: 'Diviser un PDF en ligne et extraire des pages | KixTools Photo',
     description: 'Extrayez des pages dans un PDF ou découpez le document par lots de pages. Téléchargez les fichiers dans un ZIP, sans envoyer le PDF sur un serveur.',
     keywords: 'diviser un PDF, extraire des pages PDF, séparer les pages PDF, découper un PDF par lots',
     h1: 'Diviser un PDF et extraire des pages',

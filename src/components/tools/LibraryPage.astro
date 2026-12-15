@@ -6,7 +6,7 @@ import Library from './Library.astro';
 import { libraryCopy } from '@lib/toolCatalog';
 const copy = libraryCopy(Astro.params.locale || 'en');
 ---
-<Layout title={copy.title + ' | ShotEasy'} description={Object.values(copy.categories).join(' · ') + ' | ShotEasy'}>
+<Layout title={copy.title + ' | KixTools Photo'} description={Object.values(copy.categories).join(' · ') + ' | KixTools Photo'}>
     <main class="library-page">
         <Header />
         <article class="library-body"><Library /></article>

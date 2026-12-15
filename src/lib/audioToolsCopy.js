@@ -1,5 +1,5 @@
 const en = {
-  title: 'Audio Tools Online — Convert, Trim, Extract & Edit Audio | ShotEasy',
+  title: 'Audio Tools Online — Convert, Trim, Extract & Edit Audio | KixTools Photo',
   description: 'Free online audio tools that run in your browser: convert MP3, WAV, FLAC, OGG, AAC, M4A and Opus, extract audio from video, trim, change speed or pitch, adjust volume, normalize loudness, fade, reverse and loop. No upload, no sign-up.',
   keywords: 'audio converter online, mp3 converter, extract audio from video, trim audio online, change audio speed, pitch changer, normalize audio, wav to mp3, flac to mp3, opus converter',
   badge: 'Local audio processing · No upload',
@@ -11,7 +11,7 @@ const en = {
     ['🔒', 'Private by design', 'FFmpeg runs through WebAssembly in this tab. Files are processed on your device, not on a conversion server.'],
   ],
   introTitle: 'One audio page for everyday jobs',
-  intro: 'ShotEasy Audio Tools is a focused workspace for the audio jobs people usually scatter across converters and editors. Load an audio file or a video with sound, choose an operation, set the output format, and download the result. The same page handles format conversion, soundtrack extraction, trimming, speed and pitch changes, volume and loudness fixes, fades, reverse playback, loops, and metadata cleanup.',
+  intro: 'KixTools Photo Audio Tools is a focused workspace for the audio jobs people usually scatter across converters and editors. Load an audio file or a video with sound, choose an operation, set the output format, and download the result. The same page handles format conversion, soundtrack extraction, trimming, speed and pitch changes, volume and loudness fixes, fades, reverse playback, loops, and metadata cleanup.',
   techTitle: 'How it works',
   tech: [
     ['Browser FFmpeg', 'The tool loads ffmpeg.wasm on demand and runs the conversion in a Web Worker, so the page stays responsive while your file is processed locally.'],
@@ -29,7 +29,7 @@ const en = {
   faqTitle: 'Audio tools FAQ',
   faqs: [
     ['Can I extract MP3 audio from a video?', 'Yes. Load an MP4, MOV, WebM or MKV file, keep the Convert operation, choose MP3, and process. The output contains only the audio track.'],
-    ['Are my audio files uploaded?', 'No. The file is read by your browser and processed with ffmpeg.wasm on your device. ShotEasy does not send it to a conversion server.'],
+    ['Are my audio files uploaded?', 'No. The file is read by your browser and processed with ffmpeg.wasm on your device. KixTools Photo does not send it to a conversion server.'],
     ['Which audio formats can I create?', 'You can export MP3, AAC, WAV, OGG, FLAC, M4A and Opus. Lossy formats let you choose a bitrate; WAV and FLAC are better when you want a lossless master.'],
     ['Why does the first run take longer?', 'The browser downloads and starts the FFmpeg WebAssembly core once. After that, conversions usually start faster in the same tab.'],
   ],
@@ -49,12 +49,12 @@ const en = {
 
 const zh = {
   ...en,
-  title: '在线音频工具 — 转换、裁剪、提取与编辑音频 | ShotEasy',
+  title: '在线音频工具 — 转换、裁剪、提取与编辑音频 | KixTools Photo',
   description: '免费在线音频工具，全部在浏览器本地运行：转换 MP3、WAV、FLAC、OGG、AAC、M4A、Opus，从视频提取音频，裁剪，变速，变调，调整音量，响度标准化，淡入淡出，反转和循环。无需上传，无需注册。',
   keywords: '音频转换在线, mp3转换, 视频提取音频, 音频裁剪, 音频变速, 变调, 响度标准化, wav转mp3, flac转mp3, opus转换',
   badge: '本地音频处理 · 不上传', h1: '音频工具', tip: '在浏览器本地转换、提取、裁剪和润色音频文件，文件不会离开你的设备。',
   cards: [['🎧', '转换与提取', '把音频转成 MP3、AAC、WAV、OGG、FLAC、M4A 或 Opus，也可以从视频里提取音轨。'], ['✂️', '裁剪与变形', '裁剪片段、变速、变调、淡入淡出、反转，或循环成铃声/循环素材。'], ['🔒', '本地隐私', 'FFmpeg 通过 WebAssembly 在当前标签页运行，文件只在你的设备上处理。']],
-  introTitle: '一个页面处理日常音频任务', intro: 'ShotEasy 音频工具把常见的音频转换、视频提取音频、裁剪、变速变调、音量与响度调整、淡入淡出、反转、循环和元数据清理放在同一个工作区。选择文件和操作，设置输出格式，下载结果即可。',
+  introTitle: '一个页面处理日常音频任务', intro: 'KixTools Photo 音频工具把常见的音频转换、视频提取音频、裁剪、变速变调、音量与响度调整、淡入淡出、反转、循环和元数据清理放在同一个工作区。选择文件和操作，设置输出格式，下载结果即可。',
   techTitle: '工作原理', tech: [['浏览器 FFmpeg', '工具按需加载 ffmpeg.wasm，在 Web Worker 中本地处理，页面保持响应。'], ['只输出音频', '每个操作都生成纯音频文件；视频只作为音轨来源，不会把视频轨道复制到结果里。'], ['格式控制', '可选择 MP3、AAC、WAV、OGG、FLAC、M4A 或 Opus，并设置码率、采样率和声道。'], ['真实限制', '大文件仍受设备内存和 CPU 限制；没有服务器队列，长音频会需要更久。']],
   howTitle: '使用步骤', steps: [['1', '添加文件', '拖入音频文件，或带声音的视频文件。'], ['2', '选择操作', '转换、裁剪、变速、变调、音量、标准化、淡入淡出、反转、循环或清理元数据。'], ['3', '设置输出', '选择格式、码率、采样率和声道，并调整操作参数。'], ['4', '下载结果', '在页面预览后保存处理好的音频。']],
   faqTitle: '音频工具常见问题', faqs: [['能从视频提取 MP3 吗？', '可以。载入 MP4、MOV、WebM 或 MKV，保持“转换/提取”，选择 MP3 后处理，输出只包含音频。'], ['音频会被上传吗？', '不会。文件由浏览器读取，并用 ffmpeg.wasm 在你的设备上处理。'], ['可以导出哪些格式？', 'MP3、AAC、WAV、OGG、FLAC、M4A 和 Opus。有损格式可设置码率，WAV/FLAC 更适合保留无损母版。'], ['为什么第一次更慢？', '浏览器需要先下载并启动 FFmpeg WebAssembly 核心，之后同一标签页会更快。']],
@@ -63,12 +63,12 @@ const zh = {
 
 const ru = {
   ...en,
-  title: 'Аудио инструменты онлайн — конвертер, обрезка и извлечение звука | ShotEasy',
+  title: 'Аудио инструменты онлайн — конвертер, обрезка и извлечение звука | KixTools Photo',
   description: 'Бесплатные аудио инструменты в браузере: конвертируйте MP3, WAV, FLAC, OGG, AAC, M4A и Opus, извлекайте звук из видео, обрезайте, меняйте скорость и высоту тона, громкость и нормализацию. Без загрузки на сервер и без регистрации.',
   keywords: 'конвертер аудио онлайн, mp3 конвертер, извлечь звук из видео, обрезать аудио, изменить скорость аудио, изменить высоту тона, нормализация громкости, wav в mp3, flac в mp3',
   badge: 'Локальная обработка аудио · Без загрузки', h1: 'Аудио инструменты', tip: 'Конвертируйте, извлекайте, обрезайте и улучшайте аудио локально в браузере. Файлы не покидают ваше устройство.',
   cards: [['🎧', 'Конвертация и извлечение', 'Сохраняйте MP3, AAC, WAV, OGG, FLAC, M4A или Opus и извлекайте звуковую дорожку из видео.'], ['✂️', 'Обрезка и эффекты', 'Обрезайте фрагмент, меняйте скорость и тон, добавляйте затухание, разворачивайте или зацикливайте звук.'], ['🔒', 'Приватно по умолчанию', 'FFmpeg работает через WebAssembly в этой вкладке. Файлы обрабатываются на вашем устройстве.']],
-  introTitle: 'Одна страница для повседневных аудио задач', intro: 'ShotEasy Audio Tools объединяет конвертацию форматов, извлечение звука из видео, обрезку, изменение скорости и тона, громкости и нормализации, затухание, реверс, цикл и очистку метаданных. Выберите файл и операцию, настройте выходной формат и скачайте результат.',
+  introTitle: 'Одна страница для повседневных аудио задач', intro: 'KixTools Photo Audio Tools объединяет конвертацию форматов, извлечение звука из видео, обрезку, изменение скорости и тона, громкости и нормализации, затухание, реверс, цикл и очистку метаданных. Выберите файл и операцию, настройте выходной формат и скачайте результат.',
   techTitle: 'Как это работает', tech: [['FFmpeg в браузере', 'Инструмент загружает ffmpeg.wasm по требованию и обрабатывает файл локально в Web Worker.'], ['Только аудио на выходе', 'Каждая операция создаёт аудиофайл. Видео используется только как источник звуковой дорожки.'], ['Контроль формата', 'Выбирайте MP3, AAC, WAV, OGG, FLAC, M4A или Opus, а также битрейт, частоту дискретизации и каналы.'], ['Честные ограничения', 'Большие файлы зависят от памяти и процессора вашего устройства, потому что серверной очереди нет.']],
   howTitle: 'Как обработать аудио', steps: [['1', 'Добавьте файл', 'Перетащите аудиофайл или видео со звуком.'], ['2', 'Выберите операцию', 'Конвертация, обрезка, скорость, тон, громкость, нормализация, затухание, реверс, цикл или метаданные.'], ['3', 'Настройте выход', 'Выберите формат, битрейт, частоту и каналы, затем параметры операции.'], ['4', 'Скачайте результат', 'Прослушайте результат на странице и сохраните файл.']],
   faqTitle: 'Вопросы об аудио инструментах', faqs: [['Можно ли извлечь MP3 из видео?', 'Да. Загрузите MP4, MOV, WebM или MKV, оставьте операцию конвертации, выберите MP3 и обработайте файл.'], ['Файлы загружаются на сервер?', 'Нет. Браузер читает файл и обрабатывает его через ffmpeg.wasm на вашем устройстве.'], ['Какие форматы можно создать?', 'MP3, AAC, WAV, OGG, FLAC, M4A и Opus. Для форматов с потерями можно выбрать битрейт.'], ['Почему первый запуск дольше?', 'Браузер один раз скачивает и запускает ядро FFmpeg WebAssembly; затем в той же вкладке работа начинается быстрее.']],
@@ -77,12 +77,12 @@ const ru = {
 
 const uk = {
   ...en,
-  title: 'Аудіо інструменти онлайн — конвертер, обрізка та витяг звуку | ShotEasy',
+  title: 'Аудіо інструменти онлайн — конвертер, обрізка та витяг звуку | KixTools Photo',
   description: 'Безкоштовні аудіо інструменти у браузері: конвертуйте MP3, WAV, FLAC, OGG, AAC, M4A та Opus, витягайте звук із відео, обрізайте, змінюйте швидкість і висоту тону, гучність і нормалізацію. Без завантаження на сервер і без реєстрації.',
   keywords: 'конвертер аудіо онлайн, mp3 конвертер, витягти звук з відео, обрізати аудіо, змінити швидкість аудіо, змінити висоту тону, нормалізація гучності, wav в mp3',
   badge: 'Локальна обробка аудіо · Без завантаження', h1: 'Аудіо інструменти', tip: 'Конвертуйте, витягайте, обрізайте та покращуйте аудіо локально у браузері. Файли не залишають ваш пристрій.',
   cards: [['🎧', 'Конвертація та витяг', 'Зберігайте MP3, AAC, WAV, OGG, FLAC, M4A або Opus і витягайте звукову доріжку з відео.'], ['✂️', 'Обрізка та ефекти', 'Обрізайте фрагмент, змінюйте швидкість і тон, додавайте згасання, розвертайте або зациклюйте звук.'], ['🔒', 'Приватно за замовчуванням', 'FFmpeg працює через WebAssembly у цій вкладці. Файли обробляються на вашому пристрої.']],
-  introTitle: 'Одна сторінка для повсякденних аудіо задач', intro: 'ShotEasy Audio Tools об’єднує конвертацію форматів, витяг звуку з відео, обрізку, зміну швидкості й тону, гучності та нормалізації, згасання, реверс, цикл і очищення метаданих. Виберіть файл та операцію, налаштуйте формат і завантажте результат.',
+  introTitle: 'Одна сторінка для повсякденних аудіо задач', intro: 'KixTools Photo Audio Tools об’єднує конвертацію форматів, витяг звуку з відео, обрізку, зміну швидкості й тону, гучності та нормалізації, згасання, реверс, цикл і очищення метаданих. Виберіть файл та операцію, налаштуйте формат і завантажте результат.',
   techTitle: 'Як це працює', tech: [['FFmpeg у браузері', 'Інструмент завантажує ffmpeg.wasm за потреби й обробляє файл локально у Web Worker.'], ['Лише аудіо на виході', 'Кожна операція створює аудіофайл. Відео використовується тільки як джерело звукової доріжки.'], ['Контроль формату', 'Вибирайте MP3, AAC, WAV, OGG, FLAC, M4A або Opus, а також бітрейт, частоту дискретизації та канали.'], ['Чесні обмеження', 'Великі файли залежать від пам’яті та процесора вашого пристрою, бо серверної черги немає.']],
   howTitle: 'Як обробити аудіо', steps: [['1', 'Додайте файл', 'Перетягніть аудіофайл або відео зі звуком.'], ['2', 'Виберіть операцію', 'Конвертація, обрізка, швидкість, тон, гучність, нормалізація, згасання, реверс, цикл або метадані.'], ['3', 'Налаштуйте вихід', 'Виберіть формат, бітрейт, частоту та канали, потім параметри операції.'], ['4', 'Завантажте результат', 'Прослухайте результат на сторінці й збережіть файл.']],
   faqTitle: 'Питання про аудіо інструменти', faqs: [['Чи можна витягти MP3 з відео?', 'Так. Завантажте MP4, MOV, WebM або MKV, залиште операцію конвертації, виберіть MP3 і обробіть файл.'], ['Файли завантажуються на сервер?', 'Ні. Браузер читає файл і обробляє його через ffmpeg.wasm на вашому пристрої.'], ['Які формати можна створити?', 'MP3, AAC, WAV, OGG, FLAC, M4A та Opus. Для форматів із втратами можна вибрати бітрейт.'], ['Чому перший запуск довший?', 'Браузер один раз завантажує й запускає ядро FFmpeg WebAssembly; далі у тій самій вкладці робота починається швидше.']],
@@ -91,12 +91,12 @@ const uk = {
 
 const fr = {
   ...en,
-  title: 'Outils audio en ligne — convertir, découper et extraire le son | ShotEasy',
+  title: 'Outils audio en ligne — convertir, découper et extraire le son | KixTools Photo',
   description: 'Outils audio gratuits dans le navigateur : convertissez MP3, WAV, FLAC, OGG, AAC, M4A et Opus, extrayez le son d’une vidéo, découpez, changez la vitesse ou la hauteur, ajustez le volume et normalisez. Sans envoi sur un serveur, sans inscription.',
   keywords: 'convertisseur audio en ligne, convertir mp3, extraire audio vidéo, découper audio, changer vitesse audio, changer hauteur, normaliser audio, wav en mp3',
   badge: 'Traitement audio local · Sans envoi', h1: 'Outils audio', tip: 'Convertissez, extrayez, découpez et améliorez vos fichiers audio localement dans le navigateur. Vos médias restent sur votre appareil.',
   cards: [['🎧', 'Convertir et extraire', 'Exportez en MP3, AAC, WAV, OGG, FLAC, M4A ou Opus, ou récupérez la bande-son d’une vidéo.'], ['✂️', 'Découper et transformer', 'Coupez un passage, changez la vitesse ou la hauteur, ajoutez des fondus, inversez ou bouclez le son.'], ['🔒', 'Privé par conception', 'FFmpeg fonctionne via WebAssembly dans cet onglet. Les fichiers sont traités sur votre appareil.']],
-  introTitle: 'Une page audio pour les tâches courantes', intro: 'ShotEasy Audio Tools regroupe la conversion de formats, l’extraction audio depuis une vidéo, la découpe, les changements de vitesse et de hauteur, le volume et la normalisation, les fondus, la lecture inversée, les boucles et le nettoyage des métadonnées. Choisissez un fichier et une opération, réglez le format de sortie, puis téléchargez le résultat.',
+  introTitle: 'Une page audio pour les tâches courantes', intro: 'KixTools Photo Audio Tools regroupe la conversion de formats, l’extraction audio depuis une vidéo, la découpe, les changements de vitesse et de hauteur, le volume et la normalisation, les fondus, la lecture inversée, les boucles et le nettoyage des métadonnées. Choisissez un fichier et une opération, réglez le format de sortie, puis téléchargez le résultat.',
   techTitle: 'Comment ça marche', tech: [['FFmpeg dans le navigateur', 'L’outil charge ffmpeg.wasm à la demande et traite le fichier localement dans un Web Worker.'], ['Sortie audio uniquement', 'Chaque opération produit un fichier audio. Une vidéo ne sert que de source pour sa piste sonore.'], ['Contrôles de format', 'Choisissez MP3, AAC, WAV, OGG, FLAC, M4A ou Opus, puis le débit, la fréquence d’échantillonnage et les canaux.'], ['Limites honnêtes', 'Les gros fichiers dépendent de la mémoire et du processeur de votre appareil, car aucune file serveur ne fait le travail.']],
   howTitle: 'Comment traiter un audio', steps: [['1', 'Ajoutez un fichier', 'Déposez un fichier audio ou une vidéo avec du son.'], ['2', 'Choisissez une opération', 'Conversion, découpe, vitesse, hauteur, volume, normalisation, fondu, inversion, boucle ou métadonnées.'], ['3', 'Réglez la sortie', 'Choisissez le format, le débit, la fréquence et les canaux, puis les paramètres de l’opération.'], ['4', 'Téléchargez', 'Écoutez le résultat dans la page et enregistrez le fichier traité.']],
   faqTitle: 'FAQ des outils audio', faqs: [['Puis-je extraire un MP3 depuis une vidéo ?', 'Oui. Chargez un MP4, MOV, WebM ou MKV, gardez l’opération de conversion, choisissez MP3 et lancez le traitement.'], ['Mes fichiers sont-ils envoyés ?', 'Non. Le navigateur lit le fichier et le traite avec ffmpeg.wasm sur votre appareil.'], ['Quels formats puis-je créer ?', 'MP3, AAC, WAV, OGG, FLAC, M4A et Opus. Les formats avec perte permettent de choisir un débit.'], ['Pourquoi le premier lancement est-il plus long ?', 'Le navigateur télécharge et démarre une fois le cœur FFmpeg WebAssembly ; ensuite, le même onglet démarre plus vite.']],
@@ -105,7 +105,7 @@ const fr = {
 
 const de = {
   ...en,
-  title: 'Audio-Tools online – Audio konvertieren, trimmen & extrahieren | ShotEasy',
+  title: 'Audio-Tools online – Audio konvertieren, trimmen & extrahieren | KixTools Photo',
   description: 'Kostenlose Online-Audio-Tools im Browser: MP3, WAV, FLAC, OGG, AAC, M4A und Opus konvertieren, Audio aus Videos extrahieren, trimmen, Tempo oder Tonhöhe ändern, Lautstärke anpassen, normalisieren, ein-/ausblenden, rückwärts abspielen und loopen. Kein Upload, keine Anmeldung.',
   keywords: 'audio converter online, mp3 converter, audio aus video extrahieren, audio trimmen online, audio geschwindigkeit ändern, tonhöhe ändern, audio normalisieren, wav zu mp3, flac zu mp3, opus converter',
   badge: 'Lokale Audioverarbeitung · Kein Upload',
@@ -114,7 +114,7 @@ const de = {
 };
 
 const ko = {
-  title: '온라인 오디오 편집기 | MP3 변환, 자르기, 동영상 음원 추출 | ShotEasy',
+  title: '온라인 오디오 편집기 | MP3 변환, 자르기, 동영상 음원 추출 | KixTools Photo',
   description: '동영상에서 소리를 추출해 MP3로 저장하거나 원하는 구간만 잘라 보세요. 브라우저에서 재생 속도와 음량을 조절하고 결과를 미리 들을 수 있습니다.',
   keywords: '오디오 편집, 동영상 음원 추출, MP3 변환, 음악 자르기',
   badge: '브라우저에서 처리 · 파일 업로드 없음',

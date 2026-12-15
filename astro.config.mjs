@@ -181,7 +181,7 @@ const sitemapCustomPages = [
 // The primary sitemap uses the same filtered URLs in one plain XML response.
 const sitemapUrls = new Set();
 const directSitemap = {
-  name: 'shoteasy-direct-sitemap',
+  name: 'kixphoto-direct-sitemap',
   hooks: {
     'astro:build:start': () => { sitemapUrls.clear(); },
     'astro:build:done': async ({ dir }) => {

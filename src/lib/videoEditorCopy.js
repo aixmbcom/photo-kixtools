@@ -1,5 +1,5 @@
 const en = {
-  title: 'Free Online Video Editor — Trim, Merge and Add Music | ShotEasy',
+  title: 'Free Online Video Editor — Trim, Merge and Add Music | KixTools Photo',
   description: 'Free online video editor that runs in your browser: merge clips, trim each one, add a title and background music, and export MP4 for 16:9, 9:16 or 1:1. No upload, no sign-up, no watermark.',
   keywords: 'online video editor, free video editor, merge videos online, trim video online, add music to video, video editor no watermark, combine videos',
   badge: 'Local video editing · No upload',
@@ -11,7 +11,7 @@ const en = {
     ['🔒', 'Private by design', 'FFmpeg runs through WebAssembly in this tab. Clips are edited on your device, not uploaded to an editing server.'],
   ],
   introTitle: 'A lightweight editor for everyday cuts',
-  intro: 'ShotEasy Video Editor covers the jobs people open a heavyweight editor for: joining a few phone clips, cutting the boring head and tail off each shot, adding a title, laying music underneath and exporting in the shape a platform wants — 16:9 for YouTube, 9:16 for Shorts, Reels and TikTok, or 1:1 for a square post. Clips are scaled and padded to the chosen frame, never stretched. Export re-encodes the video with ffmpeg.wasm on your device, so there is no account, no watermark and no upload queue.',
+  intro: 'KixTools Photo Video Editor covers the jobs people open a heavyweight editor for: joining a few phone clips, cutting the boring head and tail off each shot, adding a title, laying music underneath and exporting in the shape a platform wants — 16:9 for YouTube, 9:16 for Shorts, Reels and TikTok, or 1:1 for a square post. Clips are scaled and padded to the chosen frame, never stretched. Export re-encodes the video with ffmpeg.wasm on your device, so there is no account, no watermark and no upload queue.',
   techTitle: 'How it works',
   tech: [
     ['JSON timeline', 'Your edit is a small JSON document — clips, trims, title, music and frame size — that the page turns into one FFmpeg filter graph at export time.'],
@@ -37,7 +37,7 @@ const en = {
   ],
   faqTitle: 'Video editor FAQ',
   faqs: [
-    ['Are my videos uploaded?', 'No. Files are read by your browser and rendered with ffmpeg.wasm on your device. ShotEasy does not send them to a server, and closing the tab discards everything.'],
+    ['Are my videos uploaded?', 'No. Files are read by your browser and rendered with ffmpeg.wasm on your device. KixTools Photo does not send them to a server, and closing the tab discards everything.'],
     ['Can I merge videos with different sizes?', 'Yes. Every clip is scaled to fit the chosen frame and padded with black bars instead of being stretched, so mixed phone and camera clips join cleanly.'],
     ['What happens to the original sound?', 'You choose: keep it (clips without sound get silence so timing stays correct), mute it, and optionally mix background music underneath at your chosen volume. Short music loops to cover the video.'],
     ['Why is export slow?', 'The whole timeline is re-encoded frame by frame in WebAssembly on your device — there is no server doing it for you. Shorter clips and the 720p presets render much faster than long 4K footage.'],
@@ -69,7 +69,7 @@ const en = {
 };
 
 const ru = {
-  title: 'Видео редактор онлайн бесплатно — обрезка, склейка и музыка | ShotEasy',
+  title: 'Видео редактор онлайн бесплатно — обрезка, склейка и музыка | KixTools Photo',
   description: 'Бесплатный видео редактор онлайн прямо в браузере: склеивайте клипы, обрезайте каждый, добавляйте заголовок и фоновую музыку, экспортируйте MP4 в 16:9, 9:16 или 1:1. Без загрузки на сервер, без регистрации и водяных знаков.',
   keywords: 'видео редактор онлайн, бесплатный видеоредактор, склеить видео онлайн, обрезать видео онлайн, добавить музыку к видео, объединить видео',
   badge: 'Локальный монтаж · Без загрузки',
@@ -81,7 +81,7 @@ const ru = {
     ['🔒', 'Приватно по дизайну', 'FFmpeg работает через WebAssembly в этой вкладке. Клипы монтируются на вашем устройстве, а не на сервере.'],
   ],
   introTitle: 'Лёгкий редактор для повседневных задач',
-  intro: 'Видео редактор ShotEasy закрывает задачи, ради которых обычно открывают тяжёлый редактор: склеить несколько клипов с телефона, отрезать лишнее начало и конец каждого кадра, добавить заголовок, подложить музыку и экспортировать в нужном формате — 16:9 для YouTube, 9:16 для Shorts, Reels и TikTok или 1:1 для квадратного поста. Клипы масштабируются и дополняются полями под выбранный кадр, без растягивания. Экспорт перекодирует видео через ffmpeg.wasm на вашем устройстве: без аккаунта, без водяных знаков и без очереди загрузки.',
+  intro: 'Видео редактор KixTools Photo закрывает задачи, ради которых обычно открывают тяжёлый редактор: склеить несколько клипов с телефона, отрезать лишнее начало и конец каждого кадра, добавить заголовок, подложить музыку и экспортировать в нужном формате — 16:9 для YouTube, 9:16 для Shorts, Reels и TikTok или 1:1 для квадратного поста. Клипы масштабируются и дополняются полями под выбранный кадр, без растягивания. Экспорт перекодирует видео через ffmpeg.wasm на вашем устройстве: без аккаунта, без водяных знаков и без очереди загрузки.',
   techTitle: 'Как это работает',
   tech: [
     ['Таймлайн в JSON', 'Ваш монтаж — небольшой JSON-документ: клипы, обрезки, заголовок, музыка и размер кадра. При экспорте страница превращает его в один граф фильтров FFmpeg.'],
@@ -107,7 +107,7 @@ const ru = {
   ],
   faqTitle: 'Вопросы о видео редакторе',
   faqs: [
-    ['Загружаются ли мои видео на сервер?', 'Нет. Файлы читает ваш браузер и рендерит ffmpeg.wasm на вашем устройстве. ShotEasy не отправляет их на сервер, а закрытие вкладки всё удаляет.'],
+    ['Загружаются ли мои видео на сервер?', 'Нет. Файлы читает ваш браузер и рендерит ffmpeg.wasm на вашем устройстве. KixTools Photo не отправляет их на сервер, а закрытие вкладки всё удаляет.'],
     ['Можно ли склеить видео разного размера?', 'Да. Каждый клип масштабируется под выбранный кадр и дополняется чёрными полями вместо растягивания, поэтому клипы с телефона и камеры склеиваются аккуратно.'],
     ['Что будет с исходным звуком?', 'Вы выбираете: сохранить его (клипы без звука получат тишину, чтобы тайминг не сбился), убрать и при желании подмешать фоновую музыку с выбранной громкостью. Короткая музыка зацикливается на всё видео.'],
     ['Почему экспорт медленный?', 'Весь таймлайн перекодируется покадрово в WebAssembly на вашем устройстве — сервера, который сделал бы это за вас, нет. Короткие клипы и пресеты 720p рендерятся намного быстрее длинного 4K.'],

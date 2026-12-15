@@ -1,5 +1,5 @@
 export default {
-    title: "Redimensionner une image en ligne gratuitement — compresser et convertir | ShotEasy",
+    title: "Redimensionner une image en ligne gratuitement — compresser et convertir | KixTools Photo",
     description:
         "Redimensionnez une image en ligne gratuitement : réglez la largeur et la hauteur, puis compressez et convertissez vos images par lots, formats JPG, JPEG, PNG, WebP, GIF, SVG et AVIF. Traitement local dans le navigateur via WebAssembly, sans envoi sur un serveur.",
     keywords: "redimensionner image en ligne, redimensionner image, compresser image en ligne, réduire taille image, compresseur d'images, compresser JPG en ligne, compresser PNG en ligne, compresser WebP, compression d'images par lots, image compressor",
@@ -14,8 +14,8 @@ export default {
         "Selon la source d'une image, le fichier pourrait être assez volumineux. Une image JPG d'un appareil photo reflex numérique professionnel, par exemple, pourrait faire des dizaines de mégaoctets. Selon vos besoins, cela pourrait être trop gros. Compresser cette image serait très utile.",
     whyCont2:
         "De même, vous pourriez avoir de grandes images sur votre téléphone. Ces images pourraient prendre beaucoup d'espace sur le disque dur et vous empêcher de prendre d'autres photos. Les compresser pourrait libérer plus d'espace de stockage interne, résolvant ce problème.",
-    vsTitle: 'ShotEasy Compress vs TinyPNG Compress',
-    vsTitle1: 'ShotEasy Compress',
+    vsTitle: 'KixTools Photo Compress vs TinyPNG Compress',
+    vsTitle1: 'KixTools Photo Compress',
     vsTitle2: 'TinyPNG Compress',
     vsCont1: 'Utilisation de bibliothèques C++ natives : libimagequant / libpng / zlib, compilées en WebAssembly, utilisées sur le web.',
     vsCont2: 'Compression au niveau de la mémoire par encodage natif.',
@@ -36,7 +36,7 @@ export default {
         },
         {
             question: 'Mes images sont-elles envoyées sur un serveur ?',
-            answer: 'Non. La compression se fait localement dans le navigateur via WebAssembly, vos fichiers ne sont donc pas envoyés sur un serveur ShotEasy.'
+            answer: 'Non. La compression se fait localement dans le navigateur via WebAssembly, vos fichiers ne sont donc pas envoyés sur un serveur KixTools Photo.'
         },
         {
             question: 'Quels formats sont pris en charge ?',

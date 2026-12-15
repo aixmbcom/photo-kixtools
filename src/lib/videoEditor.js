@@ -1,7 +1,7 @@
-// Pure timeline -> ffmpeg args builder for the ShotEasy video editor.
+// Pure timeline -> ffmpeg args builder for the KixTools Photo video editor.
 //
 // The editor state is one JSON document (inspired by FableCut's timeline
-// model, but ShotEasy-native and 100% local):
+// model, but KixTools Photo-native and 100% local):
 //
 //   {
 //     clips: [{ name, duration, width, height, hasAudio, trimStart, trimEnd }],

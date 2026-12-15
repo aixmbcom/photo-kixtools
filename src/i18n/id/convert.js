@@ -1,5 +1,5 @@
 export default {
-    title: 'Konverter File Online Gratis – Gambar, PDF & Excel | ShotEasy',
+    title: 'Konverter File Online Gratis – Gambar, PDF & Excel | KixTools Photo',
     description: 'Ubah format gambar, PDF, dan lembar kerja langsung di browser. Konversi banyak file sekaligus tanpa mendaftar atau mengunggah file ke server.',
     keywords: 'konverter file online, ubah format file, konverter gambar, konverter PDF, konversi Excel',
     h1: 'Konverter File Online',

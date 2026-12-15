@@ -1,5 +1,5 @@
 export default {
-    title: 'Free Online File Converter for Images, PDF & Data | ShotEasy',
+    title: 'Free Online File Converter for Images, PDF & Data | KixTools Photo',
     description: 'Convert images, PDF pages and spreadsheets for free in your browser. Convert files in batches and download the results without uploading them to a server.',
     keywords: 'online file converter, batch file converter, image converter, PDF converter, spreadsheet converter',
     h1: 'Online File Converter',

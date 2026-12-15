@@ -10,7 +10,7 @@ const blog = defineCollection({
         updatedDate: z.coerce.date().optional(),
         cover: z.string().optional(),
         coverAlt: z.string().optional(),
-        author: z.string().default('ShotEasy'),
+        author: z.string().default('KixTools Photo'),
         tags: z.array(z.string()).default([]),
         draft: z.boolean().default(false)
     })

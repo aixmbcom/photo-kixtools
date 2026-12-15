@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 // QR Code Generator: type what the code should hold, style it, download it. The preview and every
 // download come from the same SVG (engine/qr.ts), and nothing leaves the device, logos included.
 import { DEFAULT_STYLE, contrast, payload, svg, type Dots, type Eye, type Fields, type Kind, type Style } from '../engine/qr';

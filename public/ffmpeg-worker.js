@@ -1,4 +1,4 @@
-// Same-origin ffmpeg.wasm worker for ShotEasy Video Convert.
+// Same-origin ffmpeg.wasm worker for KixTools Photo Video Convert.
 // It mirrors the @ffmpeg/ffmpeg worker protocol while avoiding Vite's generated
 // worker.js?type=module path, which can hang in development for this app.
 const T = {
@@ -23,7 +23,7 @@ let ffmpeg = null;
 
 self.postMessage({
     type: T.LOG,
-    data: { type: 'stderr', message: 'ShotEasy ffmpeg worker started.' },
+    data: { type: 'stderr', message: 'KixTools Photo ffmpeg worker started.' },
 });
 
 async function load({ coreURL, wasmURL }) {

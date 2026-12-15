@@ -21,17 +21,17 @@ import birthdayCard from './birthday-card';
 import invitationCard from './invitation-card';
 
 export default {
-    title: 'Free Online Photo Editor, Screenshot & Image Tools | ShotEasy',
+    title: 'Free Online Photo Editor, Screenshot & Image Tools | KixTools Photo',
     description: 'Edit photos, take screenshots, compress images, remove backgrounds and convert JPG, PNG or WebP files in your browser. Free, local-first tools with no sign-up.',
     keywords: 'online photo editor, screenshot tool, image compressor, image converter, background remover, browser photo tools',
     privacy: 'Privacy',
     terms: 'Terms',
     blog: 'Blog',
-    footerToolsTitle: 'Core ShotEasy Tools',
+    footerToolsTitle: 'Core KixTools Photo Tools',
     footerToolsIntro: 'Quick links to screenshot, image, video, and local browser tools.',
     localProcessing: {
         title: 'No Upload, Local Processing',
-        cont1: 'Your files are processed locally in your browser. ShotEasy does not need to upload images or videos to a server for these tools.',
+        cont1: 'Your files are processed locally in your browser. KixTools Photo does not need to upload images or videos to a server for these tools.',
         cont2: 'Use it for screenshots, private photos, documents, tutorials, product images, and quick notes with better privacy.'
     },
     nav,

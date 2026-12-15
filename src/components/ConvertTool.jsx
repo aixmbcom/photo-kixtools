@@ -515,12 +515,12 @@ export default function ConvertTool({ copy = {}, defaultMode = 'image-to-webp' }
         }
 
         const output = outputWithUrl({
-            name: 'shoteasy-images.pdf',
+            name: 'kixphoto-images.pdf',
             blob,
             type: 'application/pdf',
             size: blob.size,
             pageCount: pdfItems.length,
-        }, 'shoteasy-images.pdf');
+        }, 'kixphoto-images.pdf');
 
         const outputItemId = pdfItems[0].id;
         return preparedItems.map((item) => {
@@ -620,7 +620,7 @@ export default function ConvertTool({ copy = {}, defaultMode = 'image-to-webp' }
         }
         setLoading(true);
         try {
-            await zipOutputs(outputs, 'shoteasy-converted-files.zip');
+            await zipOutputs(outputs, 'kixphoto-converted-files.zip');
             messageApi.success('Download Success!');
         } finally {
             setLoading(false);

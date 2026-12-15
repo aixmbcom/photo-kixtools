@@ -30,7 +30,7 @@ export const convertModes = [
 export const convertModePages = {
     'image-to-webp': {
         en: {
-            title: 'Image to WebP Converter for JPG, PNG and HEIC | ShotEasy',
+            title: 'Image to WebP Converter for JPG, PNG and HEIC | KixTools Photo',
             description: 'Convert JPG, PNG or HEIC files to WebP in your browser. Choose a quality setting, compare file sizes and download the results together. No upload required.',
             keywords: 'image to WebP, JPG to WebP, PNG to WebP, HEIC to WebP',
             h1: 'Image to WebP Converter',
@@ -79,7 +79,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Конвертер изображений в WebP онлайн | ShotEasy',
+            title: 'Конвертер изображений в WebP онлайн | KixTools Photo',
             description: 'Преобразуйте JPG, PNG и HEIC в WebP прямо в браузере. Выберите качество, сравните размер файлов и скачайте результат одним архивом без отправки на сервер.',
             keywords: 'конвертер в WebP, JPG в WebP, PNG в WebP, HEIC в WebP',
             h1: 'Конвертер изображений в WebP',
@@ -128,7 +128,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Конвертер зображень у WebP онлайн | ShotEasy',
+            title: 'Конвертер зображень у WebP онлайн | KixTools Photo',
             description: 'Перетворюйте JPG, PNG та HEIC на WebP у браузері. Виберіть якість, порівняйте розміри файлів і завантажте їх одним архівом без передавання на сервер.',
             keywords: 'конвертер у WebP, JPG у WebP, PNG у WebP, HEIC у WebP',
             h1: 'Конвертер зображень у WebP',
@@ -179,7 +179,7 @@ export const convertModePages = {
     },
     'image-to-jpg': {
         en: {
-            title: 'Image to JPG Converter for HEIC, PNG and WebP | ShotEasy',
+            title: 'Image to JPG Converter for HEIC, PNG and WebP | KixTools Photo',
             description: 'Convert HEIC photos, PNGs and WebP images to JPG online. Set JPEG quality and save one or more files locally. Transparent areas get a white background.',
             keywords: 'image to JPG, HEIC to JPG, PNG to JPG, WebP to JPG',
             h1: 'Image to JPG Converter',
@@ -228,7 +228,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Конвертер изображений в JPG онлайн | ShotEasy',
+            title: 'Конвертер изображений в JPG онлайн | KixTools Photo',
             description: 'Конвертируйте фото HEIC, изображения PNG и WebP в JPG без загрузки на сервер. Настройте качество JPEG и сохраните файлы. Прозрачный фон станет белым.',
             keywords: 'конвертер в JPG, HEIC в JPG, PNG в JPG, WebP в JPG',
             h1: 'Конвертер изображений в JPG',
@@ -277,7 +277,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Конвертер зображень у JPG онлайн | ShotEasy',
+            title: 'Конвертер зображень у JPG онлайн | KixTools Photo',
             description: 'Перетворіть фото HEIC, зображення PNG і WebP на JPG без передавання на сервер. Налаштуйте якість JPEG і збережіть файли. Прозоре тло стане білим.',
             keywords: 'конвертер у JPG, HEIC у JPG, PNG у JPG, WebP у JPG',
             h1: 'Конвертер зображень у JPG',
@@ -328,7 +328,7 @@ export const convertModePages = {
     },
     'image-to-png': {
         en: {
-            title: 'Image to PNG Converter for Screenshots and Photos | ShotEasy',
+            title: 'Image to PNG Converter for Screenshots and Photos | KixTools Photo',
             description: 'Convert a screenshot, JPG, WebP or HEIC photo to PNG. Paste an image or choose files to convert in your browser. Keep transparent areas where present.',
             keywords: 'image to PNG converter, screenshot to PNG, JPG to PNG, WebP to PNG',
             h1: 'Image to PNG Converter',
@@ -377,7 +377,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Конвертер изображений в PNG онлайн | ShotEasy',
+            title: 'Конвертер изображений в PNG онлайн | KixTools Photo',
             description: 'Преобразуйте скриншот, JPG, WebP или фото HEIC в PNG в браузере. Вставьте снимок из буфера обмена или выберите файлы. Прозрачный фон сохранится.',
             keywords: 'конвертер в PNG, скриншот в PNG, JPG в PNG, WebP в PNG',
             h1: 'Конвертер изображений в PNG',
@@ -426,7 +426,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Конвертер зображень у PNG онлайн | ShotEasy',
+            title: 'Конвертер зображень у PNG онлайн | KixTools Photo',
             description: 'Перетворіть скриншот, JPG, WebP або фото HEIC на PNG у браузері. Вставте знімок з буфера обміну чи виберіть файли. Прозоре тло збережеться.',
             keywords: 'конвертер у PNG, скриншот у PNG, JPG у PNG, WebP у PNG',
             h1: 'Конвертер зображень у PNG',
@@ -477,7 +477,7 @@ export const convertModePages = {
     },
     'images-to-pdf': {
         en: {
-            title: 'Images to PDF Converter – Combine JPG and PNG | ShotEasy',
+            title: 'Images to PDF Converter – Combine JPG and PNG | KixTools Photo',
             description: 'Combine JPG, PNG and HEIC photos into one PDF with one image per page. Number the filenames to set the page order and create the PDF in your browser.',
             keywords: 'images to PDF, JPG to PDF, PNG to PDF, combine images into one PDF',
             h1: 'Combine Images into One PDF',
@@ -526,7 +526,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Изображения в PDF – объединить JPG и PNG | ShotEasy',
+            title: 'Изображения в PDF – объединить JPG и PNG | KixTools Photo',
             description: 'Объедините JPG, PNG и HEIC в один PDF в браузере. Каждое фото займёт отдельную страницу. Для нужного порядка пронумеруйте файлы перед добавлением.',
             keywords: 'изображения в PDF, JPG в PDF, PNG в PDF, объединить фото в PDF',
             h1: 'Объединить изображения в один PDF',
@@ -575,7 +575,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Зображення в PDF – об’єднати JPG і PNG | ShotEasy',
+            title: 'Зображення в PDF – об’єднати JPG і PNG | KixTools Photo',
             description: 'Зберіть JPG, PNG та HEIC в один PDF у браузері. Кожне фото займе окрему сторінку. Пронумеруйте файли перед додаванням, щоб задати порядок.',
             keywords: 'зображення в PDF, JPG у PDF, PNG у PDF, об’єднати фото в PDF',
             h1: 'Об’єднати зображення в один PDF',
@@ -626,7 +626,7 @@ export const convertModePages = {
     },
     'svg-to-png': {
         en: {
-            title: 'SVG to PNG Converter – Keep Transparency | ShotEasy',
+            title: 'SVG to PNG Converter – Keep Transparency | KixTools Photo',
             description: 'Convert SVG to PNG for icons, logos and illustrations. Keep transparent areas and export at the SVG’s natural size, directly in your browser for free.',
             keywords: 'SVG to PNG, SVG to PNG converter, transparent PNG, convert SVG logo to PNG',
             h1: 'SVG to PNG Converter',
@@ -675,7 +675,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'SVG в PNG онлайн с сохранением прозрачности | ShotEasy',
+            title: 'SVG в PNG онлайн с сохранением прозрачности | KixTools Photo',
             description: 'Преобразуйте SVG в PNG онлайн бесплатно. Сохраните прозрачность логотипов, значков и иллюстраций при экспорте в исходном размере без отправки на сервер.',
             keywords: 'SVG в PNG, конвертер SVG в PNG, SVG в PNG с прозрачностью',
             h1: 'Конвертер SVG в PNG',
@@ -724,7 +724,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'SVG у PNG онлайн зі збереженням прозорості | ShotEasy',
+            title: 'SVG у PNG онлайн зі збереженням прозорості | KixTools Photo',
             description: 'Перетворіть SVG на PNG онлайн безкоштовно. Збережіть прозорість логотипів, значків та ілюстрацій під час експорту у вихідному розмірі без передавання на сервер.',
             keywords: 'SVG у PNG, конвертер SVG у PNG, SVG у PNG з прозорістю',
             h1: 'Конвертер SVG у PNG',
@@ -775,7 +775,7 @@ export const convertModePages = {
     },
     'svg-to-jpg': {
         en: {
-            title: 'SVG to JPG Converter – White Background | ShotEasy',
+            title: 'SVG to JPG Converter – White Background | KixTools Photo',
             description: 'Turn SVG graphics into JPG images for forms, emails and slides. Choose JPEG quality and save each graphic with a white background in your browser.',
             keywords: 'SVG to JPG, SVG to JPEG, SVG to JPG converter, SVG white background',
             h1: 'SVG to JPG Converter',
@@ -824,7 +824,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'SVG в JPG онлайн на белом фоне | ShotEasy',
+            title: 'SVG в JPG онлайн на белом фоне | KixTools Photo',
             description: 'Преобразуйте SVG в JPG для анкет, писем и презентаций. Задайте качество JPEG, и браузер сохранит графику с белым фоном без загрузки на сервер.',
             keywords: 'SVG в JPG, SVG в JPEG, конвертер SVG в JPG, SVG на белом фоне',
             h1: 'Конвертер SVG в JPG',
@@ -873,7 +873,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'SVG у JPG онлайн на білому тлі | ShotEasy',
+            title: 'SVG у JPG онлайн на білому тлі | KixTools Photo',
             description: 'Перетворіть SVG на JPG для анкет, листів і презентацій. Виберіть якість JPEG та збережіть графіку на білому тлі прямо у браузері.',
             keywords: 'SVG у JPG, SVG у JPEG, конвертер SVG у JPG, SVG на білому тлі',
             h1: 'Конвертер SVG у JPG',
@@ -924,7 +924,7 @@ export const convertModePages = {
     },
     'svg-to-webp': {
         en: {
-            title: 'SVG to WebP Converter for Logos and Icons | ShotEasy',
+            title: 'SVG to WebP Converter for Logos and Icons | KixTools Photo',
             description: 'Convert SVG to WebP for websites and apps. Set the image quality and save logos or icons at their natural size with transparency, all in your browser.',
             keywords: 'SVG to WebP, SVG to WebP converter, convert SVG icons to WebP',
             h1: 'SVG to WebP Converter',
@@ -973,7 +973,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'SVG в WebP онлайн для логотипов и значков | ShotEasy',
+            title: 'SVG в WebP онлайн для логотипов и значков | KixTools Photo',
             description: 'Конвертируйте SVG в WebP для сайтов и приложений. Выберите качество и сохраните логотипы или иконки в исходном размере с прозрачным фоном в браузере.',
             keywords: 'SVG в WebP, конвертер SVG в WebP, иконка SVG в WebP',
             h1: 'Конвертер SVG в WebP',
@@ -1022,7 +1022,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'SVG у WebP онлайн для логотипів і значків | ShotEasy',
+            title: 'SVG у WebP онлайн для логотипів і значків | KixTools Photo',
             description: 'Конвертуйте SVG у WebP для сайтів і застосунків. Виберіть якість і збережіть логотипи чи значки у вихідному розмірі з прозорим тлом у браузері.',
             keywords: 'SVG у WebP, конвертер SVG у WebP, значок SVG у WebP',
             h1: 'Конвертер SVG у WebP',
@@ -1073,7 +1073,7 @@ export const convertModePages = {
     },
     'png-to-ico': {
         en: {
-            title: 'PNG to ICO Converter – Create a Favicon Online | ShotEasy',
+            title: 'PNG to ICO Converter – Create a Favicon Online | KixTools Photo',
             description: 'Turn a PNG into an ICO favicon or Windows icon. Choose a square size from 16 to 256 pixels, keep transparency and download the icon without uploading files.',
             keywords: 'PNG to ICO, PNG to favicon, ICO converter, Windows icon',
             h1: 'PNG to ICO Converter',
@@ -1122,7 +1122,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'PNG в ICO онлайн – создать фавикон для сайта | ShotEasy',
+            title: 'PNG в ICO онлайн – создать фавикон для сайта | KixTools Photo',
             description: 'Создайте фавикон или значок Windows из PNG. Выберите размер от 16 до 256 пикселей и скачайте файл ICO с прозрачным фоном без отправки исходника на сервер.',
             keywords: 'PNG в ICO, создать фавикон из PNG, конвертер ICO, значок Windows',
             h1: 'Конвертер PNG в ICO',
@@ -1171,7 +1171,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'PNG в ICO онлайн – створити фавікон для сайту | ShotEasy',
+            title: 'PNG в ICO онлайн – створити фавікон для сайту | KixTools Photo',
             description: 'Створіть фавікон або значок Windows з PNG. Виберіть розмір від 16 до 256 пікселів і збережіть файл ICO з прозорим тлом без передавання оригіналу на сервер.',
             keywords: 'PNG в ICO, створити фавікон з PNG, конвертер ICO, значок Windows',
             h1: 'Конвертер PNG в ICO',
@@ -1222,7 +1222,7 @@ export const convertModePages = {
     },
     'pdf-to-images': {
         en: {
-            title: 'PDF to PNG Converter – Save PDF Pages as Images | ShotEasy',
+            title: 'PDF to PNG Converter – Save PDF Pages as Images | KixTools Photo',
             description: 'Convert PDF to PNG online. Set the scale from 0.5× to 4×, save one image per page and download multiple pages as a ZIP. Your PDF stays in your browser.',
             keywords: 'PDF to PNG, PDF to images, save PDF pages as PNG, PDF to PNG converter',
             h1: 'Convert PDF Pages to PNG Images',
@@ -1271,7 +1271,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'PDF в PNG онлайн – страницы в картинки | ShotEasy',
+            title: 'PDF в PNG онлайн – страницы в картинки | KixTools Photo',
             description: 'Преобразуйте PDF в PNG в масштабе от 0,5× до 4×. Сохраните каждую страницу как изображение и скачайте все страницы в ZIP без отправки PDF на сервер.',
             keywords: 'PDF в PNG, PDF в картинки, сохранить страницы PDF в PNG',
             h1: 'Конвертер PDF в PNG',
@@ -1320,7 +1320,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'PDF у PNG онлайн – сторінки як зображення | ShotEasy',
+            title: 'PDF у PNG онлайн – сторінки як зображення | KixTools Photo',
             description: 'Перетворіть PDF на PNG у масштабі від 0,5× до 4×. Збережіть кожну сторінку як зображення та завантажте всі сторінки у ZIP без передавання PDF на сервер.',
             keywords: 'PDF у PNG, PDF у зображення, зберегти сторінки PDF у PNG',
             h1: 'Конвертер PDF у PNG',
@@ -1371,7 +1371,7 @@ export const convertModePages = {
     },
     'pdf-to-jpg': {
         en: {
-            title: 'PDF to JPG Converter – Save Each Page as a JPEG | ShotEasy',
+            title: 'PDF to JPG Converter – Save Each Page as a JPEG | KixTools Photo',
             description: 'Convert PDF to JPG online for free. Adjust scale and JPEG quality, then download your pages as images or a ZIP for sharing by email. No file upload required.',
             keywords: 'PDF to JPG, PDF to JPEG, PDF to JPG converter, save PDF as JPG',
             h1: 'PDF to JPG Converter',
@@ -1420,7 +1420,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'PDF в JPG онлайн – конвертер страниц в JPEG | ShotEasy',
+            title: 'PDF в JPG онлайн – конвертер страниц в JPEG | KixTools Photo',
             description: 'Преобразуйте PDF в JPG бесплатно в браузере. Настройте масштаб и качество JPEG и скачайте страницы в виде изображений или архива ZIP без отправки на сервер.',
             keywords: 'PDF в JPG, PDF в JPEG, конвертер PDF в JPG, сохранить PDF как фото',
             h1: 'Конвертер PDF в JPG',
@@ -1469,7 +1469,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'PDF у JPG онлайн – конвертер сторінок у JPEG | ShotEasy',
+            title: 'PDF у JPG онлайн – конвертер сторінок у JPEG | KixTools Photo',
             description: 'Безкоштовно перетворіть PDF на JPG у браузері. Налаштуйте масштаб і якість JPEG та збережіть сторінки як зображення або ZIP без передавання на сервер.',
             keywords: 'PDF у JPG, PDF у JPEG, конвертер PDF у JPG, зберегти PDF як фото',
             h1: 'Конвертер PDF у JPG',
@@ -1520,7 +1520,7 @@ export const convertModePages = {
     },
     'pdf-to-webp': {
         en: {
-            title: 'PDF to WebP Converter – Export Each Page Online | ShotEasy',
+            title: 'PDF to WebP Converter – Export Each Page Online | KixTools Photo',
             description: 'Convert PDF to WebP images for websites and previews. Adjust scale and quality, then download a WebP per page or a ZIP of all pages. No uploads or signup.',
             keywords: 'PDF to WebP, PDF to WebP converter, convert PDF pages to WebP',
             h1: 'PDF to WebP Converter',
@@ -1569,7 +1569,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'PDF в WebP онлайн – конвертер страниц для сайта | ShotEasy',
+            title: 'PDF в WebP онлайн – конвертер страниц для сайта | KixTools Photo',
             description: 'Преобразуйте PDF в WebP для сайта. Задайте масштаб и качество, получите по изображению на страницу и скачайте всё в ZIP без загрузки на сервер.',
             keywords: 'PDF в WebP, конвертер PDF в WebP, страницы PDF в WebP',
             h1: 'Конвертер PDF в WebP',
@@ -1618,7 +1618,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'PDF у WebP онлайн – конвертер сторінок для сайту | ShotEasy',
+            title: 'PDF у WebP онлайн – конвертер сторінок для сайту | KixTools Photo',
             description: 'Перетворіть PDF на WebP для сайту або попереднього перегляду. Виберіть масштаб і якість та збережіть зображення сторінок у ZIP без передавання на сервер.',
             keywords: 'PDF у WebP, конвертер PDF у WebP, сторінки PDF у WebP',
             h1: 'Конвертер PDF у WebP',
@@ -1669,7 +1669,7 @@ export const convertModePages = {
     },
     'csv-to-xlsx': {
         en: {
-            title: 'CSV to XLSX Converter – Open CSV Files in Excel | ShotEasy',
+            title: 'CSV to XLSX Converter – Open CSV Files in Excel | KixTools Photo',
             description: 'Convert CSV to Excel online without installing Excel. Save comma-separated data as an XLSX workbook with rows and columns ready to edit in a spreadsheet app.',
             keywords: 'CSV to XLSX converter, CSV to Excel, convert CSV to XLSX',
             h1: 'CSV to XLSX Converter',
@@ -1718,7 +1718,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'CSV в Excel онлайн – конвертер CSV в XLSX | ShotEasy',
+            title: 'CSV в Excel онлайн – конвертер CSV в XLSX | KixTools Photo',
             description: 'Преобразуйте CSV в Excel прямо в браузере. Сохраните данные с разделителями-запятыми в виде строк и столбцов в файле XLSX без установки Excel.',
             keywords: 'CSV в Excel, конвертер CSV в XLSX, преобразовать CSV в таблицу',
             h1: 'Конвертер CSV в Excel (XLSX)',
@@ -1767,7 +1767,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'CSV в Excel онлайн – конвертер CSV у XLSX | ShotEasy',
+            title: 'CSV в Excel онлайн – конвертер CSV у XLSX | KixTools Photo',
             description: 'Перетворіть CSV на таблицю Excel у браузері. Збережіть розділені комами дані в рядках і стовпцях файлу XLSX без встановлення Excel.',
             keywords: 'CSV в Excel, конвертер CSV у XLSX, перетворити CSV на таблицю',
             h1: 'Конвертер CSV в Excel (XLSX)',
@@ -1818,7 +1818,7 @@ export const convertModePages = {
     },
     'xlsx-to-csv': {
         en: {
-            title: 'Excel to CSV Converter – Export One or All Sheets | ShotEasy',
+            title: 'Excel to CSV Converter – Export One or All Sheets | KixTools Photo',
             description: 'Convert XLSX to CSV in your browser. Export the first worksheet or select all sheets, including hidden ones, and download separate CSV files in a ZIP.',
             keywords: 'Excel to CSV, XLSX to CSV converter, export all Excel sheets to CSV',
             h1: 'Excel to CSV Converter',
@@ -1867,7 +1867,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Excel в CSV онлайн – конвертер листов XLSX | ShotEasy',
+            title: 'Excel в CSV онлайн – конвертер листов XLSX | KixTools Photo',
             description: 'Конвертируйте XLSX в CSV в браузере. Сохраните первый лист Excel или выберите все листы, включая скрытые, и скачайте ZIP с отдельным CSV для каждого листа.',
             keywords: 'Excel в CSV, XLSX в CSV, экспорт всех листов Excel в CSV',
             h1: 'Конвертер Excel в CSV',
@@ -1916,7 +1916,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Excel у CSV онлайн – конвертер аркушів XLSX | ShotEasy',
+            title: 'Excel у CSV онлайн – конвертер аркушів XLSX | KixTools Photo',
             description: 'Перетворіть XLSX на CSV у браузері. Збережіть перший аркуш Excel або виберіть усі, включно з прихованими, і завантажте ZIP з окремим CSV для кожного аркуша.',
             keywords: 'Excel у CSV, XLSX у CSV, експортувати всі аркуші Excel у CSV',
             h1: 'Конвертер Excel у CSV',
@@ -1967,7 +1967,7 @@ export const convertModePages = {
     },
     'json-to-csv': {
         en: {
-            title: 'JSON to CSV Converter – Turn Objects into Rows | ShotEasy',
+            title: 'JSON to CSV Converter – Turn Objects into Rows | KixTools Photo',
             description: 'Convert a JSON file to CSV for Excel or Google Sheets. Each flat object becomes a row and its keys become column names. The file stays on your device.',
             keywords: 'JSON to CSV, JSON to CSV converter, JSON array to CSV',
             h1: 'JSON to CSV Converter',
@@ -2016,7 +2016,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'JSON в CSV онлайн – конвертер данных в таблицу | ShotEasy',
+            title: 'JSON в CSV онлайн – конвертер данных в таблицу | KixTools Photo',
             description: 'Преобразуйте JSON в CSV для Excel или Google Таблиц. Каждый объект станет строкой, а ключи зададут названия столбцов. Данные останутся на устройстве.',
             keywords: 'JSON в CSV, конвертер JSON в CSV, массив JSON в таблицу',
             h1: 'Конвертер JSON в CSV',
@@ -2065,7 +2065,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'JSON у CSV онлайн – конвертер даних у таблицю | ShotEasy',
+            title: 'JSON у CSV онлайн – конвертер даних у таблицю | KixTools Photo',
             description: 'Перетворіть JSON на CSV для Excel або Google Таблиць. Кожен об’єкт стане рядком, а ключі зададуть назви стовпців. Дані залишаться на пристрої.',
             keywords: 'JSON у CSV, конвертер JSON у CSV, масив JSON у таблицю',
             h1: 'Конвертер JSON у CSV',
@@ -2116,7 +2116,7 @@ export const convertModePages = {
     },
     'csv-to-json': {
         en: {
-            title: 'CSV to JSON Converter – Rows to Objects | ShotEasy',
+            title: 'CSV to JSON Converter – Rows to Objects | KixTools Photo',
             description: 'Convert CSV rows to a JSON array in your browser. The first row supplies the field names. Save the resulting JSON file for an API, script or data import.',
             keywords: 'CSV to JSON, CSV to JSON converter, CSV to JSON array',
             h1: 'CSV to JSON Converter',
@@ -2165,7 +2165,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'CSV в JSON онлайн – конвертер строк в объекты | ShotEasy',
+            title: 'CSV в JSON онлайн – конвертер строк в объекты | KixTools Photo',
             description: 'Преобразуйте строки CSV в массив объектов JSON в браузере. Первая строка задаёт имена полей. Скачайте JSON для API, скрипта или импорта данных.',
             keywords: 'CSV в JSON, конвертер CSV в JSON, CSV в массив JSON',
             h1: 'Конвертер CSV в JSON',
@@ -2214,7 +2214,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'CSV у JSON онлайн – конвертер рядків в об’єкти | ShotEasy',
+            title: 'CSV у JSON онлайн – конвертер рядків в об’єкти | KixTools Photo',
             description: 'Перетворіть рядки CSV на масив об’єктів JSON у браузері. Перший рядок задає назви полів. Збережіть JSON для API, скрипту чи імпорту даних.',
             keywords: 'CSV у JSON, конвертер CSV у JSON, CSV у масив JSON',
             h1: 'Конвертер CSV у JSON',
@@ -2265,7 +2265,7 @@ export const convertModePages = {
     },
     'json-to-xlsx': {
         en: {
-            title: 'JSON to Excel Converter – Create an XLSX Workbook | ShotEasy',
+            title: 'JSON to Excel Converter – Create an XLSX Workbook | KixTools Photo',
             description: 'Convert JSON to Excel online. Turn a flat JSON object or an array of records into rows and columns in an editable XLSX workbook, directly in your browser.',
             keywords: 'JSON to Excel, JSON to XLSX, JSON array to spreadsheet',
             h1: 'JSON to Excel Converter',
@@ -2314,7 +2314,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'JSON в Excel онлайн – конвертер JSON в XLSX | ShotEasy',
+            title: 'JSON в Excel онлайн – конвертер JSON в XLSX | KixTools Photo',
             description: 'Создайте файл Excel из JSON прямо в браузере. Преобразуйте объект или массив записей без вложенных значений в строки и столбцы таблицы XLSX.',
             keywords: 'JSON в Excel, JSON в XLSX, массив JSON в таблицу Excel',
             h1: 'Конвертер JSON в Excel',
@@ -2363,7 +2363,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'JSON в Excel онлайн – конвертер JSON у XLSX | ShotEasy',
+            title: 'JSON в Excel онлайн – конвертер JSON у XLSX | KixTools Photo',
             description: 'Створіть файл Excel із JSON прямо у браузері. Перетворіть об’єкт чи масив записів без вкладених значень на рядки й стовпці таблиці XLSX.',
             keywords: 'JSON в Excel, JSON у XLSX, масив JSON у таблицю Excel',
             h1: 'Конвертер JSON в Excel',
@@ -2414,7 +2414,7 @@ export const convertModePages = {
     },
     'xlsx-to-json': {
         en: {
-            title: 'Excel to JSON Converter – Export XLSX Worksheets | ShotEasy',
+            title: 'Excel to JSON Converter – Export XLSX Worksheets | KixTools Photo',
             description: 'Convert Excel to JSON using column headers as keys. Save the first XLSX worksheet or export all sheets, including hidden ones, as separate JSON files.',
             keywords: 'Excel to JSON, XLSX to JSON converter, Excel rows to JSON array',
             h1: 'Excel to JSON Converter',
@@ -2463,7 +2463,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Excel в JSON онлайн – конвертер таблиц XLSX | ShotEasy',
+            title: 'Excel в JSON онлайн – конвертер таблиц XLSX | KixTools Photo',
             description: 'Преобразуйте строки Excel в объекты JSON с ключами из заголовков столбцов. Экспортируйте первый лист XLSX или все листы, включая скрытые, в отдельные файлы.',
             keywords: 'Excel в JSON, XLSX в JSON, таблица Excel в массив JSON',
             h1: 'Конвертер Excel в JSON',
@@ -2512,7 +2512,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Excel у JSON онлайн – конвертер таблиць XLSX | ShotEasy',
+            title: 'Excel у JSON онлайн – конвертер таблиць XLSX | KixTools Photo',
             description: 'Перетворіть рядки Excel на об’єкти JSON з ключами із заголовків стовпців. Збережіть перший аркуш XLSX або всі, включно з прихованими, в окремі файли.',
             keywords: 'Excel у JSON, XLSX у JSON, таблиця Excel у масив JSON',
             h1: 'Конвертер Excel у JSON',
@@ -2563,7 +2563,7 @@ export const convertModePages = {
     },
     'tsv-to-csv': {
         en: {
-            title: 'TSV to CSV Converter – Change Tabs to Commas | ShotEasy',
+            title: 'TSV to CSV Converter – Change Tabs to Commas | KixTools Photo',
             description: 'Convert a tab-separated TSV file to comma-separated CSV online. Values with commas are quoted to keep them in one column. All processing runs in your browser.',
             keywords: 'TSV to CSV, TSV to CSV converter, tab separated to comma separated',
             h1: 'TSV to CSV Converter',
@@ -2612,7 +2612,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'TSV в CSV онлайн – заменить табуляцию запятыми | ShotEasy',
+            title: 'TSV в CSV онлайн – заменить табуляцию запятыми | KixTools Photo',
             description: 'Преобразуйте TSV в CSV в браузере. Табуляцию заменят запятые, а значения с запятыми будут заключены в кавычки, чтобы остаться в одном столбце.',
             keywords: 'TSV в CSV, конвертер TSV в CSV, заменить табуляцию запятыми',
             h1: 'Конвертер TSV в CSV',
@@ -2661,7 +2661,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'TSV у CSV онлайн – замінити табуляцію комами | ShotEasy',
+            title: 'TSV у CSV онлайн – замінити табуляцію комами | KixTools Photo',
             description: 'Перетворіть TSV на CSV у браузері. Замість табуляції будуть коми, а значення з комами потраплять у лапки, щоб залишитися в одному стовпці.',
             keywords: 'TSV у CSV, конвертер TSV у CSV, замінити табуляцію комами',
             h1: 'Конвертер TSV у CSV',
@@ -2712,7 +2712,7 @@ export const convertModePages = {
     },
     'tsv-to-xlsx': {
         en: {
-            title: 'TSV to Excel Converter – Save as XLSX | ShotEasy',
+            title: 'TSV to Excel Converter – Save as XLSX | KixTools Photo',
             description: 'Convert TSV to Excel online for free. Turn tab-separated data into XLSX columns without adjusting import settings or installing Excel.',
             keywords: 'TSV to Excel, convert TSV to Excel, TSV to XLSX converter',
             h1: 'TSV to Excel Converter',
@@ -2761,7 +2761,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'TSV в Excel онлайн – конвертер TSV в XLSX | ShotEasy',
+            title: 'TSV в Excel онлайн – конвертер TSV в XLSX | KixTools Photo',
             description: 'Преобразуйте TSV в Excel бесплатно. Сохраните текст с табуляцией как таблицу XLSX с отдельными столбцами без настройки импорта и установки Excel.',
             keywords: 'TSV в Excel, TSV в XLSX, конвертер TSV в Excel',
             h1: 'Конвертер TSV в Excel',
@@ -2810,7 +2810,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'TSV в Excel онлайн – конвертер TSV у XLSX | ShotEasy',
+            title: 'TSV в Excel онлайн – конвертер TSV у XLSX | KixTools Photo',
             description: 'Перетворіть TSV на таблицю Excel безкоштовно. Збережіть текст із роздільниками табуляції у стовпцях XLSX без налаштування імпорту та встановлення Excel.',
             keywords: 'TSV в Excel, TSV у XLSX, конвертер TSV в Excel',
             h1: 'Конвертер TSV в Excel',
@@ -2861,7 +2861,7 @@ export const convertModePages = {
     },
     'md-to-html': {
         en: {
-            title: 'Markdown to HTML Converter – Export a Web Page | ShotEasy',
+            title: 'Markdown to HTML Converter – Export a Web Page | KixTools Photo',
             description: 'Convert a Markdown file to a complete HTML page. Keep headings, tables, links and code blocks, then open the HTML in your browser. No upload required.',
             keywords: 'Markdown to HTML, MD to HTML, Markdown file converter',
             h1: 'Markdown to HTML Converter',
@@ -2910,7 +2910,7 @@ export const convertModePages = {
             backLink: 'All converters',
         },
         ru: {
-            title: 'Markdown в HTML онлайн – конвертер файлов MD | ShotEasy',
+            title: 'Markdown в HTML онлайн – конвертер файлов MD | KixTools Photo',
             description: 'Преобразуйте Markdown в HTML в браузере. Сохраните заголовки, таблицы, ссылки и блоки кода из файла MD на готовой HTML-странице без отправки на сервер.',
             keywords: 'Markdown в HTML, MD в HTML, конвертер Markdown',
             h1: 'Конвертер Markdown в HTML',
@@ -2959,7 +2959,7 @@ export const convertModePages = {
             backLink: 'Все конвертеры',
         },
         uk: {
-            title: 'Markdown у HTML онлайн – конвертер файлів MD | ShotEasy',
+            title: 'Markdown у HTML онлайн – конвертер файлів MD | KixTools Photo',
             description: 'Перетворіть Markdown на HTML у браузері. Збережіть заголовки, таблиці, посилання та блоки коду з файлу MD на готовій HTML-сторінці без передавання на сервер.',
             keywords: 'Markdown у HTML, MD у HTML, конвертер Markdown',
             h1: 'Конвертер Markdown у HTML',

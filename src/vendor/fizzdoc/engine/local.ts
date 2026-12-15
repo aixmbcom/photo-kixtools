@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // Conversions that don't need qpdf. Office files (.docx/.xlsx/.pptx, including Google Docs,
 // Sheets and Slides downloads) are ZIP packages, so fflate is enough to work on them.
 import { strFromU8, strToU8, unzipSync, zipSync, type Zippable } from 'fflate';

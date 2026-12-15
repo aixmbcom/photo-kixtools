@@ -1,5 +1,5 @@
 export default {
-    title: 'Outils PDF en ligne pour fusionner et compresser | ShotEasy',
+    title: 'Outils PDF en ligne pour fusionner et compresser | KixTools Photo',
     description: 'Fusionnez et compressez vos PDF gratuitement dans votre navigateur. Découvrez 28 outils pour extraire des pages, modifier ou convertir vos PDF sans envoi au serveur.',
     keywords: 'outils PDF en ligne, fusionner des PDF, compresser un PDF, modifier un PDF, convertir un PDF',
     h1: 'Outils PDF en ligne',

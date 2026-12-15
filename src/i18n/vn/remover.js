@@ -1,5 +1,5 @@
 export default {
-    title: 'Xóa nền ảnh online, tạo PNG trong suốt | ShotEasy',
+    title: 'Xóa nền ảnh online, tạo PNG trong suốt | KixTools Photo',
     description: 'Tách người hoặc vật thể khỏi nền ngay trong trình duyệt. Kiểm tra viền tóc và quần áo trước khi lưu ảnh PNG trong suốt hoặc thay màu nền.',
     tips: 'Chọn ảnh để tách nền và xem trước kết quả.',
     how: 'Làm sao để giữ đường viền tự nhiên?',

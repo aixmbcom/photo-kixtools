@@ -8,7 +8,7 @@ const copy = {
     en, ru, uk, fr, 'zh-CN': zh,
     'en-in': {
         ...en,
-        title: 'Online PDF Tools to Merge & Compress Files for Free | ShotEasy',
+        title: 'Online PDF Tools to Merge & Compress Files for Free | KixTools Photo',
         description: 'Combine PDF files for an application or reduce the size of a scanned document in your browser. Explore 28 free PDF tools without uploading your files.',
         keywords: 'online PDF tools, merge PDF files, reduce PDF size, compress scanned PDF, convert PDF',
         h1: 'Free Online PDF Tools',
@@ -26,7 +26,7 @@ const copy = {
         ],
     },
     de: {
-        title: 'PDF-Tools online zum Zusammenfügen und Komprimieren | ShotEasy',
+        title: 'PDF-Tools online zum Zusammenfügen und Komprimieren | KixTools Photo',
         description: 'Füge PDFs zusammen oder verkleinere sie kostenlos im Browser. Mit 28 PDF-Tools kannst du Seiten trennen, Texte bearbeiten und Dateien ohne Upload umwandeln.',
         keywords: 'PDF-Tools online, PDF zusammenfügen, PDF komprimieren, PDF bearbeiten, PDF umwandeln',
         h1: 'PDF-Tools online',
@@ -78,7 +78,7 @@ const copy = {
         }
     },
     es: {
-        title: 'Herramientas PDF para unir y comprimir archivos | ShotEasy',
+        title: 'Herramientas PDF para unir y comprimir archivos | KixTools Photo',
         description: 'Une o comprime archivos PDF gratis en tu navegador. Explora 28 herramientas para dividir páginas, editar texto y convertir documentos sin subirlos al servidor.',
         keywords: 'herramientas PDF en línea, unir PDF, comprimir PDF, editar PDF, convertir PDF',
         h1: 'Herramientas PDF en línea',
@@ -130,7 +130,7 @@ const copy = {
         }
     },
     'pt-br': {
-        title: 'Ferramentas PDF online para juntar e comprimir | ShotEasy',
+        title: 'Ferramentas PDF online para juntar e comprimir | KixTools Photo',
         description: 'Junte ou comprima arquivos PDF grátis no navegador. Use 28 ferramentas para separar páginas, editar texto e converter documentos sem enviá-los a um servidor.',
         keywords: 'ferramentas PDF online, juntar PDF, comprimir PDF, editar PDF, converter PDF',
         h1: 'Ferramentas PDF online',
@@ -182,7 +182,7 @@ const copy = {
         }
     },
     hi: {
-        title: 'मुफ़्त PDF टूल्स – PDF जोड़ें और साइज़ घटाएँ | ShotEasy',
+        title: 'मुफ़्त PDF टूल्स – PDF जोड़ें और साइज़ घटाएँ | KixTools Photo',
         description: 'ब्राउज़र में कई PDF जोड़ें या PDF का साइज़ कम करें। पेज अलग करने, टेक्स्ट बदलने और फ़ॉर्मैट बदलने के लिए 28 मुफ़्त टूल्स। फ़ाइल अपलोड करने की ज़रूरत नहीं।',
         keywords: 'ऑनलाइन PDF टूल्स, PDF जोड़ें, PDF कंप्रेस करें, PDF साइज़ कम करें, PDF कन्वर्टर',
         h1: 'ऑनलाइन PDF टूल्स',
@@ -234,7 +234,7 @@ const copy = {
         }
     },
     id: {
-        title: 'Alat PDF Online Gratis untuk Gabung dan Kompres PDF | ShotEasy',
+        title: 'Alat PDF Online Gratis untuk Gabung dan Kompres PDF | KixTools Photo',
         description: 'Gabungkan atau kompres PDF di browser tanpa mengunggah file ke server. Pilih dari 28 alat gratis untuk memisahkan halaman, menyunting teks, dan mengubah format.',
         keywords: 'alat PDF online, gabung PDF, kompres PDF, edit PDF, konversi PDF',
         h1: 'Alat PDF Online',
@@ -286,7 +286,7 @@ const copy = {
         }
     },
     ja: {
-        title: '無料オンラインPDFツール｜PDFの結合・圧縮・編集・変換 | ShotEasy',
+        title: '無料オンラインPDFツール｜PDFの結合・圧縮・編集・変換 | KixTools Photo',
         description: 'ブラウザで複数のPDFを1つに結合したり、圧縮してファイルサイズを比較したりできます。ページの分割、文字の編集、形式変換など28種類のツールを無料で利用できます。アップロードや登録は不要です。',
         keywords: 'オンラインPDFツール, PDF結合, PDF圧縮, PDF編集, PDF変換',
         h1: 'オンラインPDFツール',
@@ -338,7 +338,7 @@ const copy = {
         }
     },
     ko: {
-        title: '무료 온라인 PDF 도구 – PDF 합치기, 압축, 편집 | ShotEasy',
+        title: '무료 온라인 PDF 도구 – PDF 합치기, 압축, 편집 | KixTools Photo',
         description: '브라우저에서 여러 PDF를 하나로 합치거나 파일 크기를 줄이세요. 서버에 올리지 않고도 페이지 분할, 텍스트 편집, 파일 변환 등 28가지 PDF 도구를 무료로 사용할 수 있습니다.',
         keywords: '온라인 PDF 도구, PDF 합치기, PDF 압축, PDF 편집, PDF 변환',
         h1: '온라인 PDF 도구',
@@ -390,7 +390,7 @@ const copy = {
         }
     },
     vn: {
-        title: 'Công cụ PDF trực tuyến để ghép và nén tệp | ShotEasy',
+        title: 'Công cụ PDF trực tuyến để ghép và nén tệp | KixTools Photo',
         description: 'Ghép hoặc nén tệp PDF miễn phí ngay trong trình duyệt. Chọn trong 28 công cụ để tách trang, sửa văn bản và chuyển đổi tài liệu mà không cần tải lên máy chủ.',
         keywords: 'công cụ PDF trực tuyến, ghép PDF, nén PDF, chỉnh sửa PDF, chuyển đổi PDF',
         h1: 'Công cụ PDF trực tuyến',

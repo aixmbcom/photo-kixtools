@@ -1,4 +1,4 @@
-// Adapted for ShotEasy from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
+// Adapted for KixTools Photo from Fizzdoc by Rishab Dugar (Apache-2.0). See README.md.
 import type { Op } from './engine/pdf';
 
 /** qpdf jobs (engine/pdf.ts) plus the tools that run in engine/local.ts. */

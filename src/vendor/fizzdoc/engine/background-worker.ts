@@ -1,4 +1,4 @@
-// Adapted for ShotEasy: on-demand models with local integrity checks.
+// Adapted for KixTools Photo: on-demand models with local integrity checks.
 import { cacheModel, listing, type Wanted } from './models';
 // Background removal runs in a worker. The first run caches the verified
 // model and the same-origin WebGPU or CPU runtime in the browser.
@@ -27,7 +27,7 @@ export type FromBackground =
 const post = (message: FromBackground, transfer: Transferable[] = []) => (self as unknown as Worker).postMessage(message, transfer);
 
 // Bump when a model or the runtime changes, so old copies are dropped instead of mixed in.
-const CACHE = 'shoteasy-bg-64d88072-ort1311';
+const CACHE = 'kixphoto-bg-64d88072-ort1311';
 const ORIGIN = self.location.origin;
 const MODELS: Record<BackgroundModel, { size: number; mean: number[]; std: number[]; logits: boolean }> = {
   // BiRefNet-lite returns logits; U²-Net small returns 0–1 values that rembg stretches to the full range.

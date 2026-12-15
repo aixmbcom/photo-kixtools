@@ -1,5 +1,5 @@
 export default {
-    title: 'Split PDF – Extract Pages or Split Every N Pages | ShotEasy',
+    title: 'Split PDF – Extract Pages or Split Every N Pages | KixTools Photo',
     description: 'Extract selected pages into one PDF or split a document every few pages. Download separate PDFs in a ZIP. Free in your browser, with no file upload.',
     keywords: 'split PDF online, extract pages from PDF, split PDF every N pages, PDF splitter',
     h1: 'Split PDF and extract pages',

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { CONFIG } from '../src/lib/config.js';
 
 // Regression tests for the 2026-11-22 locale-consistency report: the header
@@ -12,7 +13,7 @@ import { CONFIG } from '../src/lib/config.js';
 // as the body, so status-only checks cannot catch a recurrence — the
 // dev-server test below asserts on the response body, not just the status.
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
 test('Header merges the nav with the English fallback so every locale shows all links', () => {

@@ -17,7 +17,7 @@ test('layout uses the redesigned 1200x630 OG image by default', () => {
 
 test('layout emits complete Open Graph and Twitter metadata', () => {
   const layout = readFileSync(new URL('../src/layouts/Layout.astro', import.meta.url), 'utf8');
-  for (const token of ['description: headDesc', "siteName: 'ShotEasy'", 'locale: ogLocale', 'localeAlternate: ogLocaleAlternate', 'secureUrl: ogImage', 'type: ogImageType', 'title: ogTitle', 'image: ogImage']) {
+  for (const token of ['description: headDesc', "siteName: 'KixTools Photo'", 'locale: ogLocale', 'localeAlternate: ogLocaleAlternate', 'secureUrl: ogImage', 'type: ogImageType', 'title: ogTitle', 'image: ogImage']) {
     assert.ok(layout.includes(token), `Layout should include ${token}`);
   }
   assert.ok(layout.includes('new URL(image, CONFIG.website)'), 'relative page images should be resolved to absolute OG URLs');

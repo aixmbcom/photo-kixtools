@@ -1,5 +1,4 @@
 ---
-import BrowserExtensions from './BrowserExtensions.astro';
 import EditBox from '@components/EditBox.jsx';
 import Privacy from '@components/Privacy.astro';
 import { getLang, getLocale } from '@i18n/index';
@@ -39,7 +38,7 @@ const related = [
         <EditBox client:only="react" selectPhoto={copy.selectPhoto} pasteImage={copy.pasteImage} locale={lang} />
     </div>
     {rating && <ToolRating locale={lang} {...rating} />}
-    <nav class="related-tools" aria-label={l.footerToolsTitle || 'ShotEasy'}>
+    <nav class="related-tools" aria-label={l.footerToolsTitle || 'KixTools Photo'}>
         {related.map(item => (
             <a href={getRelativeLocaleUrl(lang, item.href)} data-google-vignette="false">{item.label}</a>
         ))}
@@ -56,7 +55,7 @@ const related = [
     </section>
     <section id="how-to-take-a-screenshot">
         <h2 class="text-xl font-extrabold text-center">{t.how}</h2>
-        <BrowserExtensions locale={lang} heading={t.extension} description={t.capture} />
+        <p class="mx-auto max-w-3xl text-center text-sm text-slate-500">{t.capture}</p>
         <div class="grid grid-cols-1 gap-3 md:grid-cols-2 mb-3">
             <div class="rounded-md bg-green-50/50 p-3">
                 <div class="mb-1 text-center">📸</div>
@@ -89,8 +88,8 @@ const related = [
     </section>
     <Privacy />
     <EmailFeedback locale={lang} />
-    <section class="mx-auto max-w-3xl py-8" aria-labelledby="shoteasy-questions">
-        <h2 id="shoteasy-questions" class="mb-5 text-center text-xl font-extrabold">{copy.faqTitle}</h2>
+    <section class="mx-auto max-w-3xl py-8" aria-labelledby="kixphoto-questions">
+        <h2 id="kixphoto-questions" class="mb-5 text-center text-xl font-extrabold">{copy.faqTitle}</h2>
         <div class="space-y-5">
             {copy.questions.map(([question, answer]) => (
                 <div>
@@ -108,7 +107,7 @@ const related = [
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "@id": `${pageUrl}#app`,
-    "name": 'ShotEasy',
+    "name": 'KixTools Photo',
     "description": copy.intro,
     "url": pageUrl,
     "inLanguage": LANGUAGES_CODE[lang as keyof typeof LANGUAGES_CODE],

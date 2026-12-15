@@ -1,5 +1,5 @@
 export default {
-    title: 'Scan QR Code Online Free — Camera & Image QR Scanner | ShotEasy',
+    title: 'Scan QR Code Online Free — Camera & Image QR Scanner | KixTools Photo',
     description: 'Scan QR codes online for free in your browser. Point your camera at a code or upload a picture of one — local processing, no upload, no sign-up.',
     keywords: 'scan qr code online, qr code scanner online, qr scanner, read qr code from image, scan qr code with camera',
     h1: 'Scan QR Code Online',

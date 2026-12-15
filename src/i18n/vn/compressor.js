@@ -1,5 +1,5 @@
 export default {
-    title: 'Nén ảnh JPG, PNG và WebP hàng loạt online | ShotEasy',
+    title: 'Nén ảnh JPG, PNG và WebP hàng loạt online | KixTools Photo',
     description: 'Giảm dung lượng ảnh ngay trong trình duyệt. Chỉnh chất lượng, so sánh ảnh trước và sau khi nén rồi tải từng ảnh hoặc toàn bộ tệp ZIP.',
     tip: 'Chọn nhiều ảnh để nén cùng lúc trên thiết bị của bạn.',
     online: 'Chọn mức nén cho từng loại ảnh',
@@ -8,8 +8,8 @@ export default {
     why: 'Tại sao bạn muốn nén ảnh?',
     whyCont1: 'Tùy thuộc vào nguồn của một hình ảnh, tệp có thể khá lớn. Ví dụ, một JPG từ một máy ảnh DSLR chuyên nghiệp có thể lên đến hàng chục megabyte. Tùy thuộc vào nhu cầu của bạn, điều này có thể quá lớn. Nén hình ảnh này sẽ rất hữu ích.',
     whyCont2: 'Tương tự, bạn có thể có hình ảnh lớn trên điện thoại của mình. Những hình ảnh này có thể chiếm nhiều dung lượng ổ đĩa cứng và ngăn bạn chụp thêm ảnh. Nén chúng có thể giải phóng thêm bộ nhớ trong, giải quyết vấn đề này.',
-    vsTitle: 'ShotEasy Nén Ảnh vs TinyPNG Nén Ảnh',
-    vsTitle1: 'ShotEasy Nén Ảnh',
+    vsTitle: 'KixTools Photo Nén Ảnh vs TinyPNG Nén Ảnh',
+    vsTitle1: 'KixTools Photo Nén Ảnh',
     vsTitle2: 'TinyPNG Nén Ảnh',
     vsCont1: 'Sử dụng thư viện C++ gốc: libimagequant / libpng / zlib, được biên dịch thành WebAssembly, sử dụng trên web.',
     vsCont2: 'Nén ở cấp độ bộ nhớ thông qua mã hóa gốc.',

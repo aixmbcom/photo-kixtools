@@ -1,5 +1,5 @@
 export default {
-    title: 'Round Photo Corners Online and Export PNG | ShotEasy',
+    title: 'Round Photo Corners Online and Export PNG | KixTools Photo',
     description: 'Round photo corners online and export a transparent PNG. Adjust the corner radius and process images locally in your browser, with no sign-up.',
     keywords: 'round photo corners, rounded image online, rounded corners png, photo corner radius, round picture corners free',
     tip: 'Not uploaded and editing in browser',

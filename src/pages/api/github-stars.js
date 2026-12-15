@@ -11,7 +11,7 @@ let pending;
 async function refresh() {
     try {
         const response = await fetch(endpoint, {
-            headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'ShotEasy' },
+            headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'KixTools Photo' },
             signal: AbortSignal.timeout(3500)
         });
         if (!response.ok) return;

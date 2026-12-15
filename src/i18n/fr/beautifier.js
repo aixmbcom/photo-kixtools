@@ -1,5 +1,5 @@
 export default {
-    title: 'Embellir une capture d\'écran en ligne : fond et cadre | ShotEasy',
+    title: 'Embellir une capture d\'écran en ligne : fond et cadre | KixTools Photo',
     description: 'Embellissez vos captures d\'écran en ligne gratuitement dans le navigateur : arrière-plan dégradé, uni ou photo, cadre MacBook Pro, iPhone, macOS ou Windows, coins arrondis et ombre. Export en PNG, sans envoi sur un serveur.',
     keywords: 'embellir capture d\'écran en ligne, capture d\'écran avec fond, cadre pour capture d\'écran, capture d\'écran avec cadre de navigateur, belle capture d\'écran, screenshot beautifier',
     not: 'Non téléchargé et édité dans le navigateur',
@@ -34,7 +34,7 @@ export default {
         },
         {
             question: 'Un filigrane est-il ajouté à ma capture d\'écran ?',
-            answer: 'Non. ShotEasy n\'ajoute pas son propre filigrane à l\'image exportée.'
+            answer: 'Non. KixTools Photo n\'ajoute pas son propre filigrane à l\'image exportée.'
         }
     ]
 }

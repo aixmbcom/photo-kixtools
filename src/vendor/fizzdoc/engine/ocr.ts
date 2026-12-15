@@ -1,4 +1,4 @@
-// Adapted for the PDF.js and browser stream types used by ShotEasy. See README.md.
+// Adapted for the PDF.js and browser stream types used by KixTools Photo. See README.md.
 // English text recognition via tesseract.js, entirely self-hosted: the worker, wasm core and
 // language data are fetched from our own origin (see vite-plugins/ocr-assets.ts) so nothing leaves
 // the visitor's browser and the page's CSP (script-src 'self', connect-src 'self') is satisfied.

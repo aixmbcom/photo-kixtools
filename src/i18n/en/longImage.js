@@ -1,5 +1,5 @@
 export default {
-    title: 'Long Image Composer - Merge Multiple Images into One | ShotEasy',
+    title: 'Long Image Composer - Merge Multiple Images into One | KixTools Photo',
     description: 'Merge multiple JPG, PNG, and other images vertically into one long image. Adjust width, spacing, and margins, then export locally in your browser.',
     keywords: 'long image composer, merge images online, stitch images online, combine multiple images, PNG to long image, JPG to long image, vertical image stitcher, local image merger',
     tip: 'No upload, stitch images locally in your browser',

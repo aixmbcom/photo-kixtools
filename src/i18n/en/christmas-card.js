@@ -1,5 +1,5 @@
 export default {
-    title: 'Christmas Card Maker Online Free — Add Your Photo, No Upload | ShotEasy',
+    title: 'Christmas Card Maker Online Free — Add Your Photo, No Upload | KixTools Photo',
     description: 'Make a Christmas or New Year card online for free: add your photo, pick a festive design, write your greeting and download a PNG. No upload, no sign-up, no watermark.',
     keywords: 'christmas card maker online free, make christmas card with photo, new year card maker, holiday greeting card maker, christmas card generator no sign up',
     h1: 'Christmas Card Maker',

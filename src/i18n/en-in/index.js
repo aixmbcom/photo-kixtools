@@ -12,7 +12,7 @@ import convert from './convert';
 import viewer from './viewer';
 
 export default {
-    title: 'Free Online Photo Editor, Screenshot & Image Tools | ShotEasy',
+    title: 'Free Online Photo Editor, Screenshot & Image Tools | KixTools Photo',
     description: 'Edit photos, take screenshots, compress images, remove backgrounds and convert JPG, PNG or WebP files in your browser. Free, local-first tools with no sign-up.',
     keywords: 'online photo editor, screenshot tool, image compressor, image converter, background remover, browser photo tools',
     privacy: 'Privacy',

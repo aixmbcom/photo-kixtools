@@ -16,7 +16,7 @@ import qrCode from './qr-code-generator';
 import qrScanner from './qr-scanner';
 
 export default {
-    title: 'Éditeur photo et outil de capture en ligne gratuit | ShotEasy',
+    title: 'Éditeur photo et outil de capture en ligne gratuit | KixTools Photo',
     description:
         "Éditez des photos en ligne gratuitement, redimensionnez et appliquez des filtres à n'importe quelle photo, éditez des photos dans le navigateur, convertissez des images en jpg/png/jpeg/webp, capturez facilement des zones ou des pages entières",
     keywords:
@@ -26,7 +26,7 @@ export default {
     blog: 'Blog',
     localProcessing: {
         title: 'Sans envoi, traitement local',
-        cont1: 'Vos fichiers sont traités localement dans votre navigateur. ShotEasy n’a pas besoin d’envoyer vos images ou vidéos sur un serveur pour ces outils.',
+        cont1: 'Vos fichiers sont traités localement dans votre navigateur. KixTools Photo n’a pas besoin d’envoyer vos images ou vidéos sur un serveur pour ces outils.',
         cont2: 'Utilisez-le pour vos captures d’écran, photos privées, documents, tutoriels, images de produits et notes rapides, avec une meilleure confidentialité.'
     },
     nav,
