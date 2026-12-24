@@ -1,7 +1,10 @@
 // Related reading is specific to the current tool and language.
 export const toolGuides: Record<string, [string, string][]> = {
     '/take-a-screenshot/': [['/blog/how-to-take-a-screenshot-online/', 'How to capture a tab, window or screen']],
-    '/image-compressor/': [['/blog/compress-images-for-faster-websites/', 'How to reduce image sizes for faster websites']],
+    '/image-compressor/': [
+        ['/blog/compress-image-to-100kb-for-upload-forms/', 'How to compress an image to 100 KB for an upload form'],
+        ['/blog/compress-images-for-faster-websites/', 'How to reduce image sizes for faster websites'],
+    ],
     '/ru/image-compressor/': [
         ['/ru/kak-szhat-foto/', 'Как сжать фото'],
         ['/ru/kak-izmenit-razmer-izobrazheniya/', 'Как изменить размер изображения'],
@@ -52,6 +55,7 @@ export const toolGuides: Record<string, [string, string][]> = {
         ['/tools/remove-video-background/', 'Remove video background'],
     ],
     '/background-remover/': [
+        ['/blog/remove-photo-background-online-browser-modnet/', 'How browser background removal works'],
         ['/tools/remove-video-background/', 'Remove video background'],
         ['/tools/remove-gif-background/', 'Remove GIF background'],
         ['/tools/make-background-white/', 'Make background white'],
@@ -62,6 +66,7 @@ export const toolGuides: Record<string, [string, string][]> = {
         ['/tools/split-audio/', 'Split audio'],
     ],
     '/ocr-pdf/': [
+        ['/blog/paddleocr-js-browser-ocr-searchable-pdf/', 'How browser OCR makes scanned PDFs searchable'],
         ['/tools/pdf-to-text/', 'PDF to text'],
         ['/tools/document-scanner/', 'Document scanner'],
     ],
@@ -79,4 +84,8 @@ export const toolGuides: Record<string, [string, string][]> = {
         ['/tools/remove-video-background/', 'Убрать фон с видео'],
         ['/tools/remove-gif-background/', 'Убрать фон с GIF'],
     ],
+    '/viewer/': [['/blog/open-office-files-online-local-browser-viewer/', 'How to open Office files in your browser']],
+    '/video-convert/': [['/blog/make-gifs-from-video-online/', 'How to make a GIF from a video']],
+    '/tools/exif-viewer-remover/': [['/blog/remove-exif-location-data-before-sharing-photos/', 'Remove EXIF location data before sharing photos']],
+    '/tools/passport-photo-maker/': [['/blog/passport-photo-size-35x45-and-2x2-printing-guide/', 'Passport photo sizes: 35 × 45 mm and 2 × 2 inch']],
 };

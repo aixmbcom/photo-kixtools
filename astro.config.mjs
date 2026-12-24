@@ -179,15 +179,33 @@ const sitemapCustomPages = [
 
 // Keep the existing multilingual sitemap and its index available to crawlers.
 // The primary sitemap uses the same filtered URLs in one plain XML response.
-const sitemapUrls = new Set();
+// Blog freshness: keep in sync with src/content/blog frontmatter dates
+// (updatedDate when present, otherwise date). The blog index uses the
+// newest article date.
+const blogLastmod = {
+  '/blog/': '2026-12-24',
+  '/blog/compress-image-to-100kb-for-upload-forms/': '2026-12-24',
+  '/blog/remove-exif-location-data-before-sharing-photos/': '2026-12-24',
+  '/blog/passport-photo-size-35x45-and-2x2-printing-guide/': '2026-12-24',
+  '/blog/paddleocr-js-browser-ocr-searchable-pdf/': '2026-08-11',
+  '/blog/how-online-screenshot-tools-work-screen-capture-api/': '2026-07-01',
+  '/blog/open-office-files-online-local-browser-viewer/': '2026-07-01',
+  '/blog/remove-photo-background-online-browser-modnet/': '2026-07-01',
+  '/blog/compress-images-for-faster-websites/': '2026-06-30',
+  '/blog/how-to-take-a-screenshot-online/': '2026-06-30',
+  '/blog/make-gifs-from-video-online/': '2026-06-30'
+};
+const sitemapUrls = new Map();
 const directSitemap = {
   name: 'kixphoto-direct-sitemap',
   hooks: {
     'astro:build:start': () => { sitemapUrls.clear(); },
     'astro:build:done': async ({ dir }) => {
-      const rows = Array.from(sitemapUrls, url => {
+      const rows = Array.from(sitemapUrls, ([url, lastmod]) => {
         const loc = url.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
-        return `  <url><loc>${loc}</loc></url>`;
+        return lastmod
+          ? `  <url><loc>${loc}</loc><lastmod>${lastmod}</lastmod></url>`
+          : `  <url><loc>${loc}</loc></url>`;
       });
       const xml = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -219,8 +237,10 @@ export default defineConfig({
     // English-only documents have one canonical URL and no translations.
     filter: page => !/^\/[^/]+\/(privacy-policy|terms-of-service)\/$/.test(new URL(page).pathname),
     serialize: item => {
-      sitemapUrls.add(item.url);
-      return /\/(privacy-policy|terms-of-service)\/$/.test(item.url) ? { ...item, links: [] } : item;
+      const lastmod = blogLastmod[new URL(item.url).pathname];
+      sitemapUrls.set(item.url, lastmod);
+      const withLastmod = lastmod ? { ...item, lastmod } : item;
+      return /\/(privacy-policy|terms-of-service)\/$/.test(item.url) ? { ...withLastmod, links: [] } : withLastmod;
     },
     i18n: {
       defaultLocale: "en",

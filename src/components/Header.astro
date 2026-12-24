@@ -81,6 +81,9 @@ const activeGroup = navGroups.find(group => group.items.some(tool => tool.active
                 <a class="library-link" href={getRelativeLocaleUrl(lang, '/tools')} data-google-vignette="false">
                     {library.title}<span aria-hidden="true">→</span>
                 </a>
+                <a class="library-link" href="/blog/" hreflang="en" data-google-vignette="false">
+                    {l.blog || 'Blog'}<span aria-hidden="true">→</span>
+                </a>
                 {navGroups.map(group => (
                     <section aria-labelledby={'heading-' + group.id}>
                         <h2>
