@@ -80,9 +80,6 @@ type FaqItem = { question: string; answer: string };
         </section>
     )}
     <Privacy />
-    <section class="text-center text-xs text-slate-400 [&_a]:underline">
-        Video conversion powered by <a href="https://github.com/ffmpegwasm/ffmpeg.wasm" target="_blank" rel="noopener noreferrer">ffmpeg.wasm</a>. Interaction model adapted from <a href="https://github.com/tejaswigowda/ffmpeg-webCLI" target="_blank" rel="noopener noreferrer">ffmpeg-webCLI</a>.
-    </section>
 </div>
 {t.faqs && (
     <script type="application/ld+json" set:html={JSON.stringify({
