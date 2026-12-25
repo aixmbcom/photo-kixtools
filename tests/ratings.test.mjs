@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { registerHooks } from 'node:module';
 import { CONFIG } from '../src/lib/config.js';
-import { emailFeedback } from '../src/i18n/emailFeedback.js';
 import { ratingKey, ratingStats, ratingMarkup, validVote } from '../src/lib/ratings.js';
 import { recordVote } from '../src/lib/ratingStore.js';
 import { workspaces, workspaceLocales, toolUrl } from '../src/lib/toolRegistry.js';
@@ -13,8 +12,6 @@ test('ratings are scoped to each app, never to a translation or unknown path', (
     for (const locale of CONFIG.locals) {
         assert.equal(ratingKey(getRelativeLocaleUrl(locale)), 'home');
         assert.equal(ratingKey(getRelativeLocaleUrl(locale, 'image-compressor')), 'image-compressor');
-        assert.equal(emailFeedback[locale].length, 2);
-        assert.match(emailFeedback[locale][0], /\{count\}/);
     }
     for (const { slug } of workspaces) {
         for (const locale of workspaceLocales) assert.equal(ratingKey(toolUrl(slug, locale)), 'tools/' + slug);
@@ -126,7 +123,7 @@ test('opt-in API uses a private store, keeps votes isolated and reports the same
 
 const base = process.env.GEO_BASE_URL;
 const local = base && ['127.0.0.1', 'localhost'].includes(new URL(base).hostname);
-test('default build separates the visible estimate from application schema and disables submission', { skip: !local }, async () => {
+test('default build has no email estimate or rating schema and disables submission', { skip: !local }, async () => {
     const result = await fetch(new URL('/api/ratings', base), {
         method: 'POST', redirect: 'manual', body: '{}', headers: { 'content-type': 'application/json' }
     });
@@ -136,7 +133,7 @@ test('default build separates the visible estimate from application schema and d
         '/audio-tools/', '/camera-effects/', '/ocr-pdf/', '/viewer/'];
     for (const path of paths) {
         const html = await (await fetch(new URL(path, base))).text();
-        assert.equal(html.includes('id="email-feedback-title"'), ratingKey(path) === 'home', path);
+        assert.ok(!html.includes('id="email-feedback-title"'), path);
         assert.doesNotMatch(html, /data-tool-rating=|data-rating-prompt=|"aggregateRating"|"ratingCount"|"review":/, path);
         const apps = Array.from(html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs),
             ([, body]) => JSON.parse(body)).flatMap(schema => schema['@graph'] ?? [schema])
