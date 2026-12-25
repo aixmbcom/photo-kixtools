@@ -2,7 +2,6 @@
 import { CONFIG, LANGUAGES_CODE } from '@lib/config';
 import { SITE_IDENTITY, serializeJsonLd } from '@lib/siteIdentity';
 import { ratingFor } from '@lib/ratingStore';
-import { ratingMarkup } from '@lib/ratings';
 import ToolRating from './ToolRating.astro';
 
 interface Props {
@@ -44,7 +43,6 @@ const graph = [
         operatingSystem: 'Any',
         browserRequirements,
         isAccessibleForFree: true,
-        ...ratingMarkup(rating?.stats),
         keywords,
         featureList,
         provider: {

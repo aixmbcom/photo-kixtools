@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { registerHooks } from 'node:module';
 import { CONFIG } from '../src/lib/config.js';
-import { ratingKey, ratingStats, ratingMarkup, validVote } from '../src/lib/ratings.js';
+import { ratingKey, ratingStats, validVote } from '../src/lib/ratings.js';
 import { recordVote } from '../src/lib/ratingStore.js';
 import { workspaces, workspaceLocales, toolUrl } from '../src/lib/toolRegistry.js';
 import { getRelativeLocaleUrl, convertModeLocales } from '../src/lib/localePaths.js';
@@ -26,16 +26,13 @@ test('ratings are scoped to each app, never to a translation or unknown path', (
     }
 });
 
-test('schema and visible stats share exact vote totals, never email estimates', () => {
+test('visible stats use exact vote totals, never email estimates', () => {
     for (const input of [null, {}, { count: 0, sum: 0 }, { count: 3, sum: 16 }, { count: 3, sum: 2 },
         { count: 1.5, sum: 5 }, { ratingValue: 4.8, ratingCount: '2000+' }]) {
-        assert.deepEqual(ratingMarkup(ratingStats(input)), {});
+        assert.equal(ratingStats(input), null);
     }
     const stats = ratingStats({ count: 3, sum: 13 });
     assert.deepEqual(stats, { ratingCount: 3, ratingValue: 4.3 });
-    assert.deepEqual(ratingMarkup(stats), {
-        aggregateRating: { '@type': 'AggregateRating', ...stats, bestRating: 5, worstRating: 1 }
-    });
 });
 
 test('server rejects invalid votes and extra fields including filenames', () => {

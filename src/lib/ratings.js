@@ -37,9 +37,3 @@ export function ratingStats(totals) {
         ratingValue: Math.round(totals.sum * 10 / totals.count) / 10
     };
 }
-
-export function ratingMarkup(stats) {
-    return stats ? {
-        aggregateRating: { '@type': 'AggregateRating', ...stats, bestRating: 5, worstRating: 1 }
-    } : {};
-}

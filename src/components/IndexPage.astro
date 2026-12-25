@@ -7,7 +7,6 @@ import { CONFIG, LANGUAGES_CODE } from '@lib/config';
 import { homepageCopy } from '@lib/homepageCopy';
 import { SITE_IDENTITY, serializeJsonLd } from '@lib/siteIdentity';
 import { ratingFor } from '@lib/ratingStore';
-import { ratingMarkup } from '@lib/ratings';
 import ToolRating from './ToolRating.astro';
 import { libraryCopy, getCatalog } from '@lib/toolCatalog';
 const { locale } = Astro.params;
@@ -116,7 +115,6 @@ const related = [
     "url": pageUrl,
     "inLanguage": LANGUAGES_CODE[lang as keyof typeof LANGUAGES_CODE],
     "isAccessibleForFree": true,
-    ...ratingMarkup(rating?.stats),
     "isPartOf": { "@id": SITE_IDENTITY.websiteId },
     "provider": { "@id": SITE_IDENTITY.projectId },
     "maintainer": { "@id": SITE_IDENTITY.maintainerId },
