@@ -12,7 +12,9 @@ const blog = defineCollection({
         coverAlt: z.string().optional(),
         author: z.string().default('KixTools Photo'),
         tags: z.array(z.string()).default([]),
-        draft: z.boolean().default(false)
+        draft: z.boolean().default(false),
+        locale: z.enum(['en', 'zh-CN']).default('en'),
+        urlSlug: z.string().optional()
     })
 });
 

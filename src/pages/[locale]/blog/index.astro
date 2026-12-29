@@ -1,3 +1,69 @@
 ---
-return Astro.redirect(`/blog/${Astro.url.search}`, 301);
+import Layout from '@layouts/Layout.astro';
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+import { getCollection } from 'astro:content';
+import { CONFIG } from '@lib/config';
+
+// Only zh-CN has its own blog articles. Every other locale goes back to
+// that locale's homepage instead of being served the English blog under
+// its own language prefix.
+const { locale } = Astro.params;
+if (!CONFIG.locals.includes(locale as string)) {
+    return new Response('Not Found', { status: 404 });
+}
+if (locale !== 'zh-CN') {
+    return Astro.redirect(locale === 'en' ? '/' : `/${locale}/`, 302);
+}
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft && data.locale === 'zh-CN'))
+    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const formatDate = (date: Date) => new Intl.DateTimeFormat('zh-CN', {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric'
+}).format(date);
 ---
+
+<Layout title='KixTools Photo 博客 - 截图与图片工具指南' description="KixTools Photo截图、图片编辑、压缩和浏览器工具的使用指南、更新与实用经验。" languageAlternates={[
+        { href: 'https://photo.kixtools.com/blog/', hrefLang: 'en-US' },
+        { href: 'https://photo.kixtools.com/zh-CN/blog/', hrefLang: 'zh-CN' },
+        { href: 'https://photo.kixtools.com/blog/', hrefLang: 'x-default' }
+    ]}>
+    <main class="relative overflow-hidden min-h-screen flex flex-col">
+        <div class="z-0 absolute w-80 h-60 bg-blue-600 blur-[80px] opacity-30 -top-20 -right-20"></div>
+        <div class="z-0 absolute w-80 h-60 bg-blue-400 blur-[80px] opacity-30 top-40 left-40"></div>
+        <div class="z-0 absolute w-80 h-60 bg-purple-400 blur-[80px] opacity-30 top-40 right-40"></div>
+        <Header />
+        <div class="container py-8 relative z-10 flex-1">
+            <h1 class="text-3xl text-center font-extrabold">KixTools Photo 博客</h1>
+            <p class="mx-auto mt-2 max-w-2xl text-center text-sm leading-6 text-slate-600">截图、图片编辑、压缩、格式转换和浏览器工具的实用指南。</p>
+            {posts.length ?
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 p-2 pt-8">
+                    {posts.map(post =>(
+                        <div class="overflow-hidden flex flex-col gap-2">
+                            <a href={`/zh-CN/blog/${post.data.urlSlug || post.id}/`} class="block w-full rounded-md shadow-md overflow-hidden aspect-[11/7] bg-slate-50" title={post.data.title}>
+                                <img src={post.data.cover || '/og-image.png'} alt={post.data.coverAlt || post.data.title} class="h-full w-full float-left object-cover transition-all hover:scale-110" />
+                            </a>
+                            <div class="flex justify-between items-center text-xs text-slate-400 pt-1">
+                                <span>{post.data.author}</span>
+                                <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+                            </div>
+                            <a href={`/zh-CN/blog/${post.data.urlSlug || post.id}/`} class="text-xl font-semibold leading-7 hover:underline" title={post.data.title}>{post.data.title}</a>
+                            <p class="text-sm leading-6 text-slate-500">{post.data.description}</p>
+                            {post.data.tags.length > 0 && (
+                                <div class="mt-1 flex flex-wrap gap-1.5">
+                                    {post.data.tags.map(tag => <span class="rounded bg-slate-100 px-2 py-1 text-xs text-slate-500">{tag}</span>)}
+                                </div>
+                            )}
+                        </div>
+                        )
+                    )}
+                </div>:
+                <div class="text-2xl text-slate-400 text-center font-thin p-10">暂无文章</div>
+            }
+        </div>
+        <Footer />
+    </main>
+</Layout>

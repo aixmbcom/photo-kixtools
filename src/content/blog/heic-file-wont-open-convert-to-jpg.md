@@ -5,6 +5,8 @@ date: 2026-12-29
 cover: "/blog/heic-file-wont-open-convert-to-jpg.svg"
 coverAlt: "An iPhone HEIC photo being converted into a JPG file that opens anywhere"
 tags: ["heic to jpg", "heic file won't open", "iphone photos", "convert heic"]
+locale: "en"
+urlSlug: "heic-file-wont-open-convert-to-jpg"
 ---
 
 You copy photos from an iPhone to a Windows PC and half of them are grey boxes. Double-click one and Photos says it cannot open the file, or an upload form rejects it with "only JPG and PNG allowed". The photo is not damaged. It is a HEIC file, and the thing you are opening it with simply does not speak that format yet.

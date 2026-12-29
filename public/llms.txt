@@ -172,6 +172,7 @@ KixTools Photo has pages in English, Brazilian Portuguese, Spanish, French, Germ
 
 - [Blog and technical guides](https://photo.kixtools.com/blog/)
 - [HEIC File Won't Open? Convert iPhone Photos to JPG](https://photo.kixtools.com/blog/heic-file-wont-open-convert-to-jpg/)
+- [HEIC打不开怎么办？把iPhone照片转成JPG](https://photo.kixtools.com/zh-CN/blog/heic-file-wont-open-convert-to-jpg/)
 - [How to Compress an Image to 100 KB for an Upload Form](https://photo.kixtools.com/blog/compress-image-to-100kb-for-upload-forms/)
 - [Remove EXIF Location Data Before Sharing Photos](https://photo.kixtools.com/blog/remove-exif-location-data-before-sharing-photos/)
 - [Passport Photo Size Guide: 35 × 45 mm, 2 × 2 Inch and Print Sheets](https://photo.kixtools.com/blog/passport-photo-size-35x45-and-2x2-printing-guide/)

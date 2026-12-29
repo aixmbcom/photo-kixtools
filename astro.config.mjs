@@ -150,6 +150,8 @@ const toAbsoluteUrl = (path) => new URL(path, CONFIG.website).toString();
 const toLocalizedPath = (locale, page) => page ? `/${locale}/${page}/` : `/${locale}/`;
 const sitemapCustomPages = [
   toAbsoluteUrl('/tools/'),
+  toAbsoluteUrl('/zh-CN/blog/'),
+  toAbsoluteUrl('/zh-CN/blog/heic-file-wont-open-convert-to-jpg/'),
   ...workspaceLocales.flatMap(locale => workspaces.map(({ slug }) =>
     toAbsoluteUrl(locale === 'en' ? '/tools/' + slug + '/' : toLocalizedPath(locale, 'tools/' + slug)))),
   ...CONFIG.locals
@@ -185,6 +187,8 @@ const sitemapCustomPages = [
 const blogLastmod = {
   '/blog/': '2026-12-29',
   '/blog/heic-file-wont-open-convert-to-jpg/': '2026-12-29',
+  '/zh-CN/blog/': '2026-12-29',
+  '/zh-CN/blog/heic-file-wont-open-convert-to-jpg/': '2026-12-29',
   '/blog/compress-image-to-100kb-for-upload-forms/': '2026-12-24',
   '/blog/remove-exif-location-data-before-sharing-photos/': '2026-12-24',
   '/blog/passport-photo-size-35x45-and-2x2-printing-guide/': '2026-12-24',

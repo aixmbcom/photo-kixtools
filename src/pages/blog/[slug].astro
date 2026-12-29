@@ -11,22 +11,37 @@ export const prerender = true;
 interface Props {
     post: CollectionEntry<'blog'>;
     relatedPosts: CollectionEntry<'blog'>[];
+    hasZhTranslation: boolean;
 }
 
 export async function getStaticPaths() {
-    const posts = (await getCollection('blog', ({ data }) => !data.draft))
+    const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+    const posts = allPosts
+        .filter(post => post.data.locale === 'en')
         .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+    const zhSlugs = new Set(allPosts
+        .filter(post => post.data.locale === 'zh-CN')
+        .map(post => post.data.urlSlug || post.id));
 
     return posts.map((post, index) => ({
-        params: { slug: post.id },
+        params: { slug: post.data.urlSlug || post.id },
         props: {
             post,
-            relatedPosts: posts.filter((_, relatedIndex) => relatedIndex !== index).slice(0, 5)
+            relatedPosts: posts.filter((_, relatedIndex) => relatedIndex !== index).slice(0, 5),
+            hasZhTranslation: zhSlugs.has(post.data.urlSlug || post.id)
         }
     }));
 }
 
-const { post, relatedPosts } = Astro.props;
+const { post, relatedPosts, hasZhTranslation } = Astro.props;
+const slug = post.data.urlSlug || post.id;
+const languageAlternates = [
+    { href: `https://photo.kixtools.com/blog/${slug}/`, hrefLang: 'en-US' },
+    ...(hasZhTranslation
+        ? [{ href: `https://photo.kixtools.com/zh-CN/blog/${slug}/`, hrefLang: 'zh-CN' }]
+        : []),
+    { href: `https://photo.kixtools.com/blog/${slug}/`, hrefLang: 'x-default' }
+];
 const { Content } = await render(post);
 const publishedDate = post.data.date;
 const modifiedDate = post.data.updatedDate || post.data.date;
@@ -39,7 +54,7 @@ const cover = post.data.cover || '/og-image.png';
 const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
 ---
 
-<Layout title={post.data.title} description={post.data.description} image={cover} languageAlternates={false}>
+<Layout title={post.data.title} description={post.data.description} image={cover} languageAlternates={languageAlternates}>
     <main class="relative overflow-hidden min-h-screen flex flex-col">
         <div class="z-0 absolute w-80 h-60 bg-blue-600 blur-[80px] opacity-30 -top-20 -right-20"></div>
         <div class="z-0 absolute w-80 h-60 bg-blue-400 blur-[80px] opacity-30 top-40 left-40"></div>
@@ -73,7 +88,7 @@ const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
                             <h2 class="mb-4 text-xl font-semibold">Related posts</h2>
                             {relatedPosts.map(item =>(
                                 <div class="pb-3">
-                                    <a href={`/blog/${item.id}/`} class="text-sm truncate block hover:underline">{item.data.title}</a>
+                                    <a href={`/blog/${item.data.urlSlug || item.id}/`} class="text-sm truncate block hover:underline">{item.data.title}</a>
                                     <time datetime={item.data.date.toISOString()} class="text-xs text-slate-400">{formatDate(item.data.date)}</time>
                                 </div>
                             ))}
@@ -82,7 +97,7 @@ const pageUrl = new URL(Astro.url.pathname, CONFIG.website).toString();
                 </div>
             </section>
         </div>
-        <Footer showLanguageSwitcher={false} />
+        <Footer />
     </main>
 <script type="application/ld+json" set:html={serializeJsonLd({
     "@context": "https://schema.org",

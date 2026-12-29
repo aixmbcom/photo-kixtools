@@ -49,6 +49,8 @@ test('the content-loader migration preserves all published blog URLs and rendere
     for (const article of articles) {
         const source = await textAt(`src/content/blog/${article}`);
         if (/^draft:\s*true\s*$/m.test(source)) continue;
+        // Non-English posts render under /<locale>/blog/, not /blog/<id>/.
+        if (/^locale:\s*"(?!en")/m.test(source)) continue;
         const id = article.slice(0, -3);
         const html = await textAt(`.vercel/output/static/blog/${id}/index.html`);
         assert.equal((html.match(/<h1\b/g) || []).length, 1, id);
@@ -75,6 +77,7 @@ test('the SSR blog index still links to every published article', { skip: !baseU
         if (!article.endsWith('.md')) continue;
         const source = await textAt(`src/content/blog/${article}`);
         if (/^draft:\s*true\s*$/m.test(source)) continue;
+        if (/^locale:\s*"(?!en")/m.test(source)) continue;
         assert.ok(html.includes(`/blog/${article.slice(0, -3)}/`), article);
     }
 });

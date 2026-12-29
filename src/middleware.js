@@ -2,18 +2,14 @@ import { defineMiddleware } from 'astro:middleware';
 import { CONFIG } from './lib/config.js';
 import { getLocaleRedirect, isUnknownLocalePath } from './lib/localeGuard.js';
 
-const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const localizedBlogPattern = new RegExp(`^/(${CONFIG.locals.map(escapeRegExp).join('|')})/blog(?=$|/)`, 'i');
 
 export const onRequest = defineMiddleware(async (context, next) => {
     const url = new URL(context.request.url);
     // Exactly one leading slash also prevents protocol-relative redirects.
     const redirectToPath = () => context.redirect(`/${url.pathname.replace(/^\/+/, '')}${url.search}`, 301);
-    const localizedBlogMatch = url.pathname.match(localizedBlogPattern);
-    if (localizedBlogMatch) {
-        url.pathname = url.pathname.slice(localizedBlogMatch[1].length + 1) || '/blog';
-        return redirectToPath();
-    }
+    // Localized blog paths are handled by src/pages/[locale]/blog/: zh-CN
+    // renders its own articles, locales without a translation redirect to
+    // that locale's homepage instead of serving the English article.
     // Noncanonical URL spellings get a single 301 to the canonical address
     // (/en -> /, /zh-cn/ -> /zh-CN/, /SITEMAP.XML -> /sitemap.xml).
     // Paths starting with // are left to the trailing-slash rule below,

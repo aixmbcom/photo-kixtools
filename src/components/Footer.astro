@@ -117,7 +117,7 @@ const langUrls = getPageLocales(Astro.url.pathname).map(item => {
                 <a href="/contact/" hreflang="en">{copy.contact}</a>
                 <a href="/privacy-policy/" hreflang="en">{l.privacy}</a>
                 <a href="/terms-of-service/" hreflang="en">{l.terms}</a>
-                <a href="/blog/">{l.blog}</a>
+                <a href={lang === 'zh-CN' ? '/zh-CN/blog/' : '/blog/'} hreflang={lang === 'zh-CN' ? 'zh-CN' : 'en'}>{l.blog}</a>
             </nav>
             <div class="social">
                 <a href={SITE_IDENTITY.socialProfile} target="_blank" rel="noopener" aria-label="AI星码">AI星码</a>
