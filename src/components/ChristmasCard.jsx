@@ -1146,6 +1146,7 @@ export default function ChristmasCard({ ui }) {
                     </div>
                     <input
                         ref={fileRef}
+                        aria-label={ui.addPhoto}
                         type="file"
                         accept="image/*"
                         multiple

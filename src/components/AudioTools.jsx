@@ -148,7 +148,7 @@ export default function AudioTools({ copy = {} }) {
             <span className="mt-3 font-bold text-slate-800">{t.upload}</span>
             <span className="mt-1 text-sm text-slate-500">{t.uploadHint}</span>
           </button>
-          <input ref={fileInputRef} className="hidden" type="file" accept="audio/*,video/*,.mp3,.wav,.flac,.ogg,.aac,.m4a,.opus,.wma,.aiff,.aif,.mp4,.mov,.webm,.mkv,.avi" onChange={(event) => onFile(event.target.files?.[0])} />
+          <input aria-label={t.upload} ref={fileInputRef} className="hidden" type="file" accept="audio/*,video/*,.mp3,.wav,.flac,.ogg,.aac,.m4a,.opus,.wma,.aiff,.aif,.mp4,.mov,.webm,.mkv,.avi" onChange={(event) => onFile(event.target.files?.[0])} />
           {file && (
             <div className="mt-4 space-y-3 rounded-lg border border-slate-100 bg-slate-50 p-4">
               <div className="grid grid-cols-3 gap-2 text-xs text-slate-500"><span>{t.file}: <b className="block truncate text-slate-700">{file.name}</b></span><span>{t.size}: <b className="block text-slate-700">{formatBytes(file.size)}</b></span><span>{t.duration}: <b className="block text-slate-700">{formatTime(duration)}</b></span></div>

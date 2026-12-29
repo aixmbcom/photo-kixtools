@@ -543,9 +543,9 @@ export default function CelebrationCard({ ui, kind }) {
                         <div key={key}>
                             <label className="text-sm font-semibold text-slate-700">{(t.labels || {})[key] || key}</label>
                             {key === 'message' ? (
-                                <textarea rows={2} value={fields[key] || ''} onChange={(e) => setFields((p) => ({ ...p, [key]: e.target.value }))} className={inputCls} />
+                                <textarea aria-label={(t.labels || {})[key] || key} rows={2} value={fields[key] || ''} onChange={(e) => setFields((p) => ({ ...p, [key]: e.target.value }))} className={inputCls} />
                             ) : (
-                                <input value={fields[key] || ''} onChange={(e) => setFields((p) => ({ ...p, [key]: e.target.value }))} className={inputCls} />
+                                <input aria-label={(t.labels || {})[key] || key} value={fields[key] || ''} onChange={(e) => setFields((p) => ({ ...p, [key]: e.target.value }))} className={inputCls} />
                             )}
                         </div>
                     ))}

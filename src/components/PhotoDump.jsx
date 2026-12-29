@@ -388,15 +388,15 @@ export default function PhotoDump({ ui }) {
                     )}
                     <div>
                         <label className="text-sm font-semibold text-slate-700">{t.titleLabel}</label>
-                        <input value={title} onChange={(e) => setTitle(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
+                        <input aria-label={t.titleLabel} value={title} onChange={(e) => setTitle(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
                     </div>
                     <div>
                         <label className="text-sm font-semibold text-slate-700">{t.subtitleLabel}</label>
-                        <input value={subtitle} onChange={(e) => setSubtitle(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
+                        <input aria-label={t.subtitleLabel} value={subtitle} onChange={(e) => setSubtitle(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
                     </div>
                     <div>
                         <label className="text-sm font-semibold text-slate-700">{t.captionLabel}</label>
-                        <input value={caption} onChange={(e) => setCaption(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
+                        <input aria-label={t.captionLabel} value={caption} onChange={(e) => setCaption(e.target.value)} className="mt-1 w-full rounded-md border border-slate-200 px-3 py-2" />
                     </div>
                     <div>
                         <span className="text-sm font-semibold text-slate-700">{t.layoutLabel}</span>

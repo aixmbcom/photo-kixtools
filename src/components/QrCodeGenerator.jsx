@@ -124,6 +124,7 @@ export default function QrCodeGenerator({ ui }) {
                 <div>
                     <label className="block text-sm font-semibold mb-1">{ui.inputLabel}</label>
                     <Input.TextArea
+                        aria-label={ui.inputLabel}
                         value={text}
                         onChange={(event) => setText(event.target.value)}
                         placeholder={ui.inputPlaceholder}
@@ -139,15 +140,15 @@ export default function QrCodeGenerator({ ui }) {
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                     <div>
                         <label className="block text-sm font-semibold mb-1">{ui.errorCorrection}</label>
-                        <Select className="w-full" value={ecLevel} onChange={setEcLevel} options={EC_OPTIONS} />
+                        <Select aria-label={ui.errorCorrection} className="w-full" value={ecLevel} onChange={setEcLevel} options={EC_OPTIONS} />
                     </div>
                     <div>
                         <label className="block text-sm font-semibold mb-1">{ui.size}</label>
-                        <Select className="w-full" value={size} onChange={setSize} options={SIZE_OPTIONS.map((value) => ({ value, label: String(value) }))} />
+                        <Select aria-label={ui.size} className="w-full" value={size} onChange={setSize} options={SIZE_OPTIONS.map((value) => ({ value, label: String(value) }))} />
                     </div>
                     <div>
                         <label className="block text-sm font-semibold mb-1">{ui.margin}</label>
-                        <Select className="w-full" value={margin} onChange={setMargin} options={MARGIN_OPTIONS.map((value) => ({ value, label: String(value) }))} />
+                        <Select aria-label={ui.margin} className="w-full" value={margin} onChange={setMargin} options={MARGIN_OPTIONS.map((value) => ({ value, label: String(value) }))} />
                     </div>
                     <div>
                         <label className="block text-sm font-semibold mb-1">{ui.foreground}</label>

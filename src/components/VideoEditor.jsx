@@ -477,6 +477,7 @@ export default function VideoEditor({ copy }) {
                     >
                         <input
                             ref={fileInputRef}
+                            aria-label={t.upload}
                             className="hidden"
                             type="file"
                             multiple
@@ -729,7 +730,7 @@ export default function VideoEditor({ copy }) {
                         <input
                             type="text"
                             value={timeline.title.text}
-                            placeholder={t.titlePlaceholder}
+                            aria-label={t.title} placeholder={t.titlePlaceholder}
                             onChange={(event) => setTimeline((value) => ({ ...value, title: { ...value.title, text: event.target.value } }))}
                             className="w-full rounded-md border border-slate-200 px-2 py-1.5 text-sm text-slate-700"
                         />
@@ -770,7 +771,7 @@ export default function VideoEditor({ copy }) {
                                     <input
                                         type="text"
                                         value={layer.text}
-                                        placeholder={t.textLayerPlaceholder}
+                                        aria-label={t.textLayers} placeholder={t.textLayerPlaceholder}
                                         onChange={(event) => updateTextLayer(layer.id, { text: event.target.value })}
                                         className="min-w-0 flex-1 rounded-md border border-slate-200 px-2 py-1.5 text-sm text-slate-700"
                                     />
@@ -842,6 +843,7 @@ export default function VideoEditor({ copy }) {
                         <h2 className="text-xs font-bold text-slate-700">{t.music}</h2>
                         <input
                             ref={musicInputRef}
+                            aria-label={t.music}
                             className="hidden"
                             type="file"
                             accept="audio/*,.mp3,.wav,.flac,.ogg,.aac,.m4a"

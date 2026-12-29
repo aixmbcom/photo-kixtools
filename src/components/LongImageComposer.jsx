@@ -415,6 +415,7 @@ const LongImageComposer = ({ locale = 'en' }) => {
             {contextHolder}
             <input
                 ref={fileInputRef}
+                aria-label={t.chooseImages}
                 className="hidden"
                 type="file"
                 accept={accept}
@@ -426,6 +427,7 @@ const LongImageComposer = ({ locale = 'en' }) => {
             />
             <input
                 ref={folderInputRef}
+                aria-label={t.addFolder}
                 className="hidden"
                 type="file"
                 accept={accept}

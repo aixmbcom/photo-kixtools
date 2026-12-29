@@ -933,7 +933,7 @@ export default function VideoConvert({ copy = {} }) {
                             onFile(event.dataTransfer.files?.[0]);
                         }}
                     >
-                        <input ref={fileInputRef} className="hidden" type="file" accept="video/*,audio/*,.mkv,.mov,.avi,.webm,.mp4,.mp3,.wav,.flac,.ogg,.aac,.m4a,.wma,.aiff,.aif" onChange={(event) => onFile(event.target.files?.[0])} />
+                        <input aria-label={t.upload} ref={fileInputRef} className="hidden" type="file" accept="video/*,audio/*,.mkv,.mov,.avi,.webm,.mp4,.mp3,.wav,.flac,.ogg,.aac,.m4a,.wma,.aiff,.aif" onChange={(event) => onFile(event.target.files?.[0])} />
                         {file ? (
                             <div className="space-y-3">
                                 <div className="flex items-center justify-between gap-3">

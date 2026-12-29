@@ -11,6 +11,7 @@ export function UploadDragger({ accept, desc, kind = 'image', rootClassName = ''
             accept={accept || supportImg.join(',')}
             name="file"
             showUploadList={false}
+            aria-label={copy[kind] || copy.file}
             {...props}
             rootClassName={'file-drop ' + rootClassName}
         >

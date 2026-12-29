@@ -151,7 +151,7 @@ export default function App({ selectPhoto, pasteImage, locale }) {
                     </svg>
                     {selectPhoto}
                 </button>
-                <input ref={fileInput} type="file" id="file" hidden accept="image/jpeg,image/webp,image/png,image/gif,image/bmp,image/heic,image/heif" onChange={onSelectChange} />
+                <input aria-label={selectPhoto} ref={fileInput} type="file" id="file" hidden accept="image/jpeg,image/webp,image/png,image/gif,image/bmp,image/heic,image/heif" onChange={onSelectChange} />
                 <span className="text-sm text-slate-600">{pasteImage}</span>
                 {copyStatus && <span role="status" className="text-sm font-medium text-blue-700">{copyStatus}</span>}
             </div>

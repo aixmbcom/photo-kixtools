@@ -118,12 +118,12 @@ export default function SvgToMp4({ ui }) {
                 <button type="button" className="mb-2"><UploadAction /></button>
                 <div className="font-semibold text-slate-700">{ui.dropTitle}</div>
                 <div className="text-xs text-slate-500">{ui.dropDesc}</div>
-                <input ref={fileRef} type="file" accept=".svg,image/svg+xml" className="hidden"
+                <input aria-label={ui.dropTitle} ref={fileRef} type="file" accept=".svg,image/svg+xml" className="hidden"
                     onChange={(e) => onFile(e.target.files?.[0])} />
             </div>
             <textarea
                 className={`${input} mt-3 h-28 font-mono text-xs`}
-                placeholder={ui.pastePlaceholder}
+                aria-label={ui.pastePlaceholder} placeholder={ui.pastePlaceholder}
                 value={svgText}
                 onChange={(e) => { setSvgText(e.target.value); setResult(null); }}
             />
@@ -139,27 +139,27 @@ export default function SvgToMp4({ ui }) {
             )}
             <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
                 <div><label className={label}>{ui.format}</label>
-                    <select className={input} value={format} onChange={(e) => setFormat(e.target.value)}>
+                    <select aria-label={ui.format} className={input} value={format} onChange={(e) => setFormat(e.target.value)}>
                         <option value="mp4">MP4</option><option value="gif">GIF</option><option value="webm">WebM</option>
                     </select></div>
                 <div><label className={label}>{ui.duration}</label>
-                    <input className={input} type="number" min="0.5" max="10" step="0.5" value={duration}
+                    <input aria-label={ui.duration} className={input} type="number" min="0.5" max="10" step="0.5" value={duration}
                         onChange={(e) => setDuration(Math.min(10, Math.max(0.5, Number(e.target.value) || 3)))} /></div>
                 <div><label className={label}>{ui.fps}</label>
-                    <select className={input} value={fps} onChange={(e) => setFps(Number(e.target.value))}>
+                    <select aria-label={ui.fps} className={input} value={fps} onChange={(e) => setFps(Number(e.target.value))}>
                         {[12, 15, 24, 30].map((v) => <option key={v} value={v}>{v} fps</option>)}
                     </select></div>
                 <div><label className={label}>{ui.width}</label>
-                    <input className={input} type="number" min="16" max="1920" step="10" value={width}
+                    <input aria-label={ui.width} className={input} type="number" min="16" max="1920" step="10" value={width}
                         onChange={(e) => setWidth(Number(e.target.value) || 720)} /></div>
                 <div><label className={label}>{ui.background}</label>
-                    <select className={input} value={background} onChange={(e) => setBackground(e.target.value)}>
+                    <select aria-label={ui.background} className={input} value={background} onChange={(e) => setBackground(e.target.value)}>
                         <option value="transparent">{ui.bgTransparent}</option>
                         <option value="color">{ui.bgColor}</option>
                     </select></div>
                 {background === 'color' && (
                     <div><label className={label}>{ui.bgColor}</label>
-                        <input className={`${input} h-[38px] p-1`} type="color" value={bgColor}
+                        <input aria-label={ui.bgColor} className={`${input} h-[38px] p-1`} type="color" value={bgColor}
                             onChange={(e) => setBgColor(e.target.value)} /></div>
                 )}
             </div>

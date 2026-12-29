@@ -288,7 +288,7 @@ export default function CameraEffects({ lang = 'en' }) {
           {bgKind === 'image' && <div className="mt-3">
             <button onClick={() => fileRef.current?.click()} className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 hover:bg-slate-50"><Icon name="Image" size={14} />{t.uploadBg}</button>
             {bgImageName && <p className="mt-2 truncate text-[11px] text-slate-400">{bgImageName}</p>}
-            <input ref={fileRef} className="hidden" type="file" accept="image/png,image/jpeg,image/webp" onChange={(e) => { uploadBackground(e.target.files); e.target.value = ''; }} />
+            <input aria-label={t.uploadBg} ref={fileRef} className="hidden" type="file" accept="image/png,image/jpeg,image/webp" onChange={(e) => { uploadBackground(e.target.files); e.target.value = ''; }} />
           </div>}
         </div>
         <div>
