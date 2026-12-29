@@ -183,7 +183,8 @@ const sitemapCustomPages = [
 // (updatedDate when present, otherwise date). The blog index uses the
 // newest article date.
 const blogLastmod = {
-  '/blog/': '2026-12-24',
+  '/blog/': '2026-12-29',
+  '/blog/heic-file-wont-open-convert-to-jpg/': '2026-12-29',
   '/blog/compress-image-to-100kb-for-upload-forms/': '2026-12-24',
   '/blog/remove-exif-location-data-before-sharing-photos/': '2026-12-24',
   '/blog/passport-photo-size-35x45-and-2x2-printing-guide/': '2026-12-24',
